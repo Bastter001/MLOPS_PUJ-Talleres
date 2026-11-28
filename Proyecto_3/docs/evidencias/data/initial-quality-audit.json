@@ -1,0 +1,59 @@
+{
+    "batch_id": "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9",
+    "outliers": {
+        "bed": {
+            "count": 2077,
+            "lower": 1.5,
+            "upper": 5.5
+        },
+        "bath": {
+            "count": 349,
+            "lower": 0.5,
+            "upper": 4.5
+        },
+        "price": {
+            "count": 342,
+            "lower": 32897.5,
+            "upper": 419837.5
+        },
+        "acre_lot": {
+            "count": 10154,
+            "lower": -0.31500000000000006,
+            "upper": 0.925
+        },
+        "house_size": {
+            "count": 3690,
+            "lower": 890.0,
+            "upper": 2906.0
+        }
+    },
+    "valid_ratio": 1.0,
+    "records_valid": 73784,
+    "duplicate_rows": 0,
+    "sha256_verified": true,
+    "records_received": 73784,
+    "records_rejected": 0,
+    "inserted_this_run": 73784,
+    "rejection_reasons": {
+    },
+    "accumulated_records": 73784,
+    "source_batch_number": 0,
+    "training_quality_gate": true,
+    "transformation_version": "v1",
+    "clean_records_for_batch": 73784,
+    "existing_hash_conflicts": 0,
+    "nulls_after_normalization": {
+        "bed": 0,
+        "bath": 0,
+        "city": 0,
+        "price": 0,
+        "state": 0,
+        "status": 0,
+        "street": 0,
+        "acre_lot": 0,
+        "zip_code": 0,
+        "house_size": 0,
+        "brokered_by": 0,
+        "prev_sold_date": 0
+    }
+}
