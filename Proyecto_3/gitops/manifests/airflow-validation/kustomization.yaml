@@ -6,6 +6,7 @@ resources:
 - job-quality-v2.yaml
 - job-initial-clean-v1.yaml
 - job-clean-idempotency-v1.yaml
+- job-initial-training-v1.yaml
 configMapGenerator:
 - name: proyecto3-airflow-validation-script
   files:
@@ -19,6 +20,9 @@ configMapGenerator:
 - name: proyecto3-clean-idempotency-script
   files:
   - check_idempotency.py
+- name: proyecto3-initial-training-script
+  files:
+  - run_initial_training.py
 generatorOptions:
   annotations:
     argocd.argoproj.io/sync-wave: '-1'
