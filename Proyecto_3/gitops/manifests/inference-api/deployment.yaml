@@ -1,0 +1,152 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: inference-api
+  namespace: mlops
+
+  labels:
+    app: inference-api
+    project: proyecto3
+    group: "8"
+
+spec:
+  replicas: 1
+
+  revisionHistoryLimit: 2
+
+  strategy:
+    type: Recreate
+
+  selector:
+    matchLabels:
+      app: inference-api
+
+  template:
+
+    metadata:
+      labels:
+        app: inference-api
+        project: proyecto3
+        group: "8"
+
+    spec:
+
+      automountServiceAccountToken: false
+
+      terminationGracePeriodSeconds: 30
+
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+
+        seccompProfile:
+          type: RuntimeDefault
+
+      containers:
+
+        - name: fastapi
+
+          image: bastter/mlops-fastapi@sha256:c0d7cd0a91de57f6a4f40a94b40f0bcf3f425ea3473feb26a363cc16225d2c97
+
+          imagePullPolicy: IfNotPresent
+
+          ports:
+            - name: http
+              containerPort: 8000
+              protocol: TCP
+
+          securityContext:
+            allowPrivilegeEscalation: false
+
+            capabilities:
+              drop:
+                - ALL
+
+          env:
+
+            - name: MLFLOW_TRACKING_URI
+              value: "http://mlflow:5000"
+
+            - name: REGISTERED_MODEL_NAME
+              value: "proyecto3-real-estate-price"
+
+            - name: MODEL_ALIAS
+              value: "champion"
+
+            - name: MODEL_REFRESH_SECONDS
+              value: "30"
+
+            - name: PROYECTO3_DB_HOST
+              value: "postgres"
+
+            - name: PROYECTO3_DB_PORT
+              value: "5432"
+
+            - name: PROYECTO3_DB_NAME
+              value: "proyecto3_data"
+
+            - name: PROYECTO3_DB_USER
+              value: "proyecto3_inference"
+
+            - name: PROYECTO3_DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: proyecto3-db-credentials
+                  key: INFERENCE_PASSWORD
+
+            - name: MLFLOW_HTTP_REQUEST_TIMEOUT
+              value: "60"
+
+            - name: MLFLOW_HTTP_REQUEST_MAX_RETRIES
+              value: "2"
+
+            - name: OMP_NUM_THREADS
+              value: "1"
+
+            - name: OPENBLAS_NUM_THREADS
+              value: "1"
+
+            - name: MKL_NUM_THREADS
+              value: "1"
+
+          resources:
+
+            requests:
+              cpu: "100m"
+              memory: "256Mi"
+              ephemeral-storage: "256Mi"
+
+            limits:
+              cpu: "750m"
+              memory: "1Gi"
+              ephemeral-storage: "2Gi"
+
+          startupProbe:
+            httpGet:
+              path: /health
+              port: http
+
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 60
+
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+
+            periodSeconds: 10
+            timeoutSeconds: 7
+            failureThreshold: 3
+
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+
+            periodSeconds: 15
+            timeoutSeconds: 5
+            failureThreshold: 3
