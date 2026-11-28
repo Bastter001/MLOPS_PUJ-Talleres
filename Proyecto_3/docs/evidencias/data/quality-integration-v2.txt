@@ -1,0 +1,81 @@
+===== UNIT TESTS =====
+test_duplicate_record (test_quality.QualityTests.test_duplicate_record) ... ok
+test_identifier (test_quality.QualityTests.test_identifier) ... ok
+test_infinite_number (test_quality.QualityTests.test_infinite_number) ... ok
+test_invalid_date (test_quality.QualityTests.test_invalid_date) ... ok
+test_invalid_identifier (test_quality.QualityTests.test_invalid_identifier) ... ok
+test_invalid_price (test_quality.QualityTests.test_invalid_price) ... ok
+test_missing_predictor (test_quality.QualityTests.test_missing_predictor) ... ok
+test_negative_number (test_quality.QualityTests.test_negative_number) ... ok
+test_normalized_duplicates (test_quality.QualityTests.test_normalized_duplicates) ... ok
+test_schema_error (test_quality.QualityTests.test_schema_error) ... ok
+test_valid_record (test_quality.QualityTests.test_valid_record) ... ok
+test_empty_batch (test_validation.SchemaTests.test_empty_batch) ... ok
+test_invalid_json (test_validation.SchemaTests.test_invalid_json) ... ok
+test_json_list (test_validation.SchemaTests.test_json_list) ... ok
+test_json_wrapper (test_validation.SchemaTests.test_json_wrapper) ... ok
+test_missing_price (test_validation.SchemaTests.test_missing_price) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.037s
+
+OK
+===== QUALITY INTEGRATION =====
+IMAGE_METADATA: OK
+RAW_INTEGRITY: OK
+ROW_NORMALIZATION: OK
+{
+  "transformation_version": "v1",
+  "records_received": 73784,
+  "records_valid": 73784,
+  "records_rejected": 0,
+  "rejection_reasons": {},
+  "duplicate_rows": 0,
+  "valid_ratio": 1.0,
+  "training_quality_gate": true,
+  "nulls_after_normalization": {
+    "brokered_by": 0,
+    "status": 0,
+    "price": 0,
+    "bed": 0,
+    "bath": 0,
+    "acre_lot": 0,
+    "street": 0,
+    "city": 0,
+    "state": 0,
+    "zip_code": 0,
+    "house_size": 0,
+    "prev_sold_date": 0
+  },
+  "outliers": {
+    "price": {
+      "lower": 32897.5,
+      "upper": 419837.5,
+      "count": 342
+    },
+    "bed": {
+      "lower": 1.5,
+      "upper": 5.5,
+      "count": 2077
+    },
+    "bath": {
+      "lower": 0.5,
+      "upper": 4.5,
+      "count": 349
+    },
+    "acre_lot": {
+      "lower": -0.31500000000000006,
+      "upper": 0.925,
+      "count": 10154
+    },
+    "house_size": {
+      "lower": 890.0,
+      "upper": 2906.0,
+      "count": 3690
+    }
+  }
+}
+CLEAN_BEFORE: 0
+CLEAN_AFTER: 0
+DATABASE_UNCHANGED: OK
+QUALITY_INTEGRATION: SUCCESS

@@ -4,6 +4,7 @@ namespace: mlops
 resources:
 - job.yaml
 - job-quality-v2.yaml
+- job-initial-clean-v1.yaml
 configMapGenerator:
 - name: proyecto3-airflow-validation-script
   files:
@@ -11,6 +12,9 @@ configMapGenerator:
 - name: proyecto3-airflow-quality-script
   files:
   - check_quality.py
+- name: proyecto3-initial-clean-script
+  files:
+  - process_initial_batch.py
 generatorOptions:
   annotations:
     argocd.argoproj.io/sync-wave: '-1'

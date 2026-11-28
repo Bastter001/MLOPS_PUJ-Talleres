@@ -1,0 +1,243 @@
+{
+  "batch_id": "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9",
+  "dag_run_id": "grupo8_initial_ingestion_20261128T173417Z",
+  "group_number": 8,
+  "source_batch_number": 0,
+  "records": 73784,
+  "columns": 12,
+  "payload_bytes": 16444066,
+  "sha256_verified": true,
+  "duplicate_rows": 0,
+  "missing_values": {
+    "brokered_by": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "status": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "price": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "bed": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "bath": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "acre_lot": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "street": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "city": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "state": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "zip_code": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "house_size": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "prev_sold_date": {
+      "count": 0,
+      "percentage": 0.0
+    }
+  },
+  "numeric_profile": {
+    "price": {
+      "valid_finite": 73784,
+      "missing_or_invalid": 0,
+      "infinite": 0,
+      "negative": 0,
+      "zero": 0,
+      "min": 1.0,
+      "p01": 45415.00000000002,
+      "q1": 178000.0,
+      "median": 234900.0,
+      "mean": 219185.5700964979,
+      "q3": 274735.0,
+      "p99": 300000.0,
+      "max": 300000.0,
+      "iqr": 96735.0,
+      "iqr_outliers": 342
+    },
+    "bed": {
+      "valid_finite": 73784,
+      "missing_or_invalid": 0,
+      "infinite": 0,
+      "negative": 0,
+      "zero": 0,
+      "min": 1.0,
+      "p01": 2.0,
+      "q1": 3.0,
+      "median": 3.0,
+      "mean": 3.433183345982869,
+      "q3": 4.0,
+      "p99": 6.0,
+      "max": 190.0,
+      "iqr": 1.0,
+      "iqr_outliers": 2077
+    },
+    "bath": {
+      "valid_finite": 73784,
+      "missing_or_invalid": 0,
+      "infinite": 0,
+      "negative": 0,
+      "zero": 0,
+      "min": 1.0,
+      "p01": 1.0,
+      "q1": 2.0,
+      "median": 2.0,
+      "mean": 2.262604358668546,
+      "q3": 3.0,
+      "p99": 4.0,
+      "max": 163.0,
+      "iqr": 1.0,
+      "iqr_outliers": 349
+    },
+    "acre_lot": {
+      "valid_finite": 73784,
+      "missing_or_invalid": 0,
+      "infinite": 0,
+      "negative": 0,
+      "zero": 66,
+      "min": 0.0,
+      "p01": 0.03,
+      "q1": 0.15,
+      "median": 0.23,
+      "mean": 18.644385503632225,
+      "q3": 0.46,
+      "p99": 10.0,
+      "max": 100000.0,
+      "iqr": 0.31000000000000005,
+      "iqr_outliers": 10154
+    },
+    "house_size": {
+      "valid_finite": 73784,
+      "missing_or_invalid": 0,
+      "infinite": 0,
+      "negative": 0,
+      "zero": 0,
+      "min": 1500.0,
+      "p01": 1500.0,
+      "q1": 1646.0,
+      "median": 1837.0,
+      "mean": 2109.464816220319,
+      "q3": 2150.0,
+      "p99": 3896.0,
+      "max": 1560780.0,
+      "iqr": 504.0,
+      "iqr_outliers": 3690
+    }
+  },
+  "categorical_profile": {
+    "brokered_by": {
+      "unique_categories": 20856,
+      "missing": 0,
+      "top_categories": {
+        "22611.0": 1046,
+        "53016.0": 585,
+        "33714.0": 407,
+        "79221.0": 391,
+        "30807.0": 330,
+        "33717.0": 274,
+        "109987.0": 262,
+        "33745.0": 223,
+        "109914.0": 223,
+        "15345.0": 193
+      }
+    },
+    "street": {
+      "unique_categories": 73400,
+      "missing": 0,
+      "top_categories": {
+        "657038.0": 3,
+        "943261.0": 3,
+        "1141294.0": 3,
+        "614546.0": 3,
+        "922112.0": 3,
+        "673923.0": 3,
+        "1322064.0": 2,
+        "454724.0": 2,
+        "1471904.0": 2,
+        "269563.0": 2
+      }
+    },
+    "zip_code": {
+      "unique_categories": 12800,
+      "missing": 0,
+      "top_categories": {
+        "44118.0": 118,
+        "30058.0": 110,
+        "28546.0": 107,
+        "44102.0": 87,
+        "73099.0": 86,
+        "76549.0": 85,
+        "12180.0": 84,
+        "44120.0": 83,
+        "44105.0": 82,
+        "34473.0": 81
+      }
+    },
+    "city": {
+      "unique_categories": 7747,
+      "missing": 0,
+      "top_categories": {
+        "Houston": 1112,
+        "Cleveland": 732,
+        "San Antonio": 644,
+        "Indianapolis": 592,
+        "Chicago": 457,
+        "Baltimore": 403,
+        "Philadelphia": 381,
+        "Kansas City": 346,
+        "Louisville": 344,
+        "Saint Louis": 338
+      }
+    },
+    "state": {
+      "unique_categories": 50,
+      "missing": 0,
+      "top_categories": {
+        "Texas": 7645,
+        "Ohio": 6239,
+        "Pennsylvania": 4378,
+        "Georgia": 4271,
+        "Illinois": 4218,
+        "New York": 4131,
+        "Florida": 3814,
+        "Minnesota": 2925,
+        "Michigan": 2622,
+        "Oklahoma": 2572
+      }
+    },
+    "status": {
+      "unique_categories": 1,
+      "missing": 0,
+      "top_categories": {
+        "for_sale": 73784
+      }
+    }
+  },
+  "date_profile": {
+    "valid_dates": 73784,
+    "missing_or_invalid": 0,
+    "min_date": "1904-03-18 00:00:00",
+    "max_date": "2026-04-08 00:00:00"
+  }
+}
