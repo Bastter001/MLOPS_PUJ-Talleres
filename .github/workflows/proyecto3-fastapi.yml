@@ -1,0 +1,45 @@
+name: Proyecto 3 - Build FastAPI
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "Proyecto_3/fastapi/**"
+      - ".github/workflows/proyecto3-fastapi.yml"
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-fastapi:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Login to DockerHub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Build and publish FastAPI
+        uses: docker/build-push-action@v6
+        with:
+          context: ./Proyecto_3/fastapi
+          file: ./Proyecto_3/fastapi/Dockerfile
+          platforms: linux/amd64
+          push: true
+          build-args: |
+            GIT_SHA=${{ github.sha }}
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/mlops-fastapi:${{ github.sha }}
+          cache-from: type=gha,scope=proyecto3-fastapi
+          cache-to: type=gha,mode=max,scope=proyecto3-fastapi
