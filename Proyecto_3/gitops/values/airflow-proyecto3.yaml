@@ -54,5 +54,6 @@ config:
 images:
   airflow:
     repository: bastter/mlops-airflow
-    tag: 292fdd4423e30c705ab30a03010ba59228a68b49
+    tag: ab800dad72c9b0446ad17e1ba419051a0d7ec317
+    digest: sha256:5fe78f0be31af88c0a598afded7dec530ebe8b55778ebed9b25ab8953bbd05c3
     pullPolicy: IfNotPresent

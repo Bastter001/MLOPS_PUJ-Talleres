@@ -86,8 +86,8 @@ executor: LocalExecutor
 images:
   airflow:
     repository: bastter/mlops-airflow
-    tag: 292fdd4423e30c705ab30a03010ba59228a68b49
-    digest: sha256:77ef31666dfb91b9def371747d086e194d23dd660d65c2405ea56dd29c2d3cb2
+    tag: ab800dad72c9b0446ad17e1ba419051a0d7ec317
+    digest: sha256:5fe78f0be31af88c0a598afded7dec530ebe8b55778ebed9b25ab8953bbd05c3
     pullPolicy: IfNotPresent
 logs:
   persistence:
@@ -101,12 +101,12 @@ redis:
 scheduler:
   replicas: 1
   resources:
-    limits:
-      cpu: '1'
-      memory: 3Gi
     requests:
-      cpu: 100m
-      memory: 512Mi
+      cpu: 500m
+      memory: 1Gi
+    limits:
+      cpu: '2'
+      memory: 4Gi
   logGroomerSidecar:
     resources:
       requests:
