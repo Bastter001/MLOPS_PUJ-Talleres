@@ -1,0 +1,14 @@
+apiVersion: 1
+
+datasources:
+  - name: Prometheus
+    uid: proyecto3-prometheus
+    type: prometheus
+    access: proxy
+    url: http://prometheus.mlops.svc.cluster.local:9090
+    isDefault: true
+    editable: false
+
+    jsonData:
+      timeInterval: 5s
+      httpMethod: POST
