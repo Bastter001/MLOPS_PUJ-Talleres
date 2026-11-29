@@ -1,3 +1,5 @@
+from src.lineage import log_partition_manifest
+
 import gc
 import os
 import json
@@ -286,6 +288,8 @@ def train_one_model(
         )
 
         log_partition_metadata(partitions)
+
+        log_partition_manifest(partitions)
 
         save_dataset_lineage(
             run_id,

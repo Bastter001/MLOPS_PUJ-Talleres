@@ -162,3 +162,54 @@ def save_validation(
                     json.dumps(details)
                 )
             )
+
+
+def get_run_history(dag_run_id):
+
+    from psycopg2.extras import RealDictCursor
+
+    with get_connection() as conn:
+        with conn.cursor(
+            cursor_factory=RealDictCursor
+        ) as cur:
+
+            cur.execute("""
+                SELECT *
+                FROM audit.training_history
+                WHERE dag_run_id = %s
+            """, (dag_run_id,))
+
+            row = cur.fetchone()
+
+            return dict(row) if row else None
+
+
+def record_failure(dag_run_id, error_message):
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+
+            cur.execute("""
+                UPDATE audit.training_history
+                SET final_status = CASE
+                    WHEN final_status IN (
+                        'REQUESTING',
+                        'INGESTION_UNCERTAIN'
+                    )
+                    THEN 'INGESTION_UNCERTAIN'
+
+                    WHEN final_status IN (
+                        'PROMOTION_PENDING',
+                        'PROMOTED'
+                    )
+                    THEN 'PROMOTION_PENDING'
+
+                    ELSE 'FAILED'
+                END,
+                error_message = %s,
+                finished_at = NOW()
+                WHERE dag_run_id = %s
+            """, (
+                str(error_message)[:2000],
+                dag_run_id
+            ))
