@@ -8,6 +8,7 @@ resources:
 - job-clean-idempotency-v1.yaml
 - job-initial-training-v1.yaml
 - job-initial-promotion-v1.yaml
+- job-incremental-validation-v5.yaml
 configMapGenerator:
 - name: proyecto3-airflow-validation-script
   files:
@@ -27,6 +28,9 @@ configMapGenerator:
 - name: proyecto3-initial-promotion-script
   files:
   - promote_initial_model.py
+- name: proyecto3-incremental-validation-script
+  files:
+  - check_incremental_pipeline.py
 generatorOptions:
   annotations:
     argocd.argoproj.io/sync-wave: '-1'

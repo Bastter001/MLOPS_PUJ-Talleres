@@ -1,0 +1,95 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: proyecto3-incremental-validation-v5
+  namespace: mlops
+  labels:
+    app: proyecto3-incremental-validation-v5
+    project: proyecto3
+    group: '8'
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 1200
+  template:
+    metadata:
+      labels:
+        app: proyecto3-incremental-validation-v5
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      containers:
+      - name: validation
+        image: bastter/mlops-airflow@sha256:5fe78f0be31af88c0a598afded7dec530ebe8b55778ebed9b25ab8953bbd05c3
+        imagePullPolicy: IfNotPresent
+        command:
+        - bash
+        - -ec
+        args:
+        - '
+
+          echo "===== UNIT TESTS ====="
+
+
+          python -m unittest discover -s /opt/airflow/proyecto3-tests -p ''test_*.py''
+          -v
+
+
+          echo "===== INCREMENTAL VALIDATION ====="
+
+
+          python -u /validation/check_incremental_pipeline.py
+
+          '
+        env:
+        - name: EXPECTED_GIT_SHA
+          value: ab800dad72c9b0446ad17e1ba419051a0d7ec317
+        - name: DATA_API_GROUP
+          value: '8'
+        - name: DATA_API_URL
+          value: http://data-api:80
+        - name: DATA_API_DAY
+          value: ''
+        - name: PROYECTO3_DB_HOST
+          value: postgres
+        - name: PROYECTO3_DB_PORT
+          value: '5432'
+        - name: PROYECTO3_DB_NAME
+          value: proyecto3_data
+        - name: PROYECTO3_DB_USER
+          value: proyecto3_training
+        - name: PROYECTO3_DB_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: proyecto3-db-credentials
+              key: TRAINING_PASSWORD
+        - name: MLFLOW_TRACKING_URI
+          value: http://mlflow:5000
+        - name: OMP_NUM_THREADS
+          value: '1'
+        - name: OPENBLAS_NUM_THREADS
+          value: '1'
+        - name: MLFLOW_EXPERIMENT_NAME
+          value: proyecto3-real-estate
+        - name: REGISTERED_MODEL_NAME
+          value: proyecto3-real-estate-price
+        - name: MODEL_ALIAS
+          value: champion
+        - name: MKL_NUM_THREADS
+          value: '1'
+        - name: PYTHONUNBUFFERED
+          value: '1'
+        resources:
+          requests:
+            cpu: 250m
+            memory: 512Mi
+          limits:
+            cpu: '1'
+            memory: 2Gi
+        volumeMounts:
+        - name: validation-script
+          mountPath: /validation
+          readOnly: true
+      volumes:
+      - name: validation-script
+        configMap:
+          name: proyecto3-incremental-validation-script
