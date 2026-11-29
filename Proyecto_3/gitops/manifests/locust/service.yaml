@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: locust
+  namespace: mlops
+  labels:
+    app: locust
+    project: proyecto3
+
+spec:
+  type: ClusterIP
+
+  selector:
+    app: locust
+
+  ports:
+    - name: http
+      port: 8089
+      targetPort: http
+      protocol: TCP

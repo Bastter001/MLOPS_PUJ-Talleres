@@ -1,0 +1,117 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: locust
+  namespace: mlops
+  labels:
+    app: locust
+    project: proyecto3
+    group: "8"
+
+spec:
+  replicas: 1
+  revisionHistoryLimit: 3
+
+  strategy:
+    type: Recreate
+
+  selector:
+    matchLabels:
+      app: locust
+
+  template:
+    metadata:
+      labels:
+        app: locust
+        project: proyecto3
+        group: "8"
+
+    spec:
+      automountServiceAccountToken: false
+
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+
+      containers:
+        - name: locust
+
+          image: bastter/mlops-locust@sha256:aceb68728bea5b709c74da23d6da7fe70e61bf53dbcf74b30c51c59c08b34b5e
+
+          imagePullPolicy: IfNotPresent
+
+          args:
+            - --web-host
+            - "0.0.0.0"
+            - --web-port
+            - "8089"
+            - --host
+            - http://inference-api:8000
+
+          env:
+            - name: INFERENCE_API_URL
+              value: http://inference-api:8000
+
+            - name: EXPECTED_MODEL_VERSION
+              value: "2"
+
+          ports:
+            - name: http
+              containerPort: 8089
+              protocol: TCP
+
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+              ephemeral-storage: 128Mi
+
+            limits:
+              cpu: 500m
+              memory: 512Mi
+              ephemeral-storage: 512Mi
+
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
+
+          volumeMounts:
+            - name: reports
+              mountPath: /reports
+
+          startupProbe:
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 36
+
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+
+          livenessProbe:
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 20
+            timeoutSeconds: 5
+            failureThreshold: 3
+
+      volumes:
+        - name: reports
+          persistentVolumeClaim:
+            claimName: locust-reports
+
+      terminationGracePeriodSeconds: 30
