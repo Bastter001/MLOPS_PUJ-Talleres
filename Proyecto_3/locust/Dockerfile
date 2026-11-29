@@ -28,6 +28,7 @@ RUN pip install --no-cache-dir \
 
 COPY --chown=10001:10001 src/ /app/src/
 COPY --chown=10001:10001 tests/ /app/tests/
+COPY --chown=10001:10001 scripts/analyze_results_v2.py /app/scripts/
 COPY --chown=10001:10001 locustfile.py /app/
 
 USER 10001

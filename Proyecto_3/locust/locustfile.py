@@ -12,6 +12,9 @@ from src.scenarios import (
 )
 
 
+from src.diagnostics import classify_http_failure
+
+
 EXPECTED_VERSION = os.getenv(
     "EXPECTED_MODEL_VERSION",
     ""
@@ -43,7 +46,10 @@ class RealEstateUser(HttpUser):
             if response.status_code != 200:
 
                 response.failure(
-                    f"HTTP {response.status_code}"
+                    classify_http_failure(
+                        response.status_code,
+                        getattr(response, "error", None)
+                    )
                 )
 
                 return
@@ -60,7 +66,7 @@ class RealEstateUser(HttpUser):
             except (ValueError, TypeError) as exc:
 
                 response.failure(
-                    str(exc)
+                    f"INVALID_RESPONSE: {exc}"
                 )
 
                 return
