@@ -9,6 +9,7 @@ resources:
 - job-initial-training-v1.yaml
 - job-initial-promotion-v1.yaml
 - job-incremental-validation-v5.yaml
+- job-incremental-validation-v6.yaml
 configMapGenerator:
 - name: proyecto3-airflow-validation-script
   files:
