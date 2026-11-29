@@ -1,0 +1,69 @@
+global:
+  scrape_interval: 15s
+  scrape_timeout: 10s
+  evaluation_interval: 15s
+
+scrape_configs:
+
+  - job_name: fastapi
+
+    scrape_interval: 5s
+    scrape_timeout: 4s
+
+    metrics_path: /metrics
+
+    static_configs:
+      - targets:
+          - inference-api.mlops.svc.cluster.local:8000
+        labels:
+          project: proyecto3
+          source_group: "8"
+
+  - job_name: prometheus
+
+    static_configs:
+      - targets:
+          - localhost:9090
+
+  - job_name: kubernetes-cadvisor
+
+    scrape_interval: 15s
+    scrape_timeout: 10s
+
+    scheme: https
+
+    metrics_path: /api/v1/nodes/nbam02/proxy/metrics/cadvisor
+
+    authorization:
+      type: Bearer
+      credentials_file: /var/run/secrets/kubernetes.io/serviceaccount/token
+
+    tls_config:
+      ca_file: /var/run/secrets/kubernetes.io/serviceaccount/ca.crt
+
+    honor_timestamps: false
+
+    static_configs:
+      - targets:
+          - kubernetes.default.svc:443
+        labels:
+          node: nbam02
+          project: proyecto3
+
+    metric_relabel_configs:
+
+      - source_labels: [__name__]
+        regex: 'container_cpu_usage_seconds_total|container_memory_working_set_bytes|container_memory_usage_bytes|container_spec_cpu_quota|container_spec_cpu_period|container_spec_memory_limit_bytes'
+        action: keep
+
+      - source_labels: [namespace]
+        regex: mlops
+        action: keep
+
+      - source_labels: [container]
+        regex: '.+'
+        action: keep
+
+      - source_labels: [container]
+        regex: POD
+        action: drop
