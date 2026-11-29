@@ -623,6 +623,143 @@ dashboards = [
 ]
 
 
+
+# DASHBOARD 4: CONCURRENCY AND STABILITY
+
+concurrency_panels = [
+
+    panel(
+        1,
+        "Inferencias activas",
+        'inference_active{job="fastapi"}',
+        0, 0, 6, 4,
+        "stat"
+    ),
+
+    panel(
+        2,
+        "Rechazos acumulados por sobrecarga",
+        'inference_overload_total{job="fastapi"}',
+        6, 0, 6, 4,
+        "stat"
+    ),
+
+    panel(
+        3,
+        "Errores de auditoria",
+        'inference_audit_errors_total{job="fastapi"}',
+        12, 0, 6, 4,
+        "stat"
+    ),
+
+    panel(
+        4,
+        "FastAPI scrape UP",
+        'up{job="fastapi"}',
+        18, 0, 6, 4,
+        "stat"
+    ),
+
+    multi_panel(
+        5,
+        "Inferencias activas y capacidad",
+        [
+            (
+                'inference_active{job="fastapi"}',
+                "Activas"
+            ),
+            (
+                'vector(4)',
+                "Capacidad configurada"
+            )
+        ],
+        0, 4
+    ),
+
+    panel(
+        6,
+        "Solicitudes por estado HTTP",
+        RPS_STATUS,
+        12, 4,
+        unit="reqps",
+        legend="HTTP {{status}}"
+    ),
+
+    panel(
+        7,
+        "Espera de admision P95",
+        '1000 * histogram_quantile(0.95, '
+        'sum by(le)(rate('
+        'inference_admission_wait_seconds_bucket'
+        '{job="fastapi"}[1m])))',
+        0, 12,
+        unit="ms",
+        legend="P95"
+    ),
+
+    panel(
+        8,
+        "Rechazos por sobrecarga por segundo",
+        'rate(inference_overload_total'
+        '{job="fastapi"}[1m])',
+        12, 12,
+        unit="reqps",
+        legend="Sobrecarga"
+    ),
+
+    panel(
+        9,
+        "CPU FastAPI (millicores)",
+        cpu("fastapi"),
+        0, 20,
+        legend="CPU"
+    ),
+
+    panel(
+        10,
+        "Memoria FastAPI",
+        memory("fastapi"),
+        12, 20,
+        unit="bytes",
+        legend="RAM"
+    ),
+
+    multi_panel(
+        11,
+        "Disponibilidad y modelo listo",
+        [
+            ('up{job="fastapi"}', "Scrape UP"),
+            (
+                'model_ready{job="fastapi"}',
+                "Modelo listo"
+            )
+        ],
+        0, 28
+    ),
+
+    panel(
+        12,
+        "Cambios de proceso observados",
+        'changes(process_start_time_seconds'
+        '{job="fastapi"}[5m])',
+        12, 28,
+        legend="Cambios en 5 minutos"
+    )
+
+]
+
+dashboards.append(
+    (
+        "04-concurrency-stability.json",
+        dashboard(
+            "proyecto3-concurrency",
+            "04 - FastAPI Concurrency and Stability",
+            concurrency_panels
+        )
+    )
+)
+
+
 for filename, content in dashboards:
 
     path = OUTPUT / filename

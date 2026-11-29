@@ -16,7 +16,14 @@ files = sorted(
     directory.glob("*.json")
 )
 
-assert len(files) == 3
+EXPECTED = {
+    "01-fastapi-inference.json": ("proyecto3-fastapi", 13),
+    "02-kubernetes-resources.json": ("proyecto3-kubernetes", 7),
+    "03-load-testing.json": ("proyecto3-load-testing", 10),
+    "04-concurrency-stability.json": ("proyecto3-concurrency", 12)
+}
+
+assert {path.name for path in files} == set(EXPECTED)
 
 uids = set()
 
@@ -36,6 +43,11 @@ for path in files:
     )
 
     panels = data["panels"]
+
+    expected_uid, expected_panels = EXPECTED[path.name]
+
+    assert data["uid"] == expected_uid, path.name
+    assert len(panels) == expected_panels, path.name
 
     identifiers = [
         panel["id"]
@@ -101,7 +113,7 @@ for path in files:
     )
 
 
-assert total_panels == 30
+assert total_panels == 42
 
 print("TOTAL_PANELS:", total_panels)
 
