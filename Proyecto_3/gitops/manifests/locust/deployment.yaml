@@ -40,7 +40,7 @@ spec:
       containers:
         - name: locust
 
-          image: bastter/mlops-locust@sha256:cfe4c9870f42b8344f1e1da2aab5d730a3e8390c180151f4d8a94d4ae5586653
+          image: bastter/mlops-locust@sha256:9548a75a9728cf1a8c1ae8138ec7f26e1ea6b133a133080870642ce9a0beab21
 
           imagePullPolicy: IfNotPresent
 
