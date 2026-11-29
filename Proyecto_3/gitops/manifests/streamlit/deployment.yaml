@@ -1,0 +1,116 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: streamlit
+  namespace: mlops
+  labels:
+    app: streamlit
+    project: proyecto3
+    group: "8"
+spec:
+  replicas: 1
+  revisionHistoryLimit: 3
+
+  strategy:
+    type: Recreate
+
+  selector:
+    matchLabels:
+      app: streamlit
+
+  template:
+    metadata:
+      labels:
+        app: streamlit
+        project: proyecto3
+        group: "8"
+
+    spec:
+      automountServiceAccountToken: false
+
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+
+      containers:
+        - name: streamlit
+
+          image: bastter/mlops-streamlit@sha256:8620e7fc4cfb7c47945dd4004088e9137c8e2c9b5ab614d072cd14c4ac37c479
+
+          imagePullPolicy: IfNotPresent
+
+          ports:
+            - name: http
+              containerPort: 8501
+              protocol: TCP
+
+          env:
+            - name: INFERENCE_API_URL
+              value: "http://inference-api:8000"
+
+            - name: PROYECTO3_DB_HOST
+              value: "postgres"
+
+            - name: PROYECTO3_DB_PORT
+              value: "5432"
+
+            - name: PROYECTO3_DB_NAME
+              value: "proyecto3_data"
+
+            - name: PROYECTO3_DB_USER
+              value: "proyecto3_reader"
+
+            - name: PROYECTO3_DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: proyecto3-db-credentials
+                  key: READER_PASSWORD
+
+            - name: MLFLOW_UI_URL
+              value: "http://localhost:5000"
+
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+              ephemeral-storage: 128Mi
+
+            limits:
+              cpu: 500m
+              memory: 768Mi
+              ephemeral-storage: 1Gi
+
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
+
+          startupProbe:
+            httpGet:
+              path: /_stcore/health
+              port: http
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 36
+
+          readinessProbe:
+            httpGet:
+              path: /_stcore/health
+              port: http
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+
+          livenessProbe:
+            httpGet:
+              path: /_stcore/health
+              port: http
+            periodSeconds: 20
+            timeoutSeconds: 5
+            failureThreshold: 3
+
+      terminationGracePeriodSeconds: 30
