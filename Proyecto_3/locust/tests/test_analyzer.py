@@ -328,5 +328,67 @@ class AnalyzerTests(unittest.TestCase):
         self.assertFalse(result["stability_accepted"])
 
 
+
+    def test_final_stats_preferred_over_csv(self):
+
+        self.prepare(requests=100)
+
+        path = self.directory / "results_stats.csv"
+
+        rows = list(csv.DictReader(
+            path.read_text().splitlines()
+        ))
+
+        rows[0]["Request Count"] = "97"
+
+        self.write_csv(
+            "results_stats.csv",
+            list(rows[0]),
+            rows
+        )
+
+        self.write_json(
+            "final-stats.json",
+            {
+                "source": "locust_final_runtime_stats",
+                "requests": 100,
+                "failures": 0,
+                "successful_requests": 100,
+                "requests_per_second": 10,
+                "average_latency_ms": 150,
+                "p50_ms": 100,
+                "p95_ms": 200,
+                "p99_ms": 300,
+                "maximum_latency_ms": 400,
+                "failure_details": []
+            }
+        )
+
+        result = self.analyze()
+
+        self.assertEqual(result["requests"], 100)
+        self.assertEqual(result["csv_requests"], 97)
+
+        self.assertEqual(
+            result["statistics_source"],
+            "locust_final_runtime_stats"
+        )
+
+        self.assertTrue(result["accepted"])
+
+    def test_final_stats_incomplete(self):
+
+        self.prepare()
+
+        self.write_json(
+            "final-stats.json",
+            {"requests": 100}
+        )
+
+        result = self.analyze()
+
+        self.assertFalse(result["accepted"])
+
+
 if __name__ == "__main__":
     unittest.main()

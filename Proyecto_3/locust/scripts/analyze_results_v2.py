@@ -170,6 +170,45 @@ def number(name, cast=float):
         return None
 
 
+
+final_stats_path = directory / "final-stats.json"
+
+final_stats = (
+    read_json("final-stats.json")
+    if final_stats_path.exists()
+    else None
+)
+
+statistics_source = "locust_csv"
+
+csv_requests = number("Request Count", int)
+
+if isinstance(final_stats, dict):
+
+    mapping = {
+        "Request Count": "requests",
+        "Failure Count": "failures",
+        "Requests/s": "requests_per_second",
+        "Average Response Time": "average_latency_ms",
+        "50%": "p50_ms",
+        "95%": "p95_ms",
+        "99%": "p99_ms",
+        "Max Response Time": "maximum_latency_ms"
+    }
+
+    if all(key in final_stats for key in mapping.values()):
+
+        row = {
+            key: final_stats[value]
+            for key, value in mapping.items()
+        }
+
+        statistics_source = "locust_final_runtime_stats"
+
+    else:
+        issues.append("Incomplete final statistics")
+
+
 requests = number("Request Count", int)
 failures = number("Failure Count", int)
 
@@ -212,9 +251,14 @@ same_process = (
 db_before = database_counts("database-before.csv")
 db_after = database_counts("database-after.csv")
 
-categories = classify_failures(
-    read_csv("results_failures.csv")
-)
+csv_failure_rows = read_csv("results_failures.csv")
+
+if statistics_source == "locust_final_runtime_stats":
+    categories = classify_failures(
+        final_stats.get("failure_details")
+    )
+else:
+    categories = classify_failures(csv_failure_rows)
 
 try:
     exit_code = int(
@@ -226,6 +270,9 @@ except Exception:
 
 report = {
     "scenario": directory.name,
+    "statistics_source": statistics_source,
+    "csv_requests": csv_requests,
+
     "requests": requests,
     "failures": failures,
     "successful_requests": successful,

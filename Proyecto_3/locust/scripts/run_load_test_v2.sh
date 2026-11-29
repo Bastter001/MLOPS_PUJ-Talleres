@@ -226,6 +226,7 @@ date -u +%FT%TZ \
 set +e
 
 "${K[@]}" exec -n mlops deployment/locust -- \
+    env LOCUST_FINAL_STATS_PATH="/reports/${SCENARIO}/final-stats.json" \
     locust \
         -f /app/locustfile.py \
         --headless \
@@ -256,6 +257,7 @@ echo "LOCUST_EXIT_CODE: $TEST_EXIT_CODE"
 echo "===== RETRIEVING REPORTS ====="
 
 for FILE in \
+    final-stats.json \
     results_stats.csv \
     results_stats_history.csv \
     results_failures.csv \

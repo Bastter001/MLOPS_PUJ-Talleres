@@ -72,3 +72,13 @@ class RealEstateUser(HttpUser):
                 return
 
             response.success()
+
+
+from locust import events
+from src.final_stats import export_final_stats
+
+
+@events.quitting.add_listener
+def save_final_statistics(environment, **kwargs):
+
+    export_final_stats(environment)
