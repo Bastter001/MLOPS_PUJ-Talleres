@@ -1,0 +1,25 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: mlops
+
+resources:
+  - pvc.yaml
+  - deployment.yaml
+  - service.yaml
+
+configMapGenerator:
+
+  - name: proyecto3-grafana-datasources
+    files:
+      - provisioning/datasources/prometheus.yaml
+
+  - name: proyecto3-grafana-providers
+    files:
+      - provisioning/dashboards/provider.yaml
+
+  - name: proyecto3-grafana-dashboards
+    files:
+      - dashboards/01-fastapi-inference.json
+      - dashboards/02-kubernetes-resources.json
+      - dashboards/03-load-testing.json
