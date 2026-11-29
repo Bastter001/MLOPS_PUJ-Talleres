@@ -1,7 +1,7 @@
 import uuid
 
 from contextlib import contextmanager
-from threading import Lock
+from threading import Lock, BoundedSemaphore
 
 from psycopg2.pool import ThreadedConnectionPool
 from psycopg2.extras import Json
@@ -11,6 +11,15 @@ from src import settings
 
 _pool = None
 _pool_lock = Lock()
+
+_pool_slots = BoundedSemaphore(
+    settings.DB_POOL_MAX
+)
+
+
+class DatabasePoolTimeout(TimeoutError):
+    pass
+
 
 
 def get_pool():
@@ -22,8 +31,8 @@ def get_pool():
         if _pool is None:
 
             _pool = ThreadedConnectionPool(
-                minconn=1,
-                maxconn=10,
+                minconn=settings.DB_POOL_MIN,
+                maxconn=settings.DB_POOL_MAX,
                 host=settings.DB_HOST,
                 port=settings.DB_PORT,
                 dbname=settings.DB_NAME,
@@ -39,28 +48,53 @@ def get_pool():
 @contextmanager
 def connection():
 
-    pool = get_pool()
+    acquired = _pool_slots.acquire(
+        timeout=settings.DB_POOL_WAIT_SECONDS
+    )
 
-    conn = pool.getconn()
+    if not acquired:
+        raise DatabasePoolTimeout(
+            "Timed out waiting for database connection"
+        )
+
+    pool = None
+    conn = None
+    discard = False
 
     try:
 
-        yield conn
+        pool = get_pool()
+        conn = pool.getconn()
 
-        conn.commit()
+        try:
 
-    except Exception:
+            yield conn
+            conn.commit()
 
-        conn.rollback()
+        except Exception:
 
-        raise
+            try:
+                if not conn.closed:
+                    conn.rollback()
+            except Exception:
+                discard = True
+
+            raise
 
     finally:
 
-        pool.putconn(
-            conn,
-            close=bool(conn.closed)
-        )
+        try:
+
+            if pool is not None and conn is not None:
+
+                pool.putconn(
+                    conn,
+                    close=discard or bool(conn.closed)
+                )
+
+        finally:
+
+            _pool_slots.release()
 
 
 def check_database():

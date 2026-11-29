@@ -50,3 +50,31 @@ AUDIT_ERRORS = Counter(
     "inference_audit_errors_total",
     "Inference audit persistence errors"
 )
+
+
+INFERENCE_ACTIVE = Gauge(
+    "inference_active",
+    "Number of admitted inference requests"
+)
+
+INFERENCE_OVERLOAD = Counter(
+    "inference_overload_total",
+    "Inference requests rejected due to overload"
+)
+
+INFERENCE_ADMISSION_WAIT = Histogram(
+    "inference_admission_wait_seconds",
+    "Time spent waiting for inference admission",
+    buckets=(
+        0.005,
+        0.01,
+        0.025,
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        1,
+        2,
+        5
+    )
+)

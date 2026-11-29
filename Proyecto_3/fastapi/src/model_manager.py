@@ -125,6 +125,7 @@ class ModelManager:
 
             candidate = self.loader(uri)
 
+            self.configure_inference(candidate)
             self.validate_model(candidate)
 
             latest = (
@@ -194,6 +195,29 @@ class ModelManager:
                 MODEL_READY.set(0)
 
             return False
+
+    @staticmethod
+    def configure_inference(model):
+
+        if not hasattr(model, "get_params"):
+            return
+
+        parameters = model.get_params(deep=True)
+
+        updates = {
+            name: settings.MODEL_INFERENCE_N_JOBS
+            for name in parameters
+            if name == "n_jobs"
+            or name.endswith("__n_jobs")
+        }
+
+        if updates:
+            model.set_params(**updates)
+
+            logger.info(
+                "Inference parallelism configured: %s",
+                updates
+            )
 
     @staticmethod
     def validate_model(model):

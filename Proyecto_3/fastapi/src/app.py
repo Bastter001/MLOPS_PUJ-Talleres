@@ -22,8 +22,17 @@ from prometheus_client import (
     CONTENT_TYPE_LATEST
 )
 
-from starlette.concurrency import (
-    run_in_threadpool
+from anyio import CapacityLimiter, to_thread
+
+from src.concurrency import (
+    admission,
+    InferenceOverloaded
+)
+
+from src.metrics import (
+    INFERENCE_ACTIVE,
+    INFERENCE_OVERLOAD,
+    INFERENCE_ADMISSION_WAIT
 )
 
 from src import settings
@@ -59,6 +68,20 @@ logger = logging.getLogger(__name__)
 
 manager = ModelManager()
 
+inference_limiter = CapacityLimiter(
+    settings.MAX_CONCURRENT_INFERENCES
+)
+
+audit_limiter = CapacityLimiter(
+    settings.DB_POOL_MAX
+    - settings.MAX_CONCURRENT_INFERENCES
+    - 1
+)
+
+health_limiter = CapacityLimiter(1)
+
+metrics_limiter = CapacityLimiter(1)
+
 
 @asynccontextmanager
 async def lifespan(app):
@@ -82,7 +105,7 @@ app = FastAPI(
         "Servicio de inferencia inmobiliaria "
         "Proyecto Final MLOps Grupo 8"
     ),
-    version="1.0.0",
+    version="2.0.0",
     lifespan=lifespan
 )
 
@@ -125,7 +148,7 @@ async def measure_inference(request, call_next):
 
 
 @app.get("/health")
-def health():
+async def health():
 
     return {
         "status": "ok",
@@ -136,7 +159,7 @@ def health():
 
 
 @app.get("/ready")
-def ready():
+async def ready():
 
     snapshot = manager.snapshot()
 
@@ -149,7 +172,10 @@ def ready():
 
     try:
 
-        database_ready = check_database()
+        database_ready = await to_thread.run_sync(
+            check_database,
+            limiter=health_limiter
+        )
 
     except Exception:
 
@@ -169,7 +195,7 @@ def ready():
 
 
 @app.get("/model-info")
-def model_info():
+async def model_info():
 
     snapshot = manager.snapshot()
 
@@ -192,10 +218,13 @@ def model_info():
 
 
 @app.get("/metrics", include_in_schema=False)
-def metrics():
+async def metrics():
 
     return Response(
-        content=generate_latest(),
+        content=await to_thread.run_sync(
+            generate_latest,
+            limiter=metrics_limiter
+        ),
         media_type=CONTENT_TYPE_LATEST
     )
 
@@ -290,12 +319,13 @@ async def validation_error_handler(
                 "submitted_data": input_data
             }
 
-        persisted = await run_in_threadpool(
+        persisted = await to_thread.run_sync(
             audit_error,
             input_data,
             "VALIDATION_ERROR",
             elapsed_ms(request),
-            "Request validation failed"
+            "Request validation failed",
+            limiter=audit_limiter
         )
 
         if not persisted:
@@ -324,11 +354,7 @@ async def validation_error_handler(
     )
 
 
-@app.post(
-    "/predict",
-    response_model=PredictionOutput
-)
-def predict(
+def execute_prediction(
     payload: PropertyInput,
     request: Request
 ):
@@ -416,3 +442,71 @@ def predict(
         latency_ms=elapsed_ms(request),
         status="SUCCESS"
     )
+
+
+@app.post(
+    "/predict",
+    response_model=PredictionOutput
+)
+async def predict(
+    payload: PropertyInput,
+    request: Request
+):
+
+    wait_started = time.perf_counter()
+
+    try:
+
+        async with admission.slot():
+
+            INFERENCE_ADMISSION_WAIT.observe(
+                time.perf_counter() - wait_started
+            )
+
+            INFERENCE_ACTIVE.inc()
+
+            try:
+
+                return await to_thread.run_sync(
+                    execute_prediction,
+                    payload,
+                    request,
+                    limiter=inference_limiter
+                )
+
+            finally:
+
+                INFERENCE_ACTIVE.dec()
+
+    except InferenceOverloaded:
+
+        INFERENCE_ADMISSION_WAIT.observe(
+            time.perf_counter() - wait_started
+        )
+
+        INFERENCE_OVERLOAD.inc()
+
+        snapshot = manager.snapshot()
+
+        persisted = await to_thread.run_sync(
+            audit_error,
+            payload.model_dump(),
+            "OVERLOADED",
+            elapsed_ms(request),
+            "Inference capacity exhausted",
+            snapshot,
+            limiter=audit_limiter
+        )
+
+        if not persisted:
+
+            raise HTTPException(
+                status_code=503,
+                detail="Audit database unavailable"
+            )
+
+        raise HTTPException(
+            status_code=429,
+            detail="Inference capacity exhausted",
+            headers={"Retry-After": "2"}
+        )
