@@ -2,7 +2,7 @@ import unittest
 
 from contextlib import contextmanager
 
-from unittest.mock import Mock, patch
+from unittest.mock import MagicMock, Mock, patch
 
 from src.ingestion import fetch_and_preserve_batch
 
@@ -16,7 +16,7 @@ class IngestionRecoveryTests(unittest.TestCase):
 
         cursor.fetchone.side_effect = responses
 
-        connection = Mock()
+        connection = MagicMock()
 
         connection.cursor.return_value.__enter__.return_value = (
             cursor
@@ -61,7 +61,10 @@ class IngestionRecoveryTests(unittest.TestCase):
 
     def test_http_error_not_recovered(self):
 
-        with self.assertRaises(RuntimeError):
+        with self.assertRaisesRegex(
+            RuntimeError,
+            "Stored batch contains an HTTP error"
+        ):
 
             self.execute([
                 ("g8-error", "HTTP_ERROR")
@@ -85,7 +88,10 @@ class IngestionRecoveryTests(unittest.TestCase):
 
     def test_unresolved_execution_blocks_api(self):
 
-        with self.assertRaises(RuntimeError):
+        with self.assertRaisesRegex(
+            RuntimeError,
+            "Existe una solicitud pendiente"
+        ):
 
             self.execute([
                 None,
