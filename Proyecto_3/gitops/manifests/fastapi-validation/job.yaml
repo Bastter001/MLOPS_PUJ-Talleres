@@ -1,0 +1,86 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: proyecto3-fastapi-validation-v2
+  namespace: mlops
+  labels:
+    app: fastapi-validation
+    project: proyecto3
+    group: "8"
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 600
+  template:
+    metadata:
+      labels:
+        app: fastapi-validation
+        project: proyecto3
+        group: "8"
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: validation
+          image: bastter/mlops-fastapi@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690
+          imagePullPolicy: IfNotPresent
+          command:
+            - python
+            - /validation/validate_v2.py
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
+          env:
+            - name: MLFLOW_TRACKING_URI
+              value: "http://mlflow:5000"
+            - name: REGISTERED_MODEL_NAME
+              value: "proyecto3-real-estate-price"
+            - name: MODEL_ALIAS
+              value: "champion"
+            - name: PROYECTO3_DB_HOST
+              value: "postgres"
+            - name: PROYECTO3_DB_NAME
+              value: "proyecto3_data"
+            - name: PROYECTO3_DB_USER
+              value: "proyecto3_inference"
+            - name: PROYECTO3_DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: proyecto3-db-credentials
+                  key: INFERENCE_PASSWORD
+            - name: MAX_CONCURRENT_INFERENCES
+              value: "4"
+            - name: INFERENCE_QUEUE_TIMEOUT
+              value: "1.0"
+            - name: DB_POOL_MIN
+              value: "2"
+            - name: DB_POOL_MAX
+              value: "10"
+            - name: DB_POOL_WAIT_SECONDS
+              value: "2.0"
+            - name: MODEL_INFERENCE_N_JOBS
+              value: "1"
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "256Mi"
+              ephemeral-storage: "256Mi"
+            limits:
+              cpu: "750m"
+              memory: "1Gi"
+              ephemeral-storage: "2Gi"
+          volumeMounts:
+            - name: validation-script
+              mountPath: /validation
+              readOnly: true
+      volumes:
+        - name: validation-script
+          configMap:
+            name: fastapi-validation-v2-script

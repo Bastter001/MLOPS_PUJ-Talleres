@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: mlops
+
+resources:
+  - job.yaml
+
+configMapGenerator:
+  - name: fastapi-validation-v2-script
+    files:
+      - validate_v2.py
