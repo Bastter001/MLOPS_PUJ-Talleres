@@ -6,6 +6,8 @@ from pathlib import Path
 
 import mlflow
 
+from src.serving_validation import validate_registered_model
+
 from src import settings
 
 from src.database import get_connection
@@ -146,7 +148,10 @@ def start_run(**context):
                 WHERE final_status IN (
                     'REQUESTING',
                     'INGESTION_UNCERTAIN',
-                    'PROMOTION_PENDING'
+                    'PROMOTION_PENDING',
+                    'RAW_STORED',
+                    'RUNNING',
+                    'FAILED'
                 )
                   AND dag_run_id <> %s
             """, (context["run_id"],))
@@ -273,6 +278,30 @@ def preprocess_task(**context):
     if quality["valid_ratio"] < policy()[
         "data_quality"
     ]["minimum_valid_ratio"]:
+
+        with get_connection() as conn:
+            with conn.cursor() as cur:
+
+                cur.execute(
+                    '''
+                    UPDATE raw_data.batches
+                    SET ingestion_status =
+                        'QUALITY_REJECTED',
+                        processed_at = NOW(),
+                        record_count = %s
+                    WHERE batch_id = %s
+                    ''',
+                    (
+                        quality["records_received"],
+                        raw["batch_id"]
+                    )
+                )
+
+                if cur.rowcount != 1:
+
+                    raise RuntimeError(
+                        "Unable to register quality rejection"
+                    )
 
         return {
             **quality,
@@ -978,6 +1007,24 @@ def promote_model_task(**context):
                     raise RuntimeError(
                         "Production run changed"
                     )
+
+                serving_report = validate_registered_model(
+                    MODEL_NAME,
+                    candidate_version
+                )
+
+                save_validation(
+                    run_id,
+                    get_batch_id(context),
+                    "SERVING_COMPATIBILITY",
+                    "PASS",
+                    serving_report
+                )
+
+                logger.info(
+                    "REGISTERED_MODEL_VALIDATION: %s",
+                    serving_report
+                )
 
                 update_run(
                     run_id,

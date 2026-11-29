@@ -120,7 +120,9 @@ def compare_candidate_with_production(
     policy
 ):
 
-    client = mlflow.tracking.MlflowClient()
+    from src.registry import get_client
+
+    client = get_client()
 
     run = client.get_run(
         candidate["run_id"]

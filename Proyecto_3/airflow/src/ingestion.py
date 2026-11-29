@@ -34,7 +34,7 @@ def fetch_and_preserve_batch(dag_run_id):
 
             cur.execute(
                 """
-                SELECT batch_id
+                SELECT batch_id, ingestion_status
                 FROM raw_data.batches
                 WHERE dag_run_id = %s
                 """,
@@ -44,9 +44,47 @@ def fetch_and_preserve_batch(dag_run_id):
             existing = cur.fetchone()
 
             if existing:
+
+                if existing[1] == "HTTP_ERROR":
+
+                    raise RuntimeError(
+                        "Stored batch contains an HTTP error"
+                    )
+
                 return {
                     "batch_id": existing[0],
                     "status": "RECOVERED"
+                }
+
+            # Recuperar tambien lotes duplicados
+            # vinculados mediante la auditoria.
+
+            cur.execute("""
+                SELECT h.batch_id,
+                       b.dag_run_id,
+                       b.ingestion_status
+                FROM audit.training_history h
+                JOIN raw_data.batches b
+                  ON b.batch_id = h.batch_id
+                WHERE h.dag_run_id = %s
+            """, (dag_run_id,))
+
+            linked = cur.fetchone()
+
+            if linked:
+
+                if linked[2] == "HTTP_ERROR":
+                    raise RuntimeError(
+                        "Associated batch contains an HTTP error"
+                    )
+
+                return {
+                    "batch_id": linked[0],
+                    "status": (
+                        "RECOVERED"
+                        if linked[1] == dag_run_id
+                        else "DUPLICATE"
+                    )
                 }
 
             cur.execute(
@@ -55,10 +93,20 @@ def fetch_and_preserve_batch(dag_run_id):
                 FROM audit.training_history
                 WHERE final_status IN (
                     'REQUESTING',
-                    'INGESTION_UNCERTAIN'
+                    'INGESTION_UNCERTAIN',
+                    'PROMOTION_PENDING'
+                )
+                OR (
+                    final_status IN (
+                        'FAILED',
+                        'RAW_STORED',
+                        'RUNNING'
+                    )
+                    AND dag_run_id <> %s
                 )
                 LIMIT 1
-                """
+                """,
+                (dag_run_id,)
             )
 
             unresolved = cur.fetchone()

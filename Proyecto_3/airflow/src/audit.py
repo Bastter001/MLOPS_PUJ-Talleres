@@ -122,6 +122,12 @@ def finish_run(dag_run_id, status):
                 (status, dag_run_id)
             )
 
+            if cur.rowcount != 1:
+
+                raise RuntimeError(
+                    "Unable to finish audit execution"
+                )
+
 
 def save_validation(
     dag_run_id,
@@ -198,11 +204,16 @@ def record_failure(dag_run_id, error_message):
                     )
                     THEN 'INGESTION_UNCERTAIN'
 
-                    WHEN final_status IN (
-                        'PROMOTION_PENDING',
-                        'PROMOTED'
-                    )
+                    WHEN final_status =
+                        'PROMOTION_PENDING'
                     THEN 'PROMOTION_PENDING'
+
+                    WHEN final_status IN (
+                        'PROMOTED',
+                        'REJECTED',
+                        'SKIPPED_TRAINING'
+                    )
+                    THEN final_status
 
                     ELSE 'FAILED'
                 END,

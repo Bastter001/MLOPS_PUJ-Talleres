@@ -236,6 +236,19 @@ def prepare_records(records):
         "records_rejected": sum(rejected.values()),
         "rejection_reasons": dict(rejected),
         "duplicate_rows": duplicates,
+
+        "rejected_ratio": (
+            sum(rejected.values()) / received
+        ),
+
+        "duplicate_ratio": (
+            duplicates / received
+        ),
+
+        "accounted_records": (
+            valid + duplicates + sum(rejected.values())
+        ),
+
         "valid_ratio": valid / received,
         "training_quality_gate": (
             valid / received >= 0.80
@@ -246,5 +259,10 @@ def prepare_records(records):
         },
         "outliers": outliers
     }
+
+    if report["accounted_records"] != received:
+        raise RuntimeError(
+            "Quality accounting mismatch"
+        )
 
     return valid_records, report

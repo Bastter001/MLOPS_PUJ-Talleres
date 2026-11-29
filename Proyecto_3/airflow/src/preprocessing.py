@@ -126,6 +126,15 @@ def process_stored_batch(batch_id, dag_run_id):
                 len(values) - inserted
             )
 
+            report["inserted_ratio"] = (
+                inserted / report["records_received"]
+            )
+
+            report["existing_hash_conflict_ratio"] = (
+                report["existing_hash_conflicts"]
+                / report["records_received"]
+            )
+
             cur.execute(
                 """
                 SELECT COUNT(*)

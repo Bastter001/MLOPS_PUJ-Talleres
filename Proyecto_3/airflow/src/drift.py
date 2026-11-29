@@ -47,7 +47,25 @@ def population_stability_index(
 
     unique = np.unique(quantiles)
 
-    if len(unique) == 1:
+    distinct_reference = np.unique(reference)
+
+    if 2 <= len(distinct_reference) <= bins:
+
+        ref_counts = np.array([
+            np.sum(reference == value)
+            for value in distinct_reference
+        ] + [0], dtype=float)
+
+        cur_counts = np.array([
+            np.sum(current == value)
+            for value in distinct_reference
+        ] + [
+            np.sum(
+                ~np.isin(current, distinct_reference)
+            )
+        ], dtype=float)
+
+    elif len(unique) == 1:
 
         value = unique[0]
 

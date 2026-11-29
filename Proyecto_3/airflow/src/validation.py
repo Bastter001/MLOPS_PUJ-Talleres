@@ -1,5 +1,7 @@
 import json
 
+from src.semantic_schema import inspect_observed_types
+
 from src import settings
 from src.database import get_connection
 
@@ -145,7 +147,12 @@ def inspect_schema(batch_id):
     missing = sorted(expected - columns)
     extra = sorted(columns - expected)
 
+    type_report = inspect_observed_types(
+        observed_types
+    )
+
     result.update({
+        "type_validation": type_report,
         "record_count": len(records),
         "columns": sorted(columns),
         "missing_columns": missing,
@@ -159,7 +166,7 @@ def inspect_schema(batch_id):
             "SCHEMA_REVIEW_REQUIRED"
             if missing or extra or any(
                 missing_by_column.values()
-            )
+            ) or not type_report["compatible"]
             else "COLUMNS_OK"
         )
     })
