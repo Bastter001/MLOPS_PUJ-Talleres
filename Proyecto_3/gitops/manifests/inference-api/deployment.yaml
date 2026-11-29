@@ -49,7 +49,7 @@ spec:
 
         - name: fastapi
 
-          image: bastter/mlops-fastapi@sha256:c0d7cd0a91de57f6a4f40a94b40f0bcf3f425ea3473feb26a363cc16225d2c97
+          image: bastter/mlops-fastapi@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690
 
           imagePullPolicy: IfNotPresent
 
@@ -102,6 +102,24 @@ spec:
 
             - name: MLFLOW_HTTP_REQUEST_MAX_RETRIES
               value: "2"
+
+            - name: MAX_CONCURRENT_INFERENCES
+              value: "4"
+
+            - name: INFERENCE_QUEUE_TIMEOUT
+              value: "1.0"
+
+            - name: DB_POOL_MIN
+              value: "2"
+
+            - name: DB_POOL_MAX
+              value: "10"
+
+            - name: DB_POOL_WAIT_SECONDS
+              value: "2.0"
+
+            - name: MODEL_INFERENCE_N_JOBS
+              value: "1"
 
             - name: OMP_NUM_THREADS
               value: "1"
