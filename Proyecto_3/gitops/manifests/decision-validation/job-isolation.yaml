@@ -1,0 +1,67 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: proyecto3-validation-isolation-v1
+  namespace: mlops-validation
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 600
+  template:
+    metadata:
+      labels:
+        app: validation-isolation
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      containers:
+        - name: validation
+          image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+          command:
+            - python
+            - -u
+            - /validation/check_isolation.py
+          env:
+            - name: DATA_API_GROUP
+              value: "8"
+            - name: DATA_API_URL
+              value: http://127.0.0.1:1
+            - name: PROYECTO3_DB_HOST
+              value: validation-postgres
+            - name: PROYECTO3_DB_PORT
+              value: "5432"
+            - name: PROYECTO3_DB_NAME
+              value: proyecto3_validation
+            - name: PROYECTO3_DB_USER
+              value: proyecto3_training
+            - name: PROYECTO3_DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: validation-db-secret
+                  key: TRAINING_PASSWORD
+            - name: MLFLOW_TRACKING_URI
+              value: http://validation-mlflow:5000
+            - name: REGISTERED_MODEL_NAME
+              value: proyecto3-validation-price
+            - name: MODEL_ALIAS
+              value: champion
+            - name: OMP_NUM_THREADS
+              value: "1"
+            - name: OPENBLAS_NUM_THREADS
+              value: "1"
+          resources:
+            requests:
+              cpu: 200m
+              memory: 512Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+          volumeMounts:
+            - name: script
+              mountPath: /validation
+              readOnly: true
+      volumes:
+        - name: script
+          configMap:
+            name: validation-isolation-script

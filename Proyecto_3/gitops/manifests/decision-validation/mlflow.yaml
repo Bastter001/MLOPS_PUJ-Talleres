@@ -1,0 +1,95 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: validation-mlflow
+  namespace: mlops-validation
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: validation-mlflow
+  template:
+    metadata:
+      labels:
+        app: validation-mlflow
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 50000
+        fsGroup: 0
+      containers:
+        - name: mlflow
+          image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+          command:
+            - mlflow
+            - server
+          args:
+            - --host
+            - "0.0.0.0"
+            - --port
+            - "5000"
+            - --workers
+            - "1"
+            - --backend-store-uri
+            - sqlite:////validation-data/mlflow.db
+            - --serve-artifacts
+            - --artifacts-destination
+            - /validation-data/artifacts
+            - --allowed-hosts
+            - validation-mlflow,validation-mlflow:5000,localhost,localhost:5000,127.0.0.1,127.0.0.1:5000
+          ports:
+            - containerPort: 5000
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 1Gi
+          startupProbe:
+            httpGet:
+              path: /health
+              port: 5000
+              httpHeaders:
+                - name: Host
+                  value: localhost
+            periodSeconds: 5
+            failureThreshold: 36
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 5000
+              httpHeaders:
+                - name: Host
+                  value: localhost
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 5000
+              httpHeaders:
+                - name: Host
+                  value: localhost
+            periodSeconds: 15
+          volumeMounts:
+            - name: data
+              mountPath: /validation-data
+      volumes:
+        - name: data
+          emptyDir:
+            sizeLimit: 1Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: validation-mlflow
+  namespace: mlops-validation
+spec:
+  selector:
+    app: validation-mlflow
+  ports:
+    - port: 5000
+      targetPort: 5000

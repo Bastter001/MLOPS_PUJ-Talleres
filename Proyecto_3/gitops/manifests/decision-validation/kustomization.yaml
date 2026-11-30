@@ -1,0 +1,26 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: mlops-validation
+
+resources:
+  - namespace.yaml
+  - network-policy.yaml
+  - postgres.yaml
+  - mlflow.yaml
+  - job-isolation.yaml
+
+configMapGenerator:
+  - name: validation-postgres-init
+    files:
+      - 01-roles.sh
+      - 02-schema.sql
+      - 03-group-8.sql
+
+  - name: validation-isolation-script
+    files:
+      - check_isolation.py
+
+generatorOptions:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"

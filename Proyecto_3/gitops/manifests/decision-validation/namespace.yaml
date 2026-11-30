@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mlops-validation
+  labels:
+    project: proyecto3
+    environment: validation
+    group: "8"

@@ -1,0 +1,100 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: validation-postgres
+  namespace: mlops-validation
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: validation-postgres
+  template:
+    metadata:
+      labels:
+        app: validation-postgres
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: postgres
+          image: postgres:16
+          ports:
+            - containerPort: 5432
+          env:
+            - name: POSTGRES_DB
+              value: proyecto3_validation
+            - name: POSTGRES_USER
+              value: validation_admin
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: validation-db-secret
+                  key: ADMIN_PASSWORD
+            - name: VALIDATION_TRAINING_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: validation-db-secret
+                  key: TRAINING_PASSWORD
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+          startupProbe:
+            exec:
+              command:
+                - pg_isready
+                - -h
+                - "127.0.0.1"
+                - -U
+                - validation_admin
+                - -d
+                - proyecto3_validation
+            periodSeconds: 5
+            failureThreshold: 30
+          readinessProbe:
+            exec:
+              command:
+                - pg_isready
+                - -h
+                - "127.0.0.1"
+                - -U
+                - validation_admin
+                - -d
+                - proyecto3_validation
+            periodSeconds: 5
+          livenessProbe:
+            exec:
+              command:
+                - pg_isready
+                - -h
+                - "127.0.0.1"
+            periodSeconds: 10
+          volumeMounts:
+            - name: data
+              mountPath: /var/lib/postgresql/data
+            - name: initialization
+              mountPath: /docker-entrypoint-initdb.d
+              readOnly: true
+      volumes:
+        - name: data
+          emptyDir:
+            sizeLimit: 1Gi
+        - name: initialization
+          configMap:
+            name: validation-postgres-init
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: validation-postgres
+  namespace: mlops-validation
+spec:
+  selector:
+    app: validation-postgres
+  ports:
+    - port: 5432
+      targetPort: 5432
