@@ -9,6 +9,7 @@ resources:
   - postgres.yaml
   - mlflow.yaml
   - job-isolation.yaml
+  - job-integration.yaml
 
 configMapGenerator:
   - name: validation-postgres-init
@@ -20,6 +21,10 @@ configMapGenerator:
   - name: validation-isolation-script
     files:
       - check_isolation.py
+
+  - name: validation-integration-script
+    files:
+      - validate_branches.py
 
 generatorOptions:
   annotations:

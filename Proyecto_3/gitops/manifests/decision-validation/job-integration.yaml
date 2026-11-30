@@ -1,0 +1,107 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: proyecto3-decision-integration-v1
+  namespace: mlops-validation
+  annotations:
+    argocd.argoproj.io/sync-wave: "2"
+  labels:
+    project: proyecto3
+    environment: validation
+    group: "8"
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 900
+  template:
+    metadata:
+      labels:
+        app: decision-integration
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 50000
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: integration
+          image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+          imagePullPolicy: IfNotPresent
+          command:
+            - bash
+            - -ec
+          args:
+            - |
+              echo "===== NETWORK ISOLATION ====="
+              python -u /isolation/check_isolation.py
+
+              echo "===== UNIT TESTS ====="
+              python -m unittest discover \
+                -s /opt/airflow/proyecto3-tests \
+                -p 'test_*.py' -v
+
+              echo "===== BRANCH INTEGRATION ====="
+              python -u /integration/validate_branches.py
+          env:
+            - name: DATA_API_GROUP
+              value: "8"
+            - name: DATA_API_URL
+              value: http://127.0.0.1:1
+            - name: PROYECTO3_DB_HOST
+              value: validation-postgres
+            - name: PROYECTO3_DB_PORT
+              value: "5432"
+            - name: PROYECTO3_DB_NAME
+              value: proyecto3_validation
+            - name: PROYECTO3_DB_USER
+              value: proyecto3_training
+            - name: PROYECTO3_DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: validation-db-secret
+                  key: TRAINING_PASSWORD
+            - name: MLFLOW_TRACKING_URI
+              value: http://validation-mlflow:5000
+            - name: MLFLOW_EXPERIMENT_NAME
+              value: controlled-branch-validation
+            - name: REGISTERED_MODEL_NAME
+              value: proyecto3-validation-price
+            - name: MODEL_ALIAS
+              value: champion
+            - name: OMP_NUM_THREADS
+              value: "1"
+            - name: OPENBLAS_NUM_THREADS
+              value: "1"
+            - name: MKL_NUM_THREADS
+              value: "1"
+            - name: PYTHONUNBUFFERED
+              value: "1"
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
+          resources:
+            requests:
+              cpu: 200m
+              memory: 512Mi
+              ephemeral-storage: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1536Mi
+              ephemeral-storage: 2Gi
+          volumeMounts:
+            - name: isolation-script
+              mountPath: /isolation
+              readOnly: true
+            - name: integration-script
+              mountPath: /integration
+              readOnly: true
+      volumes:
+        - name: isolation-script
+          configMap:
+            name: validation-isolation-script
+        - name: integration-script
+          configMap:
+            name: validation-integration-script
