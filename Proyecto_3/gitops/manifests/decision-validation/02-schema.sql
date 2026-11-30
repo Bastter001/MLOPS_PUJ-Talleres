@@ -322,4 +322,3 @@ TO proyecto3_reader;
 RESET ROLE;
 
 COMMIT;
-
