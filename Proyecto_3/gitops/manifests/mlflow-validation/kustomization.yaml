@@ -1,0 +1,16 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: mlops-validation
+
+resources:
+  - job.yaml
+
+configMapGenerator:
+  - name: mlflow-image-validation-script
+    files:
+      - validate_server.py
+
+generatorOptions:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"

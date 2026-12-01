@@ -1,0 +1,78 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: proyecto3-mlflow-validation-v3
+  namespace: mlops-validation
+  labels:
+    project: proyecto3
+    environment: validation
+    group: "8"
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 600
+  template:
+    metadata:
+      labels:
+        app: mlflow-image-validation
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: validation
+          image: bastter/mlops-mlflow@sha256:989fa0f998711864c3b686428d8a2d839528d65a4c9eb20e9447d6e641420b4c
+          imagePullPolicy: IfNotPresent
+          command:
+            - bash
+            - -ec
+          args:
+            - |
+              echo "===== USER ====="
+              id
+
+              echo "===== DEPENDENCIES ====="
+              python -m pip check
+
+              echo "===== REGRESSION TESTS ====="
+              python -m unittest discover \
+                -s /app/tests \
+                -p 'test_*.py' -v
+
+              echo "===== SERVER INTEGRATION ====="
+              python -u /validation/validate_server.py
+          env:
+            - name: OMP_NUM_THREADS
+              value: "1"
+            - name: OPENBLAS_NUM_THREADS
+              value: "1"
+            - name: MKL_NUM_THREADS
+              value: "1"
+            - name: PYTHONUNBUFFERED
+              value: "1"
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
+          resources:
+            requests:
+              cpu: 200m
+              memory: 512Mi
+              ephemeral-storage: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1536Mi
+              ephemeral-storage: 1Gi
+          volumeMounts:
+            - name: validation-script
+              mountPath: /validation
+              readOnly: true
+      volumes:
+        - name: validation-script
+          configMap:
+            name: mlflow-image-validation-script
