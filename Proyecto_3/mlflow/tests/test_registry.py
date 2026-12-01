@@ -60,7 +60,7 @@ class RegistryTests(unittest.TestCase):
 
         model = self.create_version()
 
-        self.assertEqual(model.version, "1")
+        self.assertEqual(str(model.version), "1")
 
     def test_champion_alias(self):
 
