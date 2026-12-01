@@ -1,0 +1,31 @@
+{
+  "apiVersion": "v1",
+  "kind": "Service",
+  "metadata": {
+    "name": "postgres",
+    "namespace": "mlops"
+  },
+  "spec": {
+    "clusterIP": "10.43.234.156",
+    "clusterIPs": [
+      "10.43.234.156"
+    ],
+    "internalTrafficPolicy": "Cluster",
+    "ipFamilies": [
+      "IPv4"
+    ],
+    "ipFamilyPolicy": "SingleStack",
+    "ports": [
+      {
+        "port": 5432,
+        "protocol": "TCP",
+        "targetPort": 5432
+      }
+    ],
+    "selector": {
+      "app": "postgres"
+    },
+    "sessionAffinity": "None",
+    "type": "ClusterIP"
+  }
+}

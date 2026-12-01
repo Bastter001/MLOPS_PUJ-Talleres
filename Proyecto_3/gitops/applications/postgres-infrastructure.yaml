@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: proyecto3-postgres-infrastructure
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Bastter001/MLOPS_PUJ-Talleres.git
+    targetRevision: main
+    path: Proyecto_3/gitops/manifests/postgres-infrastructure
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: mlops
+  syncPolicy:
+    syncOptions:
+      - FailOnSharedResource=true
+      - ApplyOutOfSyncOnly=true
