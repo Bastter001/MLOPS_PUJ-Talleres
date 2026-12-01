@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "model_unchanged": true,
+    "champion_version_4": true,
+    "registry_matches_fastapi": true,
+    "database_counts_unchanged": true,
+    "raw_batches_unchanged": true,
+    "clean_records_unchanged": true,
+    "no_controlled_runs": true,
+    "pod_unchanged": true
+  },
+  "database_before": {
+    "raw_batches": 4,
+    "clean_records": 402756,
+    "training_runs": 5,
+    "controlled_runs": 0
+  },
+  "database_after": {
+    "raw_batches": 4,
+    "clean_records": 402756,
+    "training_runs": 5,
+    "controlled_runs": 0
+  },
+  "pod_before": {
+    "uid": "7e370e1a-33d2-43de-a3c7-7740dc6217d0",
+    "container_id": "containerd://6d59c0e5340a72ca8d185f8256a209ece36d7b3b0e055b8cbca50d813e13a04a",
+    "restart_count": 0
+  },
+  "pod_after": {
+    "uid": "7e370e1a-33d2-43de-a3c7-7740dc6217d0",
+    "container_id": "containerd://6d59c0e5340a72ca8d185f8256a209ece36d7b3b0e055b8cbca50d813e13a04a",
+    "restart_count": 0
+  },
+  "production_integrity_confirmed": true
+}

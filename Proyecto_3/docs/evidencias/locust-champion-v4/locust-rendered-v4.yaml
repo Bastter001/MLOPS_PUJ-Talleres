@@ -1,0 +1,129 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: locust
+    project: proyecto3
+  name: locust
+  namespace: mlops
+spec:
+  ports:
+  - name: http
+    port: 8089
+    protocol: TCP
+    targetPort: http
+  selector:
+    app: locust
+  type: ClusterIP
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  labels:
+    app: locust
+    project: proyecto3
+  name: locust-reports
+  namespace: mlops
+spec:
+  accessModes:
+  - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
+  storageClassName: local-path
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: locust
+    group: "8"
+    project: proyecto3
+  name: locust
+  namespace: mlops
+spec:
+  replicas: 1
+  revisionHistoryLimit: 3
+  selector:
+    matchLabels:
+      app: locust
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      labels:
+        app: locust
+        group: "8"
+        project: proyecto3
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - --web-host
+        - 0.0.0.0
+        - --web-port
+        - "8089"
+        - --host
+        - http://inference-api:8000
+        env:
+        - name: INFERENCE_API_URL
+          value: http://inference-api:8000
+        - name: EXPECTED_MODEL_VERSION
+          value: "4"
+        image: bastter/mlops-locust@sha256:9548a75a9728cf1a8c1ae8138ec7f26e1ea6b133a133080870642ce9a0beab21
+        imagePullPolicy: IfNotPresent
+        livenessProbe:
+          failureThreshold: 3
+          httpGet:
+            path: /
+            port: http
+          periodSeconds: 20
+          timeoutSeconds: 5
+        name: locust
+        ports:
+        - containerPort: 8089
+          name: http
+          protocol: TCP
+        readinessProbe:
+          failureThreshold: 3
+          httpGet:
+            path: /
+            port: http
+          periodSeconds: 10
+          timeoutSeconds: 3
+        resources:
+          limits:
+            cpu: 500m
+            ephemeral-storage: 512Mi
+            memory: 512Mi
+          requests:
+            cpu: 100m
+            ephemeral-storage: 128Mi
+            memory: 128Mi
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
+        startupProbe:
+          failureThreshold: 36
+          httpGet:
+            path: /
+            port: http
+          periodSeconds: 5
+          timeoutSeconds: 3
+        volumeMounts:
+        - mountPath: /reports
+          name: reports
+      securityContext:
+        fsGroup: 10001
+        runAsGroup: 10001
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      terminationGracePeriodSeconds: 30
+      volumes:
+      - name: reports
+        persistentVolumeClaim:
+          claimName: locust-reports

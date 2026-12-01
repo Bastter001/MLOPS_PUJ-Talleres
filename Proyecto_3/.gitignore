@@ -10,3 +10,45 @@ data/
 artifacts/
 kubeconfig
 secrets.local.yaml
+
+# Seguridad y archivos locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.dump
+*.backup
+*.sqlite
+*.sqlite3
+*.db
+postgres-globals.sql
+*rollback-patch.json
+*credentials.json
+*credentials.yaml
+*credentials.yml
+
+# Datos y respaldos
+dataset-grupo8/
+backups/
+raw/
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Archivos temporales
+*.tmp
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Archivos generados accidentalmente
+/0
+/=

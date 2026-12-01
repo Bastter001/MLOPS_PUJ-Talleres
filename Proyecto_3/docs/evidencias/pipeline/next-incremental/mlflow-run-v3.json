@@ -1,0 +1,82 @@
+{
+  "run_id": "066ec6c47d56418aa443596c3a231cdc",
+  "experiment_id": "5",
+  "status": "FINISHED",
+  "artifact_uri": "mlflow-artifacts:/5/066ec6c47d56418aa443596c3a231cdc/artifacts",
+  "params": {
+    "algorithm": "RandomForestRegressor",
+    "model_variant": "random_forest_b",
+    "features": "bed,bath,acre_lot,house_size,state,city,zip_code",
+    "number_of_features": "7",
+    "random_state": "42",
+    "n_estimators": "100",
+    "max_depth": "16",
+    "min_samples_leaf": "5",
+    "n_jobs": "2",
+    "preprocessing_unknown_categories": "ignore",
+    "preprocessing_minimum_category_frequency": "10",
+    "preprocessing_maximum_categories": "100",
+    "train_records": "279089",
+    "validation_records": "34555",
+    "test_records": "34555",
+    "accumulated_clean_records_at_training": "398701"
+  },
+  "metrics": {
+    "training_duration_seconds": 677.4182426868938,
+    "train_mae": 42165.44711873684,
+    "train_rmse": 53371.64600457961,
+    "train_r2": 0.4277889027619466,
+    "train_mape": 49.784714837118266,
+    "validation_mae": 42487.52255397834,
+    "validation_rmse": 53723.9065771035,
+    "validation_r2": 0.4156468177728979,
+    "validation_mape": 36.909795770238894,
+    "test_mae": 42843.9330823726,
+    "test_rmse": 54232.249457756254,
+    "test_r2": 0.4073205033164401,
+    "test_mape": 50.09860157941307,
+    "production_mae": 44679.76997764924,
+    "production_rmse": 56098.654924235525,
+    "production_mae_improvement": 0.0410887723055648,
+    "production_rmse_degradation": -0.03327005734807652
+  },
+  "tags": {
+    "mlflow.user": "airflow",
+    "mlflow.source.name": "/home/airflow/.local/bin/airflow",
+    "mlflow.source.type": "LOCAL",
+    "mlflow.runName": "random_forest_b",
+    "project": "Proyecto_3",
+    "source_group": "8",
+    "dataset_layer": "CLEAN",
+    "dataset_hash": "af264700183c69b8e5ae7d39886e37316f2c71b25ef0b627b521d462619d00a8",
+    "policy_version": "1.0",
+    "git_commit": "d4f45cd10829d180b91be963a323d261b177e916",
+    "training_reason": "[{\"code\": \"DATA_GROWTH\", \"observed\": 1.368497341610479, \"threshold\": 0.2}, {\"code\": \"NEW_CATEGORIES\", \"observed\": 0.056952848944722745, \"threshold\": 0.05}]",
+    "train_dataset_hash": "4ece0f201b71c1ccf3855f6dc76a6be3a385b7d6d509f54b6c9ca32217dbc75f",
+    "validation_dataset_hash": "a6fb3d0c66bdaa897e2a513568c7b72d53abbe0db436208455ea72be3d661c5b",
+    "test_dataset_hash": "68446567e2a9058e3deb1af3df105a61fd048e325c668e1980a63319fb85e05c",
+    "phase": "incremental_training",
+    "selected_candidate": "true",
+    "reference_production_version": "2",
+    "reference_production_run_id": "d97353de7b0345b9a3c1a5dc43344afa",
+    "airflow_run_id": "grupo8_incremental_20261129T212350Z",
+    "source_batch_id": "g8-18ce47b6d1d7ac493ce29b2282e00edb8343b20150e4298691c6de816b71ec8f"
+  },
+  "artifacts": [
+    {
+      "path": "configuration",
+      "is_dir": true,
+      "file_size": null
+    },
+    {
+      "path": "datasets",
+      "is_dir": true,
+      "file_size": null
+    },
+    {
+      "path": "reports",
+      "is_dir": true,
+      "file_size": null
+    }
+  ]
+}

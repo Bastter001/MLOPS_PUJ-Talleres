@@ -1,0 +1,1342 @@
+build-airflow	Set up job	﻿2026-11-28T20:16:29.7402371Z Current runner version: '2.338.2'
+build-airflow	Set up job	2026-11-28T20:16:29.7428690Z ##[group]Runner Image Provisioner
+build-airflow	Set up job	2026-11-28T20:16:29.7429635Z Hosted Compute Agent
+build-airflow	Set up job	2026-11-28T20:16:29.7430452Z Version: 20261111.635
+build-airflow	Set up job	2026-11-28T20:16:29.7431178Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build-airflow	Set up job	2026-11-28T20:16:29.7432059Z Build Date: 2026-11-11T01:49:01Z
+build-airflow	Set up job	2026-11-28T20:16:29.7432838Z Worker ID: {0dc64594-7f7d-4a27-9f8e-216278cd9e07}
+build-airflow	Set up job	2026-11-28T20:16:29.7433674Z Region: eastus
+build-airflow	Set up job	2026-11-28T20:16:29.7434426Z Cloud: Azure
+build-airflow	Set up job	2026-11-28T20:16:29.7435031Z ##[endgroup]
+build-airflow	Set up job	2026-11-28T20:16:29.7436969Z ##[group]Operating System
+build-airflow	Set up job	2026-11-28T20:16:29.7437729Z Ubuntu
+build-airflow	Set up job	2026-11-28T20:16:29.7438467Z 26.04.1
+build-airflow	Set up job	2026-11-28T20:16:29.7439072Z LTS
+build-airflow	Set up job	2026-11-28T20:16:29.7439651Z ##[endgroup]
+build-airflow	Set up job	2026-11-28T20:16:29.7440326Z ##[group]Runner Image
+build-airflow	Set up job	2026-11-28T20:16:29.7440997Z Image: ubuntu-26.04
+build-airflow	Set up job	2026-11-28T20:16:29.7442104Z Version: 20261122.9.1
+build-airflow	Set up job	2026-11-28T20:16:29.7443387Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build-airflow	Set up job	2026-11-28T20:16:29.7445721Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build-airflow	Set up job	2026-11-28T20:16:29.7446929Z ##[endgroup]
+build-airflow	Set up job	2026-11-28T20:16:29.7448253Z ##[group]GITHUB_TOKEN Permissions
+build-airflow	Set up job	2026-11-28T20:16:29.7450504Z Contents: read
+build-airflow	Set up job	2026-11-28T20:16:29.7451316Z Metadata: read
+build-airflow	Set up job	2026-11-28T20:16:29.7451988Z ##[endgroup]
+build-airflow	Set up job	2026-11-28T20:16:29.7454136Z Secret source: Actions
+build-airflow	Set up job	2026-11-28T20:16:29.7455332Z Cache mode: write
+build-airflow	Set up job	2026-11-28T20:16:29.7457276Z Prepare workflow directory
+build-airflow	Set up job	2026-11-28T20:16:29.7824703Z Prepare all required actions
+build-airflow	Set up job	2026-11-28T20:16:29.7888712Z Getting action download info
+build-airflow	Set up job	2026-11-28T20:16:29.9692902Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build-airflow	Set up job	2026-11-28T20:16:30.1173179Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+build-airflow	Set up job	2026-11-28T20:16:30.2924428Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+build-airflow	Set up job	2026-11-28T20:16:30.4716313Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+build-airflow	Set up job	2026-11-28T20:16:30.7263383Z Complete job name: build-airflow
+build-airflow	Checkout repository	﻿2026-11-28T20:16:30.8282069Z ##[group]Run actions/checkout@v4
+build-airflow	Checkout repository	2026-11-28T20:16:30.8283339Z with:
+build-airflow	Checkout repository	2026-11-28T20:16:30.8284037Z   repository: Bastter001/MLOPS_PUJ-Talleres
+build-airflow	Checkout repository	2026-11-28T20:16:30.8289677Z   token: ***
+build-airflow	Checkout repository	2026-11-28T20:16:30.8290292Z   ssh-strict: true
+build-airflow	Checkout repository	2026-11-28T20:16:30.8290976Z   ssh-user: git
+build-airflow	Checkout repository	2026-11-28T20:16:30.8291647Z   persist-credentials: true
+build-airflow	Checkout repository	2026-11-28T20:16:30.8292316Z   clean: true
+build-airflow	Checkout repository	2026-11-28T20:16:30.8292983Z   sparse-checkout-cone-mode: true
+build-airflow	Checkout repository	2026-11-28T20:16:30.8293731Z   fetch-depth: 1
+build-airflow	Checkout repository	2026-11-28T20:16:30.8294534Z   fetch-tags: false
+build-airflow	Checkout repository	2026-11-28T20:16:30.8295176Z   show-progress: true
+build-airflow	Checkout repository	2026-11-28T20:16:30.8295984Z   lfs: false
+build-airflow	Checkout repository	2026-11-28T20:16:30.8296626Z   submodules: false
+build-airflow	Checkout repository	2026-11-28T20:16:30.8297289Z   set-safe-directory: true
+build-airflow	Checkout repository	2026-11-28T20:16:30.8298044Z   allow-unsafe-pr-checkout: false
+build-airflow	Checkout repository	2026-11-28T20:16:30.8299079Z ##[endgroup]
+build-airflow	Checkout repository	2026-11-28T20:16:31.2641451Z Syncing repository: Bastter001/MLOPS_PUJ-Talleres
+build-airflow	Checkout repository	2026-11-28T20:16:31.2643847Z ##[group]Getting Git version info
+build-airflow	Checkout repository	2026-11-28T20:16:31.2645002Z Working directory is '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-airflow	Checkout repository	2026-11-28T20:16:31.2646945Z [command]/usr/bin/git version
+build-airflow	Checkout repository	2026-11-28T20:16:31.2704081Z git version 2.56.1
+build-airflow	Checkout repository	2026-11-28T20:16:31.2725877Z ##[endgroup]
+build-airflow	Checkout repository	2026-11-28T20:16:31.2741325Z Temporarily overriding HOME='/home/runner/work/_temp/cca35152-b16f-4984-8954-021eed4795f8' before making global git config changes
+build-airflow	Checkout repository	2026-11-28T20:16:31.2744467Z Adding repository directory to the temporary git global config as a safe directory
+build-airflow	Checkout repository	2026-11-28T20:16:31.2747728Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-airflow	Checkout repository	2026-11-28T20:16:31.2824042Z Deleting the contents of '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-airflow	Checkout repository	2026-11-28T20:16:31.2827591Z ##[group]Initializing the repository
+build-airflow	Checkout repository	2026-11-28T20:16:31.2832394Z [command]/usr/bin/git init /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-airflow	Checkout repository	2026-11-28T20:16:31.2951062Z hint: Using 'master' as the name for the initial branch. This default branch name
+build-airflow	Checkout repository	2026-11-28T20:16:31.2953588Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build-airflow	Checkout repository	2026-11-28T20:16:31.2956245Z hint: to use in all of your new repositories, which will suppress this warning,
+build-airflow	Checkout repository	2026-11-28T20:16:31.2958307Z hint: call:
+build-airflow	Checkout repository	2026-11-28T20:16:31.2959606Z hint:
+build-airflow	Checkout repository	2026-11-28T20:16:31.2961290Z hint: 	git config --global init.defaultBranch <name>
+build-airflow	Checkout repository	2026-11-28T20:16:31.2963332Z hint:
+build-airflow	Checkout repository	2026-11-28T20:16:31.2965776Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build-airflow	Checkout repository	2026-11-28T20:16:31.2968991Z hint: 'development'. The just-created branch can be renamed via this command:
+build-airflow	Checkout repository	2026-11-28T20:16:31.2971128Z hint:
+build-airflow	Checkout repository	2026-11-28T20:16:31.2987030Z hint: 	git branch -m <name>
+build-airflow	Checkout repository	2026-11-28T20:16:31.2988397Z hint:
+build-airflow	Checkout repository	2026-11-28T20:16:31.2990122Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build-airflow	Checkout repository	2026-11-28T20:16:31.2992810Z Initialized empty Git repository in /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres/.git/
+build-airflow	Checkout repository	2026-11-28T20:16:31.2997617Z [command]/usr/bin/git remote add origin https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-airflow	Checkout repository	2026-11-28T20:16:31.3148909Z ##[endgroup]
+build-airflow	Checkout repository	2026-11-28T20:16:31.3150981Z ##[group]Disabling automatic garbage collection
+build-airflow	Checkout repository	2026-11-28T20:16:31.3153360Z [command]/usr/bin/git config --local gc.auto 0
+build-airflow	Checkout repository	2026-11-28T20:16:31.3208239Z ##[endgroup]
+build-airflow	Checkout repository	2026-11-28T20:16:31.3209326Z ##[group]Setting up auth
+build-airflow	Checkout repository	2026-11-28T20:16:31.3210579Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-airflow	Checkout repository	2026-11-28T20:16:31.3240360Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-airflow	Checkout repository	2026-11-28T20:16:31.3905943Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-airflow	Checkout repository	2026-11-28T20:16:31.3944730Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-airflow	Checkout repository	2026-11-28T20:16:31.4238813Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-airflow	Checkout repository	2026-11-28T20:16:31.4278603Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-airflow	Checkout repository	2026-11-28T20:16:31.4562906Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build-airflow	Checkout repository	2026-11-28T20:16:31.4604337Z ##[endgroup]
+build-airflow	Checkout repository	2026-11-28T20:16:31.4607055Z ##[group]Fetching the repository
+build-airflow	Checkout repository	2026-11-28T20:16:31.4616617Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8924033f9b14c10e3e237ff406f68b979f5e9bbb:refs/remotes/origin/main
+build-airflow	Checkout repository	2026-11-28T20:16:36.7240077Z From https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-airflow	Checkout repository	2026-11-28T20:16:36.7241903Z  * [new ref]         8924033f9b14c10e3e237ff406f68b979f5e9bbb -> origin/main
+build-airflow	Checkout repository	2026-11-28T20:16:36.7247970Z ##[endgroup]
+build-airflow	Checkout repository	2026-11-28T20:16:36.7248808Z ##[group]Determining the checkout info
+build-airflow	Checkout repository	2026-11-28T20:16:36.7250074Z ##[endgroup]
+build-airflow	Checkout repository	2026-11-28T20:16:36.7256511Z [command]/usr/bin/git sparse-checkout disable
+build-airflow	Checkout repository	2026-11-28T20:16:36.7315187Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build-airflow	Checkout repository	2026-11-28T20:16:36.7347149Z ##[group]Checking out the ref
+build-airflow	Checkout repository	2026-11-28T20:16:36.7351308Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build-airflow	Checkout repository	2026-11-28T20:16:37.8125816Z Updating files:  34% (320/940)
+build-airflow	Checkout repository	2026-11-28T20:16:37.9342036Z Updating files:  35% (329/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.0379317Z Updating files:  36% (339/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.1217613Z Updating files:  37% (348/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.2001704Z Updating files:  38% (358/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.3029095Z Updating files:  39% (367/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.4181091Z Updating files:  40% (376/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.5152446Z Updating files:  41% (386/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.6247574Z Updating files:  42% (395/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.6790426Z Updating files:  43% (405/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.7492691Z Updating files:  44% (414/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.7701556Z Updating files:  44% (419/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.8654640Z Updating files:  45% (423/940)
+build-airflow	Checkout repository	2026-11-28T20:16:38.9383637Z Updating files:  46% (433/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.0405771Z Updating files:  47% (442/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.1242220Z Updating files:  48% (452/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.2154078Z Updating files:  49% (461/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.3349462Z Updating files:  50% (470/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.4235927Z Updating files:  51% (480/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.5005612Z Updating files:  52% (489/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.5509300Z Updating files:  53% (499/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.6110533Z Updating files:  54% (508/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.7151183Z Updating files:  55% (517/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.7416843Z Updating files:  56% (527/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.8340690Z Updating files:  56% (529/940)
+build-airflow	Checkout repository	2026-11-28T20:16:39.9362835Z Updating files:  57% (536/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.0255306Z Updating files:  58% (546/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.0900412Z Updating files:  59% (555/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.2117703Z Updating files:  60% (564/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.3222526Z Updating files:  61% (574/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.4180510Z Updating files:  62% (583/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.5131194Z Updating files:  63% (593/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.5966768Z Updating files:  64% (602/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.6856437Z Updating files:  65% (611/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.7590401Z Updating files:  66% (621/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.8046698Z Updating files:  67% (630/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.8624899Z Updating files:  68% (640/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.8975760Z Updating files:  69% (649/940)
+build-airflow	Checkout repository	2026-11-28T20:16:40.9502211Z Updating files:  70% (658/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0094243Z Updating files:  71% (668/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0101020Z Updating files:  72% (677/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0105933Z Updating files:  73% (687/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0111902Z Updating files:  74% (696/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0119012Z Updating files:  75% (705/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0123594Z Updating files:  76% (715/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0129733Z Updating files:  77% (724/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0134509Z Updating files:  78% (734/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0144566Z Updating files:  79% (743/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0157689Z Updating files:  80% (752/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0162978Z Updating files:  81% (762/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0190521Z Updating files:  82% (771/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0198873Z Updating files:  83% (781/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0207479Z Updating files:  84% (790/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.0216265Z Updating files:  85% (799/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.1398774Z Updating files:  86% (809/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.2821135Z Updating files:  87% (818/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.3740123Z Updating files:  88% (828/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.4578641Z Updating files:  89% (837/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.5204154Z Updating files:  90% (846/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.6020313Z Updating files:  91% (856/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.7222253Z Updating files:  92% (865/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.7479541Z Updating files:  93% (875/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.8096953Z Updating files:  93% (878/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.8885601Z Updating files:  94% (884/940)
+build-airflow	Checkout repository	2026-11-28T20:16:41.9476936Z Updating files:  95% (893/940)
+build-airflow	Checkout repository	2026-11-28T20:16:42.0008096Z Updating files:  96% (903/940)
+build-airflow	Checkout repository	2026-11-28T20:16:42.0039398Z Updating files:  97% (912/940)
+build-airflow	Checkout repository	2026-11-28T20:16:42.0045786Z Updating files:  98% (922/940)
+build-airflow	Checkout repository	2026-11-28T20:16:42.0049989Z Updating files:  99% (931/940)
+build-airflow	Checkout repository	2026-11-28T20:16:42.0050544Z Updating files: 100% (940/940)
+build-airflow	Checkout repository	2026-11-28T20:16:42.0051068Z Updating files: 100% (940/940), done.
+build-airflow	Checkout repository	2026-11-28T20:16:42.0080590Z Switched to a new branch 'main'
+build-airflow	Checkout repository	2026-11-28T20:16:42.0086857Z branch 'main' set up to track 'origin/main'.
+build-airflow	Checkout repository	2026-11-28T20:16:42.0204798Z ##[endgroup]
+build-airflow	Checkout repository	2026-11-28T20:16:42.0263735Z [command]/usr/bin/git log -1 --format=%H
+build-airflow	Checkout repository	2026-11-28T20:16:42.0293793Z 8924033f9b14c10e3e237ff406f68b979f5e9bbb
+build-airflow	Set up Docker Buildx	﻿2026-11-28T20:16:42.0561642Z ##[group]Run docker/setup-buildx-action@v3
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.0562000Z with:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.0562229Z   driver: docker-container
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.0562485Z   use: true
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.0562698Z   keep-state: false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.0562931Z   cache-binary: true
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.0563171Z   cleanup: true
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.0563387Z   install: false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.0563612Z ##[endgroup]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.3176449Z (node:2400) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.3177885Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.3257705Z ##[group]Docker info
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.3284369Z [command]/usr/bin/docker version
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4643688Z Client: Docker Engine - Community
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4644536Z  Version:           29.4.2
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4645261Z  API version:       1.54
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4646100Z  Go version:        go1.26.2
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4646857Z  Git commit:        055a478
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4647725Z  Built:             Fri May  1 10:24:04 2026
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4648601Z  OS/Arch:           linux/amd64
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4649390Z  Context:           default
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4649866Z 
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4650491Z Server: Docker Engine - Community
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4652661Z  Engine:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4653455Z   Version:          29.4.2
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4654028Z   API version:      1.54 (minimum version 1.40)
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4654627Z   Go version:       go1.26.2
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4654951Z   Git commit:       d329809
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4655279Z   Built:            Fri May  1 10:24:04 2026
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4655982Z   OS/Arch:          linux/amd64
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4656413Z   Experimental:     false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4656894Z  containerd:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4657339Z   Version:          v2.4.2
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4657895Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4658315Z  runc:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4658572Z   Version:          1.5.3
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4658883Z   GitCommit:        v1.5.3-0-g46365c62
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4659231Z  docker-init:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4659492Z   Version:          0.19.0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4659792Z   GitCommit:        de40ad0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.4697340Z [command]/usr/bin/docker info
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9595004Z Client: Docker Engine - Community
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9595733Z  Version:    29.4.2
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9596101Z  Context:    default
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9596462Z  Debug Mode: false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9596831Z  Plugins:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9597174Z   buildx: Docker Buildx (Docker Inc.)
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9597626Z     Version:  v0.39.1
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9598119Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9598696Z   compose: Docker Compose (Docker Inc.)
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9599220Z     Version:  v5.1.3
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9599782Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9600446Z 
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9600617Z Server:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9600988Z  Containers: 0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9601385Z   Running: 0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9601777Z   Paused: 0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9602160Z   Stopped: 0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9602551Z  Images: 6
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9602945Z  Server Version: 29.4.2
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9603259Z  Storage Driver: overlayfs
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9603606Z   driver-type: io.containerd.snapshotter.v1
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9604006Z  Logging Driver: json-file
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9604431Z  Cgroup Driver: systemd
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9604741Z  Cgroup Version: 2
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9605011Z  Plugins:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9605260Z   Volume: local
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9605825Z   Network: bridge host ipvlan macvlan null overlay
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9606388Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9607239Z  CDI spec directories:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9607519Z   /etc/cdi
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9607762Z   /var/run/cdi
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9608237Z  Swarm: inactive
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9608533Z  Runtimes: io.containerd.runc.v2 runc
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9608992Z  Default Runtime: runc
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9609451Z  Init Binary: docker-init
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9610108Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9610845Z  runc version: v1.5.3-0-g46365c62
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9611496Z  init version: de40ad0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9611972Z  Security Options:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9612407Z   apparmor
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9612745Z   seccomp
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9613119Z    Profile: builtin
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9613522Z   cgroupns
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9613852Z  Kernel Version: 7.0.0-1020-azure
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9614299Z  Operating System: Ubuntu 26.04.1 LTS
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9614797Z  OSType: linux
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9615223Z  Architecture: x86_64
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9615883Z  CPUs: 4
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9616239Z  Total Memory: 15.61GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9616638Z  Name: runnervm3lb7s
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9617032Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9617548Z  Docker Root Dir: /var/lib/docker
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9618002Z  Debug Mode: false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9618414Z  Username: githubactions
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9618841Z  Experimental: false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9619305Z  Insecure Registries:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9624765Z   ::1/128
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9625166Z   127.0.0.0/8
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9625945Z  Live Restore Enabled: false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9626465Z  Firewall Backend: iptables
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9626777Z 
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:42.9627457Z ##[endgroup]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.0614467Z ##[group]Buildx version
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.0648291Z [command]/usr/bin/docker buildx version
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1334682Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1376281Z ##[endgroup]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1576155Z ##[group]Inspecting default docker context
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1771224Z [
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1771731Z   {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1772144Z     "Name": "default",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1772707Z     "Metadata": {},
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1773139Z     "Endpoints": {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1773611Z       "docker": {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1774116Z         "Host": "unix:///var/run/docker.sock",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1774707Z         "SkipTLSVerify": false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1775198Z       }
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1775781Z     },
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1776237Z     "TLSMaterial": {},
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1776703Z     "Storage": {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1777171Z       "MetadataPath": "<IN MEMORY>",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1777766Z       "TLSPath": "<IN MEMORY>"
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1778254Z     }
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1778637Z   }
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1778998Z ]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1779863Z ##[endgroup]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.1780538Z ##[group]Creating a new builder instance
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.3377229Z [command]/usr/bin/docker buildx create --name builder-2c79a791-171a-4cad-8b30-20448cdff8ac --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.4110595Z builder-2c79a791-171a-4cad-8b30-20448cdff8ac
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.4158108Z ##[endgroup]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.4158805Z ##[group]Booting builder
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.4197962Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-2c79a791-171a-4cad-8b30-20448cdff8ac
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.4846350Z #1 [internal] booting buildkit
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:43.6342982Z #1 pulling image moby/buildkit:buildx-stable-1
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:45.3297226Z #1 pulling image moby/buildkit:buildx-stable-1 1.8s done
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:45.9060276Z #1 creating container buildx_buildkit_builder-2c79a791-171a-4cad-8b30-20448cdff8ac0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.6476075Z #1 creating container buildx_buildkit_builder-2c79a791-171a-4cad-8b30-20448cdff8ac0 3.7s done
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.6820179Z #1 DONE 6.2s
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7204796Z Name:          builder-2c79a791-171a-4cad-8b30-20448cdff8ac
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7206231Z Driver:        docker-container
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7206738Z Last Activity: 2026-11-28 20:16:43 +0000 UTC
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7207441Z 
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7207553Z Nodes:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7207922Z Name:                  builder-2c79a791-171a-4cad-8b30-20448cdff8ac0
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7208427Z Endpoint:              unix:///var/run/docker.sock
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7208840Z Status:                running
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7209558Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7210308Z BuildKit version:      v0.35.1
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7210758Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/386
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7211239Z Labels:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7211579Z  org.mobyproject.buildkit.worker.executor:         oci
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7212095Z  org.mobyproject.buildkit.worker.hostname:         0084c0fc9050
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7212587Z  org.mobyproject.buildkit.worker.network:          host
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7213062Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7213554Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7214052Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7214456Z GC Policy rule#0:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7214697Z  All:            false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7215095Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7215847Z  Keep Duration:  48h0m0s
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7216114Z  Max Used Space: 488.3MiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7216372Z GC Policy rule#1:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7216616Z  All:            false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7216862Z  Keep Duration:  1440h0m0s
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7217140Z  Reserved Space: 9.313GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7217398Z  Max Used Space: 93.13GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7217654Z  Min Free Space: 27.01GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7217910Z GC Policy rule#2:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7218153Z  All:            false
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7218396Z  Reserved Space: 9.313GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7218650Z  Max Used Space: 93.13GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7218908Z  Min Free Space: 27.01GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7219161Z GC Policy rule#3:
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7219393Z  All:            true
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7219630Z  Reserved Space: 9.313GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7219883Z  Max Used Space: 93.13GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7220133Z  Min Free Space: 27.01GiB
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.7292933Z ##[endgroup]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8403081Z ##[group]Inspect builder
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8467264Z {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8467701Z   "nodes": [
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8468130Z     {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8468723Z       "name": "builder-2c79a791-171a-4cad-8b30-20448cdff8ac0",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8469606Z       "endpoint": "unix:///var/run/docker.sock",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8470314Z       "status": "running",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8471526Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8472809Z       "buildkit": "v0.35.1",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8473606Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/386",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8474464Z       "features": {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8475193Z         "Automatically load images to the Docker Engine image store": true,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8476304Z         "Cache export": true,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8476868Z         "Direct push": true,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8477434Z         "Docker exporter": true,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8478090Z         "Multi-platform build": true,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8478735Z         "OCI exporter": true
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8479085Z       },
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8479374Z       "labels": {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8479778Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8480395Z         "org.mobyproject.buildkit.worker.hostname": "0084c0fc9050",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8481049Z         "org.mobyproject.buildkit.worker.network": "host",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8481971Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8482650Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8483483Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8484035Z       },
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8484302Z       "gcPolicy": [
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8484570Z         {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8484820Z           "all": false,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8485104Z           "filter": [
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8485776Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8486302Z           ],
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8486552Z           "keepDuration": "48h0m0s",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8486907Z           "maxUsedSpace": "488.3MiB"
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8487224Z         },
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8487461Z         {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8487724Z           "all": false,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8488016Z           "keepDuration": "1440h0m0s",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8488360Z           "reservedSpace": "9.313GiB",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8488688Z           "maxUsedSpace": "93.13GiB",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8489015Z           "minFreeSpace": "27.01GiB"
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8489317Z         },
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8489533Z         {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8489752Z           "all": false,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8490020Z           "reservedSpace": "9.313GiB",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8490365Z           "maxUsedSpace": "93.13GiB",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8490687Z           "minFreeSpace": "27.01GiB"
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8490981Z         },
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8491192Z         {
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8491414Z           "all": true,
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8491689Z           "reservedSpace": "9.313GiB",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8492007Z           "maxUsedSpace": "93.13GiB",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8492322Z           "minFreeSpace": "27.01GiB"
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8492616Z         }
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8492856Z       ]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8493107Z     }
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8493355Z   ],
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8493678Z   "name": "builder-2c79a791-171a-4cad-8b30-20448cdff8ac",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8494110Z   "driver": "docker-container",
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8494455Z   "lastActivity": "2026-11-28T20:16:43.000Z"
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8494822Z }
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8495318Z ##[endgroup]
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8495958Z ##[group]BuildKit version
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8496342Z builder-2c79a791-171a-4cad-8b30-20448cdff8ac0: v0.35.1
+build-airflow	Set up Docker Buildx	2026-11-28T20:16:49.8496952Z ##[endgroup]
+build-airflow	Login to DockerHub	﻿2026-11-28T20:16:49.8679080Z ##[group]Run docker/login-action@v3
+build-airflow	Login to DockerHub	2026-11-28T20:16:49.8679445Z with:
+build-airflow	Login to DockerHub	2026-11-28T20:16:49.8679854Z   username: ***
+build-airflow	Login to DockerHub	2026-11-28T20:16:49.8680165Z   password: ***
+build-airflow	Login to DockerHub	2026-11-28T20:16:49.8680396Z   logout: true
+build-airflow	Login to DockerHub	2026-11-28T20:16:49.8680620Z ##[endgroup]
+build-airflow	Login to DockerHub	2026-11-28T20:16:50.1875202Z Logging into docker.io...
+build-airflow	Login to DockerHub	2026-11-28T20:16:50.1899521Z (node:2886) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-airflow	Login to DockerHub	2026-11-28T20:16:50.1900813Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-airflow	Login to DockerHub	2026-11-28T20:16:50.3166310Z Login Succeeded!
+build-airflow	Build and publish Airflow	﻿2026-11-28T20:16:50.3423487Z ##[group]Run docker/build-push-action@v6
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3423849Z with:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3424100Z   context: ./Proyecto_3/airflow
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3424404Z   file: ./Proyecto_3/airflow/Dockerfile
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3424719Z   platforms: linux/amd64
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3424980Z   push: true
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3425284Z   build-args: GIT_SHA=8924033f9b14c10e3e237ff406f68b979f5e9bbb
+build-airflow	Build and publish Airflow	
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3426123Z   tags: ***/mlops-airflow:8924033f9b14c10e3e237ff406f68b979f5e9bbb
+build-airflow	Build and publish Airflow	
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3426528Z   cache-from: type=gha
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3426792Z   cache-to: type=gha,mode=max
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3427081Z   load: false
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3427298Z   no-cache: false
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3427552Z   pull: false
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3430913Z   github-token: ***
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.3431168Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.5935034Z (node:2906) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.5937106Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.5956759Z ##[group]GitHub Actions runtime token ACs
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.5964467Z refs/heads/main: read/write
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.5965736Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.5966680Z ##[group]Docker info
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6046415Z [command]/usr/bin/docker version
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6389371Z Client: Docker Engine - Community
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6390693Z  Version:           29.4.2
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6391336Z  API version:       1.54
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6391984Z  Go version:        go1.26.2
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6392560Z  Git commit:        055a478
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6393146Z  Built:             Fri May  1 10:24:04 2026
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6393790Z  OS/Arch:           linux/amd64
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6394358Z  Context:           default
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6394774Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6395112Z Server: Docker Engine - Community
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6395911Z  Engine:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6396430Z   Version:          29.4.2
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6397073Z   API version:      1.54 (minimum version 1.40)
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6397758Z   Go version:       go1.26.2
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6398315Z   Git commit:       d329809
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6398908Z   Built:            Fri May  1 10:24:04 2026
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6399547Z   OS/Arch:          linux/amd64
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6400121Z   Experimental:     false
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6400658Z  containerd:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6401139Z   Version:          v2.4.2
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6401785Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6402494Z  runc:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6402963Z   Version:          1.5.3
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6403521Z   GitCommit:        v1.5.3-0-g46365c62
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6404928Z  docker-init:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6405960Z   Version:          0.19.0
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6406688Z   GitCommit:        de40ad0
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.6446608Z [command]/usr/bin/docker info
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7302352Z Client: Docker Engine - Community
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7302948Z  Version:    29.4.2
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7303352Z  Context:    default
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7303743Z  Debug Mode: false
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7304077Z  Plugins:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7304416Z   buildx: Docker Buildx (Docker Inc.)
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7304873Z     Version:  v0.39.1
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7305535Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7306174Z   compose: Docker Compose (Docker Inc.)
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7306660Z     Version:  v5.1.3
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7307183Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7307597Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7307730Z Server:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7308023Z  Containers: 1
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7308344Z   Running: 1
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7308647Z   Paused: 0
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7308949Z   Stopped: 0
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7309306Z  Images: 7
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7309682Z  Server Version: 29.4.2
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7310087Z  Storage Driver: overlayfs
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7310567Z   driver-type: io.containerd.snapshotter.v1
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7311645Z  Logging Driver: json-file
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7312047Z  Cgroup Driver: systemd
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7312417Z  Cgroup Version: 2
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7312756Z  Plugins:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7313069Z   Volume: local
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7313475Z   Network: bridge host ipvlan macvlan null overlay
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7314185Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7314855Z  CDI spec directories:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7315214Z   /etc/cdi
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7315725Z   /var/run/cdi
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7316051Z  Swarm: inactive
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7316440Z  Runtimes: io.containerd.runc.v2 runc
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7316922Z  Default Runtime: runc
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7317323Z  Init Binary: docker-init
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7317868Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7318494Z  runc version: v1.5.3-0-g46365c62
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7319267Z  init version: de40ad0
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7319662Z  Security Options:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7320030Z   apparmor
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7320343Z   seccomp
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7320676Z    Profile: builtin
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7321015Z   cgroupns
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7321345Z  Kernel Version: 7.0.0-1020-azure
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7321804Z  Operating System: Ubuntu 26.04.1 LTS
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7322254Z  OSType: linux
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7322601Z  Architecture: x86_64
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7322962Z  CPUs: 4
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7323286Z  Total Memory: 15.61GiB
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7323671Z  Name: runnervm3lb7s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7324059Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7324535Z  Docker Root Dir: /var/lib/docker
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7324967Z  Debug Mode: false
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7361091Z  Username: ***
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7361587Z  Experimental: false
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7361988Z  Insecure Registries:
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7362400Z   ::1/128
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7362719Z   127.0.0.0/8
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7363101Z  Live Restore Enabled: false
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7363552Z  Firewall Backend: iptables
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7363827Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7366407Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7369710Z ##[group]Proxy configuration
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7373602Z No proxy configuration found
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.7379085Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.8190218Z ##[group]Buildx version
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.8218803Z [command]/usr/bin/docker buildx version
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.8830714Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.8871650Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.8872381Z ##[group]Builder info
+build-airflow	Build and publish Airflow	2026-11-28T20:16:50.9999702Z {
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0000305Z   "nodes": [
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0002233Z     {
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0003362Z       "name": "builder-2c79a791-171a-4cad-8b30-20448cdff8ac0",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0004899Z       "endpoint": "unix:///var/run/docker.sock",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0006145Z       "status": "running",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0007877Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0009335Z       "buildkit": "v0.35.1",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0010220Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/386",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0011204Z       "features": {
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0011964Z         "Automatically load images to the Docker Engine image store": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0013042Z         "Cache export": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0013731Z         "Direct push": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0014416Z         "Docker exporter": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0015167Z         "Multi-platform build": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0016266Z         "OCI exporter": true
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0016848Z       },
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0017346Z       "labels": {
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0018025Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0019049Z         "org.mobyproject.buildkit.worker.hostname": "0084c0fc9050",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0020131Z         "org.mobyproject.buildkit.worker.network": "host",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0021669Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0022883Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0024009Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0024955Z       },
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0025816Z       "gcPolicy": [
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0026463Z         {
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0027015Z           "all": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0027564Z           "filter": [
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0028349Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0029373Z           ],
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0030010Z           "keepDuration": "48h0m0s",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0030704Z           "maxUsedSpace": "488.3MiB"
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0031383Z         },
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0031950Z         {
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0032509Z           "all": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0033595Z           "keepDuration": "1440h0m0s",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0034414Z           "reservedSpace": "9.313GiB",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0035305Z           "maxUsedSpace": "93.13GiB",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0036190Z           "minFreeSpace": "27.01GiB"
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0036845Z         },
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0037404Z         {
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0038065Z           "all": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0038774Z           "reservedSpace": "9.313GiB",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0039544Z           "maxUsedSpace": "93.13GiB",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0040368Z           "minFreeSpace": "27.01GiB"
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0041050Z         },
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0041542Z         {
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0042036Z           "all": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0042661Z           "reservedSpace": "9.313GiB",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0043461Z           "maxUsedSpace": "93.13GiB",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0044190Z           "minFreeSpace": "27.01GiB"
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0044852Z         }
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0045919Z       ]
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0046557Z     }
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0047198Z   ],
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0047900Z   "name": "builder-2c79a791-171a-4cad-8b30-20448cdff8ac",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0048782Z   "driver": "docker-container",
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0049492Z   "lastActivity": "2026-11-28T20:16:43.000Z"
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0050135Z }
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.0051137Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.1946048Z [command]/usr/bin/docker buildx build --build-arg GIT_SHA=8924033f9b14c10e3e237ff406f68b979f5e9bbb --cache-from type=gha --cache-to type=gha,mode=max --file ./Proyecto_3/airflow/Dockerfile --iidfile /home/runner/work/_temp/docker-actions-toolkit-1Vaheq/build-iidfile-dbb7786d6e.txt --platform linux/amd64 --attest type=provenance,mode=max,builder-id=https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46185522279/attempts/1 --tag ***/mlops-airflow:8924033f9b14c10e3e237ff406f68b979f5e9bbb --metadata-file /home/runner/work/_temp/docker-actions-toolkit-1Vaheq/build-metadata-94acd040ff.json --push ./Proyecto_3/airflow
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5168927Z #0 building with "builder-2c79a791-171a-4cad-8b30-20448cdff8ac" instance using docker-container driver
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5169874Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5170131Z #1 [internal] load build definition from Dockerfile
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5170738Z #1 transferring dockerfile: 868B done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5171216Z #1 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5171428Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5171933Z #2 [auth] ***/airflow-mlops:pull token for registry-1.docker.io
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5172587Z #2 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5172792Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:51.5173181Z #3 [internal] load metadata for docker.io/***/airflow-mlops:3.2.2-v3
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.0581925Z #3 DONE 0.7s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1857839Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1859658Z #4 [internal] load .dockerignore
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1861481Z #4 transferring context: 154B done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1865668Z #4 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1865896Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1866045Z #5 [internal] load build context
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1866366Z #5 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1866592Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1867720Z #6 [1/9] FROM docker.io/***/airflow-mlops:3.2.2-v3@sha256:920aa9e6c107b5ae0d829eeda2553615cb45814e62815c79bfc0272f8b0c0a09
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1869721Z #6 resolve docker.io/***/airflow-mlops:3.2.2-v3@sha256:920aa9e6c107b5ae0d829eeda2553615cb45814e62815c79bfc0272f8b0c0a09 done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1870490Z #6 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1870631Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1870797Z #7 importing cache manifest from gha:13259120340313318425
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.1871154Z #7 DONE 0.1s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.3202586Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.3203660Z #5 [internal] load build context
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.3204612Z #5 transferring context: 40.10kB done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.3205584Z #5 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.3205854Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.3206342Z #8 [2/9] COPY --chown=airflow:0 requirements.txt     /tmp/proyecto3-requirements.txt
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.3207097Z #8 CACHED
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.4460548Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.4463177Z #8 [2/9] COPY --chown=airflow:0 requirements.txt     /tmp/proyecto3-requirements.txt
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.4465650Z #8 sha256:7d996ff0a8c49da67d7a510e9519ee4436828a1b6077e53596ef9c86452f7cf3 257B / 257B 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.4468212Z #8 sha256:461de03d9bb609e8801a67bdd49d38f69ba8cf305fc15adead492dda5528a2fc 2.49kB / 2.49kB 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.4471541Z #8 sha256:a26aade59d4712d6dd685c70bde4df2549e3544f4aa347347b8864a81fb601bb 13.10kB / 13.10kB 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.5523805Z #8 sha256:fe8d027f05db6522d0daff6501d414cc02aac9d2ad615c300ac533cb5c80ce6f 1.05MB / 116.41MB 0.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.5525844Z #8 sha256:3b741dff6221d6a728c8a9d1dae0d541200f8e72c43cfc94cd7291eaec34053d 238B / 238B 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.5526765Z #8 sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 32B / 32B 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.5527628Z #8 sha256:6cb9343265b48f460a694d889613f5bd2b4afc6575c9757b26948e9dc0f0dd9d 3.05MB / 3.05MB 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.5528522Z #8 sha256:f75ceb497c1ae0a8c718730303c81ac669baa6ea46e03874a08db4de3f45c7bc 430B / 430B 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.5529377Z #8 sha256:9ca5efaee4cf84244dc24efb10d2e0a31ba7eec9bce6e312f3df6b782deafa88 431B / 431B 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.5530192Z #8 sha256:a8490bef7d2063b2e5994ed754cf105f7ad0422a272082bf9b03abf6d4ff8f07 115B / 115B 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.6534368Z #8 sha256:fe8d027f05db6522d0daff6501d414cc02aac9d2ad615c300ac533cb5c80ce6f 22.02MB / 116.41MB 0.3s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.6537020Z #8 sha256:8304baac1ba9a649f6b202f1bac60a958ec3dc4b5c6e2334ebc69f5c38bb600a 1.06kB / 1.06kB 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.6540033Z #8 sha256:2820d89770e9c842fb189510bfc7266a10b25529fdd569d49ece50332b1d2c69 290B / 290B 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.6542273Z #8 sha256:5b0a401c14715350335cea0812270268600c3f69be50a1b9b4958bf55bfd645a 5.89kB / 5.89kB 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.6543578Z #8 sha256:e833e2382db636cbf702cac54a9772a01b09493afb8c8f96dd8e2c199759b08e 906B / 906B 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.6545141Z #8 sha256:2e0758d70387de75f974ef612671b3da70f878075b6cc9ca833dd85133abe78b 4.16kB / 4.16kB 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.7605948Z #8 sha256:e25e81bb81431abe089a2259d519fcef6c2c216ffd39d35f6e8cb5b8e1660ed8 23.33kB / 23.33kB 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.7607482Z #8 sha256:4b83042e26835d25073ac38cb820d927b6b3d7efb618585b21354fdc87e92096 6.78kB / 6.78kB 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.7608643Z #8 sha256:fac9e42a5e4216588802b84ff56431806438d48b75b795e6ccbfeedba43c84b6 2.13kB / 2.13kB 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.9298747Z #8 sha256:fe8d027f05db6522d0daff6501d414cc02aac9d2ad615c300ac533cb5c80ce6f 70.25MB / 116.41MB 0.6s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.9300088Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 12.58MB / 492.58MB 0.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.9301499Z #8 sha256:5c538c78f2caad0da4a5df74064c4526ce338b879a9dc72aa4d503d8e1e038b4 11.50kB / 11.50kB 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.9302852Z #8 sha256:ca9e91684445385d31cdabf3ccd6381d77d1168ae33129b39983ad01579c4733 2.59kB / 2.59kB 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:52.9304202Z #8 sha256:36a5847820792fb740c84dde701858a23ebae4f65529fe054899c44196f9d525 4.19MB / 23.68MB 0.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.0796865Z #8 sha256:fe8d027f05db6522d0daff6501d414cc02aac9d2ad615c300ac533cb5c80ce6f 97.52MB / 116.41MB 0.8s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.0800098Z #8 sha256:36a5847820792fb740c84dde701858a23ebae4f65529fe054899c44196f9d525 8.39MB / 23.68MB 0.3s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.0802938Z #8 sha256:595d858e05356bd0b149b59f6d81a1c9183499f88f1f1eeff269cc0e45edc977 8.39MB / 87.22MB 0.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.2295053Z #8 sha256:fe8d027f05db6522d0daff6501d414cc02aac9d2ad615c300ac533cb5c80ce6f 115.34MB / 116.41MB 0.9s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.2298875Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 48.23MB / 492.58MB 0.5s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.2300400Z #8 sha256:36a5847820792fb740c84dde701858a23ebae4f65529fe054899c44196f9d525 13.63MB / 23.68MB 0.5s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.2301808Z #8 sha256:595d858e05356bd0b149b59f6d81a1c9183499f88f1f1eeff269cc0e45edc977 26.21MB / 87.22MB 0.3s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.3888130Z #8 sha256:fe8d027f05db6522d0daff6501d414cc02aac9d2ad615c300ac533cb5c80ce6f 116.41MB / 116.41MB 0.9s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.3889945Z #8 sha256:36a5847820792fb740c84dde701858a23ebae4f65529fe054899c44196f9d525 23.68MB / 23.68MB 0.7s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.3891298Z #8 sha256:595d858e05356bd0b149b59f6d81a1c9183499f88f1f1eeff269cc0e45edc977 36.70MB / 87.22MB 0.5s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.3892308Z #8 sha256:13724bff4dafe9e3fba89c818d5ae727c4ac72c41a8be357df3ebbbbb02ad377 4.80kB / 4.80kB 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.5409488Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 91.23MB / 492.58MB 0.8s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.5411335Z #8 sha256:73956f7c6548a16fcce13d39ff845e57520d2736c619359a308859b31cce3a9f 1.05MB / 29.90MB 0.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.5412752Z #8 sha256:068fedd6b0f109b8186d00d49327b6fc6747c428fd3c9a8739424ff5f38d7531 4.19MB / 28.23MB 0.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.6927782Z #8 sha256:595d858e05356bd0b149b59f6d81a1c9183499f88f1f1eeff269cc0e45edc977 58.72MB / 87.22MB 0.8s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.6929283Z #8 sha256:73956f7c6548a16fcce13d39ff845e57520d2736c619359a308859b31cce3a9f 29.90MB / 29.90MB 0.3s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.6935300Z #8 sha256:068fedd6b0f109b8186d00d49327b6fc6747c428fd3c9a8739424ff5f38d7531 10.49MB / 28.23MB 0.3s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.8180589Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 125.83MB / 492.58MB 1.1s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.8183085Z #8 sha256:595d858e05356bd0b149b59f6d81a1c9183499f88f1f1eeff269cc0e45edc977 87.22MB / 87.22MB 1.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:53.9908385Z #8 sha256:068fedd6b0f109b8186d00d49327b6fc6747c428fd3c9a8739424ff5f38d7531 22.02MB / 28.23MB 0.6s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:54.1223038Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 174.06MB / 492.58MB 1.4s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:54.1226160Z #8 sha256:068fedd6b0f109b8186d00d49327b6fc6747c428fd3c9a8739424ff5f38d7531 28.23MB / 28.23MB 0.7s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:54.3062958Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 201.33MB / 492.58MB 1.7s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:54.3064012Z #8 extracting sha256:068fedd6b0f109b8186d00d49327b6fc6747c428fd3c9a8739424ff5f38d7531
+build-airflow	Build and publish Airflow	2026-11-28T20:16:54.6058787Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 230.69MB / 492.58MB 2.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:54.9066684Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 265.29MB / 492.58MB 2.3s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:55.0563058Z #8 extracting sha256:068fedd6b0f109b8186d00d49327b6fc6747c428fd3c9a8739424ff5f38d7531 0.9s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:55.0564369Z #8 extracting sha256:73956f7c6548a16fcce13d39ff845e57520d2736c619359a308859b31cce3a9f
+build-airflow	Build and publish Airflow	2026-11-28T20:16:55.2060353Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 307.23MB / 492.58MB 2.6s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:55.5062884Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 336.59MB / 492.58MB 2.9s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:55.9329510Z #8 extracting sha256:73956f7c6548a16fcce13d39ff845e57520d2736c619359a308859b31cce3a9f 1.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:56.1063591Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 395.31MB / 492.58MB 3.5s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:56.1065813Z #8 extracting sha256:13724bff4dafe9e3fba89c818d5ae727c4ac72c41a8be357df3ebbbbb02ad377 done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:56.1067145Z #8 extracting sha256:595d858e05356bd0b149b59f6d81a1c9183499f88f1f1eeff269cc0e45edc977
+build-airflow	Build and publish Airflow	2026-11-28T20:16:56.7058686Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 439.35MB / 492.58MB 4.1s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:56.8564100Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 465.57MB / 492.58MB 4.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:57.0061910Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 492.58MB / 492.58MB 4.4s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:57.8729055Z #8 extracting sha256:595d858e05356bd0b149b59f6d81a1c9183499f88f1f1eeff269cc0e45edc977 1.9s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.0823331Z #8 sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 492.58MB / 492.58MB 5.3s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.0824679Z #8 extracting sha256:ca9e91684445385d31cdabf3ccd6381d77d1168ae33129b39983ad01579c4733 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.0826486Z #8 extracting sha256:5c538c78f2caad0da4a5df74064c4526ce338b879a9dc72aa4d503d8e1e038b4 done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.0827681Z #8 extracting sha256:fac9e42a5e4216588802b84ff56431806438d48b75b795e6ccbfeedba43c84b6 done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.0828867Z #8 extracting sha256:36a5847820792fb740c84dde701858a23ebae4f65529fe054899c44196f9d525
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.3927485Z #8 extracting sha256:36a5847820792fb740c84dde701858a23ebae4f65529fe054899c44196f9d525 0.5s done
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.3928566Z #8 DONE 6.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.5432103Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.5434821Z #8 [2/9] COPY --chown=airflow:0 requirements.txt     /tmp/proyecto3-requirements.txt
+build-airflow	Build and publish Airflow	2026-11-28T20:16:58.5437872Z #8 extracting sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.4036781Z #8 extracting sha256:92e8fe4844ea9151a698a3ba87d32ba1e93a75f25bb73030e9a884e76bd37b74 15.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.4040208Z #8 DONE 21.2s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5075053Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5077104Z #8 [2/9] COPY --chown=airflow:0 requirements.txt     /tmp/proyecto3-requirements.txt
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5078747Z #8 extracting sha256:4b83042e26835d25073ac38cb820d927b6b3d7efb618585b21354fdc87e92096 done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5080131Z #8 extracting sha256:e25e81bb81431abe089a2259d519fcef6c2c216ffd39d35f6e8cb5b8e1660ed8 done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5081422Z #8 extracting sha256:2e0758d70387de75f974ef612671b3da70f878075b6cc9ca833dd85133abe78b done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5082712Z #8 extracting sha256:e833e2382db636cbf702cac54a9772a01b09493afb8c8f96dd8e2c199759b08e done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5083977Z #8 extracting sha256:2820d89770e9c842fb189510bfc7266a10b25529fdd569d49ece50332b1d2c69 done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5085235Z #8 extracting sha256:5b0a401c14715350335cea0812270268600c3f69be50a1b9b4958bf55bfd645a done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5086862Z #8 extracting sha256:8304baac1ba9a649f6b202f1bac60a958ec3dc4b5c6e2334ebc69f5c38bb600a done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5088345Z #8 extracting sha256:a8490bef7d2063b2e5994ed754cf105f7ad0422a272082bf9b03abf6d4ff8f07 done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5089682Z #8 extracting sha256:9ca5efaee4cf84244dc24efb10d2e0a31ba7eec9bce6e312f3df6b782deafa88 done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5090987Z #8 extracting sha256:f75ceb497c1ae0a8c718730303c81ac669baa6ea46e03874a08db4de3f45c7bc done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5092301Z #8 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5093567Z #8 extracting sha256:3b741dff6221d6a728c8a9d1dae0d541200f8e72c43cfc94cd7291eaec34053d done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5095019Z #8 extracting sha256:6cb9343265b48f460a694d889613f5bd2b4afc6575c9757b26948e9dc0f0dd9d 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.5096560Z #8 DONE 21.3s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.6581513Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.6583046Z #8 [2/9] COPY --chown=airflow:0 requirements.txt     /tmp/proyecto3-requirements.txt
+build-airflow	Build and publish Airflow	2026-11-28T20:17:13.6584581Z #8 extracting sha256:fe8d027f05db6522d0daff6501d414cc02aac9d2ad615c300ac533cb5c80ce6f
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.2493556Z #8 extracting sha256:fe8d027f05db6522d0daff6501d414cc02aac9d2ad615c300ac533cb5c80ce6f 2.7s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.2494578Z #8 DONE 24.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.4153778Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.4155653Z #8 [2/9] COPY --chown=airflow:0 requirements.txt     /tmp/proyecto3-requirements.txt
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.4157101Z #8 extracting sha256:461de03d9bb609e8801a67bdd49d38f69ba8cf305fc15adead492dda5528a2fc done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.4158738Z #8 extracting sha256:a26aade59d4712d6dd685c70bde4df2549e3544f4aa347347b8864a81fb601bb done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.4160298Z #8 extracting sha256:7d996ff0a8c49da67d7a510e9519ee4436828a1b6077e53596ef9c86452f7cf3 done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.4161495Z #8 DONE 24.1s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.4161874Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.4162730Z #9 [3/9] RUN pip install --no-cache-dir     -r /tmp/proyecto3-requirements.txt     && pip check
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.8771257Z #9 0.612 Defaulting to user installation because normal site-packages is not writeable
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9851581Z #9 0.653 Requirement already satisfied: apache-airflow==3.2.2 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 1)) (3.2.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9858453Z #9 0.653 Requirement already satisfied: mlflow==3.5.1 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 2)) (3.5.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9861415Z #9 0.654 Requirement already satisfied: pandas==2.3.3 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 3)) (2.3.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9864482Z #9 0.655 Requirement already satisfied: numpy==2.4.6 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 4)) (2.4.6)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9867823Z #9 0.655 Requirement already satisfied: scikit-learn==1.8.0 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 5)) (1.8.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9871152Z #9 0.656 Requirement already satisfied: psycopg2-binary==2.9.12 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 6)) (2.9.12)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9873171Z #9 0.657 Requirement already satisfied: requests==2.34.2 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 7)) (2.34.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9874563Z #9 0.657 Requirement already satisfied: scipy==1.17.1 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 8)) (1.17.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9876252Z #9 0.658 Requirement already satisfied: boto3==1.43.0 in /home/airflow/.local/lib/python3.13/site-packages (from -r /tmp/proyecto3-requirements.txt (line 9)) (1.43.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9878995Z #9 0.661 Requirement already satisfied: apache-airflow-core==3.2.2 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (3.2.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9882068Z #9 0.662 Requirement already satisfied: apache-airflow-task-sdk==1.2.2 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.2.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9884591Z #9 0.679 Requirement already satisfied: mlflow-skinny==3.5.1 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.5.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9887203Z #9 0.679 Requirement already satisfied: mlflow-tracing==3.5.1 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.5.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9889588Z #9 0.680 Requirement already satisfied: Flask-CORS<7 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (6.0.5)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9892009Z #9 0.681 Requirement already satisfied: Flask<4 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.1.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9893907Z #9 0.682 Requirement already satisfied: alembic!=1.10.0,<2 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (1.18.4)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9896487Z #9 0.682 Requirement already satisfied: cryptography<47,>=43.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (46.0.7)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9898523Z #9 0.683 Requirement already satisfied: docker<8,>=4.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (7.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9900486Z #9 0.684 Requirement already satisfied: graphene<4 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.4.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9902165Z #9 0.685 Requirement already satisfied: gunicorn<24 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (23.0.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9903838Z #9 0.686 Requirement already satisfied: matplotlib<4 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.11.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9906077Z #9 0.687 Requirement already satisfied: pyarrow<22,>=4.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (21.0.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9908147Z #9 0.688 Requirement already satisfied: sqlalchemy<3,>=1.4.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (2.0.49)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9910585Z #9 0.697 Requirement already satisfied: python-dateutil>=2.8.2 in /home/airflow/.local/lib/python3.13/site-packages (from pandas==2.3.3->-r /tmp/proyecto3-requirements.txt (line 3)) (2.9.0.post0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9912398Z #9 0.698 Requirement already satisfied: pytz>=2020.1 in /home/airflow/.local/lib/python3.13/site-packages (from pandas==2.3.3->-r /tmp/proyecto3-requirements.txt (line 3)) (2026.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9914450Z #9 0.699 Requirement already satisfied: tzdata>=2022.7 in /home/airflow/.local/lib/python3.13/site-packages (from pandas==2.3.3->-r /tmp/proyecto3-requirements.txt (line 3)) (2026.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9916400Z #9 0.708 Requirement already satisfied: joblib>=1.3.0 in /home/airflow/.local/lib/python3.13/site-packages (from scikit-learn==1.8.0->-r /tmp/proyecto3-requirements.txt (line 5)) (1.5.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9917945Z #9 0.709 Requirement already satisfied: threadpoolctl>=3.2.0 in /home/airflow/.local/lib/python3.13/site-packages (from scikit-learn==1.8.0->-r /tmp/proyecto3-requirements.txt (line 5)) (3.6.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:16.9919516Z #9 0.720 Requirement already satisfied: charset_normalizer<4,>=2 in /home/airflow/.local/lib/python3.13/site-packages (from requests==2.34.2->-r /tmp/proyecto3-requirements.txt (line 7)) (3.4.7)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0867073Z #9 0.721 Requirement already satisfied: idna<4,>=2.5 in /home/airflow/.local/lib/python3.13/site-packages (from requests==2.34.2->-r /tmp/proyecto3-requirements.txt (line 7)) (3.16)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0870678Z #9 0.722 Requirement already satisfied: urllib3<3,>=1.26 in /home/airflow/.local/lib/python3.13/site-packages (from requests==2.34.2->-r /tmp/proyecto3-requirements.txt (line 7)) (2.7.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0874708Z #9 0.723 Requirement already satisfied: certifi>=2023.5.7 in /home/airflow/.local/lib/python3.13/site-packages (from requests==2.34.2->-r /tmp/proyecto3-requirements.txt (line 7)) (2026.10.23)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0877493Z #9 0.725 Requirement already satisfied: botocore<1.44.0,>=1.43.0 in /home/airflow/.local/lib/python3.13/site-packages (from boto3==1.43.0->-r /tmp/proyecto3-requirements.txt (line 9)) (1.43.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0880105Z #9 0.726 Requirement already satisfied: jmespath<2.0.0,>=0.7.1 in /home/airflow/.local/lib/python3.13/site-packages (from boto3==1.43.0->-r /tmp/proyecto3-requirements.txt (line 9)) (1.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0882404Z #9 0.727 Requirement already satisfied: s3transfer<0.18.0,>=0.17.0 in /home/airflow/.local/lib/python3.13/site-packages (from boto3==1.43.0->-r /tmp/proyecto3-requirements.txt (line 9)) (0.17.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0884512Z #9 0.729 Requirement already satisfied: a2wsgi>=1.10.8 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.10.10)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0886967Z #9 0.730 Requirement already satisfied: aiosqlite<0.22.0,>=0.20.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.21.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0890044Z #9 0.731 Requirement already satisfied: apache-airflow-providers-common-compat>=1.7.4 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.15.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0892817Z #9 0.731 Requirement already satisfied: apache-airflow-providers-common-io>=1.6.3 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.7.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0894999Z #9 0.732 Requirement already satisfied: apache-airflow-providers-common-sql>=1.28.1 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.0.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0898209Z #9 0.733 Requirement already satisfied: apache-airflow-providers-smtp>=2.3.1 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (3.0.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0900008Z #9 0.734 Requirement already satisfied: apache-airflow-providers-standard>=1.9.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.13.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0901686Z #9 0.734 Requirement already satisfied: argcomplete>=1.10 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (3.6.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0903280Z #9 0.735 Requirement already satisfied: asgiref>=2.3.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (3.11.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0904857Z #9 0.736 Requirement already satisfied: attrs!=25.2.0,>=22.1.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (26.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0906658Z #9 0.737 Requirement already satisfied: cachetools>=6.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (6.2.6)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0908187Z #9 0.738 Requirement already satisfied: cadwyn>=6.1.1 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (6.2.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0909755Z #9 0.738 Requirement already satisfied: colorlog>=6.8.2 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (6.10.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0911881Z #9 0.739 Requirement already satisfied: cron-descriptor>=1.2.24 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.0.8)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0913695Z #9 0.740 Requirement already satisfied: croniter>=2.0.2 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (6.2.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0915244Z #9 0.741 Requirement already satisfied: deprecated>=1.2.13 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.3.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0918668Z #9 0.741 Requirement already satisfied: dill>=0.2.2 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.4.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0920836Z #9 0.742 Requirement already satisfied: fastapi>=0.129.0 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.136.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0922909Z #9 0.743 Requirement already satisfied: httpx>=0.25.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.28.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0925902Z #9 0.744 Requirement already satisfied: importlib-metadata>=7.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (8.9.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0928737Z #9 0.745 Requirement already satisfied: itsdangerous>=2.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.2.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0931232Z #9 0.745 Requirement already satisfied: jinja2>=3.1.5 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (3.1.6)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0934093Z #9 0.746 Requirement already satisfied: jsonschema>=4.19.1 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (4.26.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0936816Z #9 0.747 Requirement already satisfied: lazy-object-proxy>=1.2.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.12.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0939518Z #9 0.748 Requirement already satisfied: libcst>=1.8.2 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.8.6)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0952495Z #9 0.749 Requirement already satisfied: linkify-it-py>=2.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0955169Z #9 0.749 Requirement already satisfied: lockfile>=0.12.2 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.12.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0957925Z #9 0.750 Requirement already satisfied: methodtools>=0.4.7 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.4.7)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0959928Z #9 0.751 Requirement already satisfied: msgspec>=0.19.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.21.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0961686Z #9 0.752 Requirement already satisfied: natsort>=8.4.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (8.4.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0963437Z #9 0.752 Requirement already satisfied: opentelemetry-api>=1.27.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.42.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0965318Z #9 0.753 Requirement already satisfied: opentelemetry-exporter-otlp>=1.27.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.42.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0967649Z #9 0.754 Requirement already satisfied: opentelemetry-proto<9999,>=1.27.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.42.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0969470Z #9 0.755 Requirement already satisfied: packaging>=25.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (25.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0971214Z #9 0.755 Requirement already satisfied: pathspec>=0.9.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.1.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0972994Z #9 0.756 Requirement already satisfied: pendulum>=3.1.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (3.2.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0974838Z #9 0.757 Requirement already satisfied: pluggy>=1.5.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.6.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0976695Z #9 0.757 Requirement already satisfied: psutil>=5.8.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (7.2.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0979194Z #9 0.758 Requirement already satisfied: pydantic>=2.11.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.13.4)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0981572Z #9 0.759 Requirement already satisfied: pygments!=2.19.0,>=2.0.1 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.20.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0984438Z #9 0.760 Requirement already satisfied: pygtrie>=2.5.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.5.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0986231Z #9 0.760 Requirement already satisfied: pyjwt>=2.11.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.13.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0987708Z #9 0.761 Requirement already satisfied: python-daemon>=3.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (3.1.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0989185Z #9 0.762 Requirement already satisfied: python-slugify>=5.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (8.0.4)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0990805Z #9 0.763 Requirement already satisfied: pyyaml>=6.0.3 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (6.0.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0992225Z #9 0.764 Requirement already satisfied: rich-argparse>=1.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.8.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0993647Z #9 0.764 Requirement already satisfied: rich>=13.6.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (13.9.4)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0995102Z #9 0.765 Requirement already satisfied: setproctitle>=1.3.3 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.3.7)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0996746Z #9 0.766 Requirement already satisfied: starlette>=1.0.1 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0998364Z #9 0.767 Requirement already satisfied: structlog>=25.4.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (25.5.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.0999773Z #9 0.768 Requirement already satisfied: svcs>=25.1.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (25.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1001166Z #9 0.768 Requirement already satisfied: tabulate>=0.9.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.10.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1002735Z #9 0.769 Requirement already satisfied: tenacity>=8.3.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (9.1.4)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1004345Z #9 0.770 Requirement already satisfied: termcolor>=3.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (3.3.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1006013Z #9 0.770 Requirement already satisfied: typing-extensions>=4.14.1 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (4.15.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1007522Z #9 0.771 Requirement already satisfied: universal-pathlib>=0.3.8 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.3.10)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1009003Z #9 0.772 Requirement already satisfied: uuid6>=2024.7.10 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2025.0.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1010455Z #9 0.773 Requirement already satisfied: uvicorn>=0.37.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.47.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1013285Z #9 0.777 Requirement already satisfied: babel>=2.17.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-task-sdk==1.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.18.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1016140Z #9 0.778 Requirement already satisfied: fsspec>=2023.10.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-task-sdk==1.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2026.4.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1017912Z #9 0.779 Requirement already satisfied: greenback>=1.2.1 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-task-sdk==1.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.3.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1019330Z #9 0.784 Requirement already satisfied: click<9,>=7.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (8.4.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1020626Z #9 0.785 Requirement already satisfied: cloudpickle<4 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.1.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1022017Z #9 0.786 Requirement already satisfied: databricks-sdk<1,>=0.20.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (0.161.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1023387Z #9 0.787 Requirement already satisfied: gitpython<4,>=3.1.9 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.1.50)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1024934Z #9 0.788 Requirement already satisfied: opentelemetry-sdk<3,>=1.9.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (1.42.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1026575Z #9 0.789 Requirement already satisfied: protobuf<7,>=3.12.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (6.33.6)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1027922Z #9 0.790 Requirement already satisfied: python-dotenv<2,>=0.19.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (1.2.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1029414Z #9 0.791 Requirement already satisfied: sqlparse<1,>=0.4.0 in /home/airflow/.local/lib/python3.13/site-packages (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (0.5.5)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1030893Z #9 0.799 Requirement already satisfied: Mako in /home/airflow/.local/lib/python3.13/site-packages (from alembic!=1.10.0,<2->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (1.3.12)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1032151Z #9 0.810 Requirement already satisfied: cffi>=2.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from cryptography<47,>=43.0.0->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (2.0.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1033556Z #9 0.814 Requirement already satisfied: google-auth~=2.0 in /home/airflow/.local/lib/python3.13/site-packages (from databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (2.53.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1035786Z #9 0.822 Requirement already satisfied: typing-inspection>=0.4.2 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi>=0.129.0->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.4.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1971772Z #9 0.822 Requirement already satisfied: annotated-doc>=0.0.2 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi>=0.129.0->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.0.4)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1977271Z #9 0.827 Requirement already satisfied: blinker>=1.9.0 in /home/airflow/.local/lib/python3.13/site-packages (from Flask<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (1.9.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1979444Z #9 0.828 Requirement already satisfied: markupsafe>=2.1.1 in /home/airflow/.local/lib/python3.13/site-packages (from Flask<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.0.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1981740Z #9 0.829 Requirement already satisfied: werkzeug>=3.1.0 in /home/airflow/.local/lib/python3.13/site-packages (from Flask<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.1.8)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1983953Z #9 0.834 Requirement already satisfied: gitdb<5,>=4.0.1 in /home/airflow/.local/lib/python3.13/site-packages (from gitpython<4,>=3.1.9->mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (4.0.12)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1986380Z #9 0.837 Requirement already satisfied: smmap<6,>=3.0.1 in /home/airflow/.local/lib/python3.13/site-packages (from gitdb<5,>=4.0.1->gitpython<4,>=3.1.9->mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (5.0.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1988598Z #9 0.839 Requirement already satisfied: pyasn1-modules>=0.2.1 in /home/airflow/.local/lib/python3.13/site-packages (from google-auth~=2.0->databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (0.4.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1990626Z #9 0.844 Requirement already satisfied: graphql-core<3.3,>=3.1 in /home/airflow/.local/lib/python3.13/site-packages (from graphene<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.2.13)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1992681Z #9 0.844 Requirement already satisfied: graphql-relay<3.3,>=3.1 in /home/airflow/.local/lib/python3.13/site-packages (from graphene<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.2.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1994617Z #9 0.856 Requirement already satisfied: zipp>=3.20 in /home/airflow/.local/lib/python3.13/site-packages (from importlib-metadata>=7.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (4.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1996774Z #9 0.866 Requirement already satisfied: contourpy>=1.0.1 in /home/airflow/.local/lib/python3.13/site-packages (from matplotlib<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (1.4.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.1998359Z #9 0.867 Requirement already satisfied: cycler>=0.10 in /home/airflow/.local/lib/python3.13/site-packages (from matplotlib<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (0.12.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2000081Z #9 0.868 Requirement already satisfied: fonttools>=4.28.2 in /home/airflow/.local/lib/python3.13/site-packages (from matplotlib<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (4.68.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2001777Z #9 0.868 Requirement already satisfied: kiwisolver>=1.3.1 in /home/airflow/.local/lib/python3.13/site-packages (from matplotlib<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (1.5.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2003676Z #9 0.869 Requirement already satisfied: pillow>=9 in /home/airflow/.local/lib/python3.13/site-packages (from matplotlib<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (13.0.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2005227Z #9 0.870 Requirement already satisfied: pyparsing>=3 in /home/airflow/.local/lib/python3.13/site-packages (from matplotlib<4->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.3.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2007274Z #9 0.876 Requirement already satisfied: opentelemetry-semantic-conventions==0.63b1 in /home/airflow/.local/lib/python3.13/site-packages (from opentelemetry-sdk<3,>=1.9.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (0.63b1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2009389Z #9 0.887 Requirement already satisfied: annotated-types>=0.6.0 in /home/airflow/.local/lib/python3.13/site-packages (from pydantic>=2.11.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.7.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2012327Z #9 0.888 Requirement already satisfied: pydantic-core==2.46.4 in /home/airflow/.local/lib/python3.13/site-packages (from pydantic>=2.11.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.46.4)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2015177Z #9 0.893 Requirement already satisfied: six>=1.5 in /home/airflow/.local/lib/python3.13/site-packages (from python-dateutil>=2.8.2->pandas==2.3.3->-r /tmp/proyecto3-requirements.txt (line 3)) (1.17.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2017604Z #9 0.904 Requirement already satisfied: greenlet>=1 in /home/airflow/.local/lib/python3.13/site-packages (from sqlalchemy<3,>=1.4.0->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.5.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2019461Z #9 0.915 Requirement already satisfied: h11>=0.8 in /home/airflow/.local/lib/python3.13/site-packages (from uvicorn>=0.37.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.16.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.2021774Z #9 0.932 Requirement already satisfied: more-itertools>=9.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-providers-common-sql>=1.28.1->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (11.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3119286Z #9 0.937 Requirement already satisfied: aiosmtplib>=0.1.6 in /home/airflow/.local/lib/python3.13/site-packages (from apache-airflow-providers-smtp>=2.3.1->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (5.1.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3124783Z #9 0.961 Requirement already satisfied: pycparser in /home/airflow/.local/lib/python3.13/site-packages (from cffi>=2.0.0->cryptography<47,>=43.0.0->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (3.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3130386Z #9 0.976 Requirement already satisfied: wrapt<3,>=1.10 in /home/airflow/.local/lib/python3.13/site-packages (from deprecated>=1.2.13->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.2.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3134356Z #9 0.985 Requirement already satisfied: fastapi-cli>=0.0.8 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi-cli[standard-no-fastapi-cloud-cli]>=0.0.8; extra == "standard-no-fastapi-cloud-cli"->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.0.24)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3137990Z #9 0.986 Requirement already satisfied: python-multipart>=0.0.18 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.0.29)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3140409Z #9 0.987 Requirement already satisfied: email-validator>=2.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.3.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3142413Z #9 0.988 Requirement already satisfied: pydantic-settings>=2.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.14.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3144451Z #9 0.989 Requirement already satisfied: pydantic-extra-types>=2.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.11.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3146463Z #9 0.992 Requirement already satisfied: anyio in /home/airflow/.local/lib/python3.13/site-packages (from httpx>=0.25.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (4.13.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3148075Z #9 0.993 Requirement already satisfied: httpcore==1.* in /home/airflow/.local/lib/python3.13/site-packages (from httpx>=0.25.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.0.9)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3149947Z #9 1.000 Requirement already satisfied: dnspython>=2.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from email-validator>=2.0.0->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.8.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3152375Z #9 1.007 Requirement already satisfied: typer>=0.16.0 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi-cli>=0.0.8->fastapi-cli[standard-no-fastapi-cloud-cli]>=0.0.8; extra == "standard-no-fastapi-cloud-cli"->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.25.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3155147Z #9 1.008 Requirement already satisfied: rich-toolkit>=0.14.8 in /home/airflow/.local/lib/python3.13/site-packages (from fastapi-cli>=0.0.8->fastapi-cli[standard-no-fastapi-cloud-cli]>=0.0.8; extra == "standard-no-fastapi-cloud-cli"->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.19.10)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3157646Z #9 1.030 Requirement already satisfied: sniffio in /home/airflow/.local/lib/python3.13/site-packages (from greenback>=1.2.1->apache-airflow-task-sdk==1.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.3.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3159342Z #9 1.031 Requirement already satisfied: outcome in /home/airflow/.local/lib/python3.13/site-packages (from greenback>=1.2.1->apache-airflow-task-sdk==1.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.3.0.post0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.3161303Z #9 1.047 Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /home/airflow/.local/lib/python3.13/site-packages (from jsonschema>=4.19.1->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2025.9.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4208034Z #9 1.048 Requirement already satisfied: referencing>=0.28.4 in /home/airflow/.local/lib/python3.13/site-packages (from jsonschema>=4.19.1->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.37.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4213906Z #9 1.048 Requirement already satisfied: rpds-py>=0.25.0 in /home/airflow/.local/lib/python3.13/site-packages (from jsonschema>=4.19.1->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.30.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4217957Z #9 1.061 Requirement already satisfied: pyyaml-ft>=8.0.0 in /home/airflow/.local/lib/python3.13/site-packages (from libcst>=1.8.2->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (8.0.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4221290Z #9 1.065 Requirement already satisfied: uc-micro-py in /home/airflow/.local/lib/python3.13/site-packages (from linkify-it-py>=2.0.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (2.0.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4224595Z #9 1.074 Requirement already satisfied: wirerope>=0.4.7 in /home/airflow/.local/lib/python3.13/site-packages (from methodtools>=0.4.7->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.0.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4228509Z #9 1.086 Requirement already satisfied: opentelemetry-exporter-otlp-proto-grpc==1.42.1 in /home/airflow/.local/lib/python3.13/site-packages (from opentelemetry-exporter-otlp>=1.27.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.42.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4232538Z #9 1.086 Requirement already satisfied: opentelemetry-exporter-otlp-proto-http==1.42.1 in /home/airflow/.local/lib/python3.13/site-packages (from opentelemetry-exporter-otlp>=1.27.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.42.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4237068Z #9 1.089 Requirement already satisfied: googleapis-common-protos~=1.57 in /home/airflow/.local/lib/python3.13/site-packages (from opentelemetry-exporter-otlp-proto-grpc==1.42.1->opentelemetry-exporter-otlp>=1.27.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.75.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4241522Z #9 1.091 Requirement already satisfied: grpcio<2.0.0,>=1.66.2 in /home/airflow/.local/lib/python3.13/site-packages (from opentelemetry-exporter-otlp-proto-grpc==1.42.1->opentelemetry-exporter-otlp>=1.27.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.80.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4246230Z #9 1.092 Requirement already satisfied: opentelemetry-exporter-otlp-proto-common==1.42.1 in /home/airflow/.local/lib/python3.13/site-packages (from opentelemetry-exporter-otlp-proto-grpc==1.42.1->opentelemetry-exporter-otlp>=1.27.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.42.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4250526Z #9 1.125 Requirement already satisfied: pyasn1<0.7.0,>=0.6.1 in /home/airflow/.local/lib/python3.13/site-packages (from pyasn1-modules>=0.2.1->google-auth~=2.0->databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r /tmp/proyecto3-requirements.txt (line 2)) (0.6.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.4253974Z #9 1.156 Requirement already satisfied: text-unidecode>=1.3 in /home/airflow/.local/lib/python3.13/site-packages (from python-slugify>=5.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.3)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.6714123Z #9 1.170 Requirement already satisfied: markdown-it-py>=2.2.0 in /home/airflow/.local/lib/python3.13/site-packages (from rich>=13.6.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (4.2.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.6718867Z #9 1.174 Requirement already satisfied: mdurl~=0.1 in /home/airflow/.local/lib/python3.13/site-packages (from markdown-it-py>=2.2.0->rich>=13.6.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.1.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.6722916Z #9 1.228 Requirement already satisfied: shellingham>=1.3.0 in /home/airflow/.local/lib/python3.13/site-packages (from typer>=0.16.0->fastapi-cli>=0.0.8->fastapi-cli[standard-no-fastapi-cloud-cli]>=0.0.8; extra == "standard-no-fastapi-cloud-cli"->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.5.4)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.6727060Z #9 1.241 Requirement already satisfied: pathlib-abc<0.6.0,>=0.5.1 in /home/airflow/.local/lib/python3.13/site-packages (from universal-pathlib>=0.3.8->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.5.2)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.6729696Z #9 1.252 Requirement already satisfied: httptools>=0.6.3 in /home/airflow/.local/lib/python3.13/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard-no-fastapi-cloud-cli"->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.7.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.6732709Z #9 1.254 Requirement already satisfied: uvloop>=0.15.1 in /home/airflow/.local/lib/python3.13/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard-no-fastapi-cloud-cli"->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (0.22.1)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.6736030Z #9 1.255 Requirement already satisfied: watchfiles>=0.20 in /home/airflow/.local/lib/python3.13/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard-no-fastapi-cloud-cli"->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (1.2.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.6738871Z #9 1.256 Requirement already satisfied: websockets>=10.4 in /home/airflow/.local/lib/python3.13/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard-no-fastapi-cloud-cli"->fastapi[standard-no-fastapi-cloud-cli]>=0.129.0->apache-airflow-core==3.2.2->apache-airflow==3.2.2->-r /tmp/proyecto3-requirements.txt (line 1)) (16.0)
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.9737344Z #9 1.705 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.9738297Z #9 1.705 [notice] A new release of pip is available: 26.1.1 -> 26.3
+build-airflow	Build and publish Airflow	2026-11-28T20:17:17.9739815Z #9 1.705 [notice] To update, run: /usr/python/bin/python3.13 -m pip install --upgrade pip
+build-airflow	Build and publish Airflow	2026-11-28T20:17:18.8944171Z #9 2.629 No broken requirements found.
+build-airflow	Build and publish Airflow	2026-11-28T20:17:21.8316917Z #9 DONE 5.6s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0296475Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0306361Z #10 [4/9] COPY --chown=airflow:0 dags/ /opt/airflow/dags/
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0306993Z #10 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0307198Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0307426Z #11 [5/9] COPY --chown=airflow:0 src/ /opt/airflow/src/
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0307973Z #11 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0308168Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0308485Z #12 [6/9] COPY --chown=airflow:0 config/ /opt/airflow/proyecto3-config/
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0309125Z #12 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0309328Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0309623Z #13 [7/9] COPY --chown=airflow:0 tests/ /opt/airflow/proyecto3-tests/
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0310240Z #13 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0310431Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.0310925Z #14 [8/9] RUN python -m unittest discover     -s /opt/airflow/proyecto3-tests     -p 'test_*.py' -v
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3016894Z #14 0.259 test_duplicate_record (test_quality.QualityTests.test_duplicate_record) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3018609Z #14 0.268 test_identifier (test_quality.QualityTests.test_identifier) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3020572Z #14 0.268 test_infinite_number (test_quality.QualityTests.test_infinite_number) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3022030Z #14 0.268 test_invalid_date (test_quality.QualityTests.test_invalid_date) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3023620Z #14 0.269 test_invalid_identifier (test_quality.QualityTests.test_invalid_identifier) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3025215Z #14 0.269 test_invalid_price (test_quality.QualityTests.test_invalid_price) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3027437Z #14 0.269 test_missing_predictor (test_quality.QualityTests.test_missing_predictor) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3029118Z #14 0.270 test_negative_number (test_quality.QualityTests.test_negative_number) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3030773Z #14 0.270 test_normalized_duplicates (test_quality.QualityTests.test_normalized_duplicates) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3031901Z #14 0.271 test_schema_error (test_quality.QualityTests.test_schema_error) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3033264Z #14 0.271 test_valid_record (test_quality.QualityTests.test_valid_record) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3034389Z #14 0.272 test_empty_batch (test_validation.SchemaTests.test_empty_batch) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3035334Z #14 0.272 test_invalid_json (test_validation.SchemaTests.test_invalid_json) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3036584Z #14 0.273 test_json_list (test_validation.SchemaTests.test_json_list) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3037489Z #14 0.273 test_json_wrapper (test_validation.SchemaTests.test_json_wrapper) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3038498Z #14 0.274 test_missing_price (test_validation.SchemaTests.test_missing_price) ... ok
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3039319Z #14 0.274 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3039833Z #14 0.274 ----------------------------------------------------------------------
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3040574Z #14 0.274 Ran 16 tests in 0.015s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3040944Z #14 0.274 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3041255Z #14 0.274 OK
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3041501Z #14 DONE 0.3s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3041653Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3042074Z #15 [9/9] RUN python -m compileall -q     /opt/airflow/src     /opt/airflow/dags
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.3042642Z #15 DONE 0.1s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4186730Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4189794Z #16 [auth] ***/mlops-airflow:pull,push token for registry-1.docker.io
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4191014Z #16 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4191394Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4192182Z #17 exporting to image
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4193087Z #17 exporting layers 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4194285Z #17 exporting manifest sha256:a8829681593fec3f09a72671948d4497dc272c37fbd871b8fab2b038c336255d done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4196016Z #17 exporting config sha256:b850a2e50077298c61cc6bfd85671500c1f7581a51386f69b5f96e6ee2b62164 done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4197592Z #17 exporting attestation manifest sha256:379729d9a38307e1e75fb0ecc4232a56241d7dc4f41ee768bd1d2873bb2b739c done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4199187Z #17 exporting manifest list sha256:32de0f8205d06b84d6dc98174c3e97438982b671eb93fe3eea5b52bc2c6c3bca done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:22.4200256Z #17 pushing layers
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8644911Z #17 ...
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8645321Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8645830Z #18 exporting to GitHub Actions Cache
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8646636Z #18 preparing build cache for export 0.0s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8647392Z #18 sending cache export 1.4s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8648594Z #18 writing layer sha256:26ce8f6466a0d60aca830c4e9a3f4272d9fb2a161900fa51c2255b0fb506c136 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8650382Z #18 writing layer sha256:34a91bc395dfe407e9a8c5d611993b18303a2db01aab6704ec67b738c1175f6f 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8652110Z #18 writing layer sha256:4b2d12575b1444b19ac4b92c5163995a2a0adf90e298442463595933e2526c8c 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8653691Z #18 writing layer sha256:928408c7f130f946304a4ed5b95cfcfd4f2cd8e8f1a8290bc29b5cc4b07f2e84 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8655137Z #18 writing layer sha256:dd0c11755f952602c0e8d5961e3fc9318b94b05a7b5050a4d61b9db6a478d352 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8656811Z #18 writing layer sha256:e6f8035edcdefe9a943d162aad0eaa2c43c1a0c6f39bd1a6e8a9c7cc72eadba5 0.1s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:23.8657875Z #18 DONE 1.5s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:24.1043127Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:24.1043739Z #17 exporting to image
+build-airflow	Build and publish Airflow	2026-11-28T20:17:24.1044294Z #17 pushing layers 1.6s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:24.1046377Z #17 pushing manifest for docker.io/***/mlops-airflow:8924033f9b14c10e3e237ff406f68b979f5e9bbb@sha256:32de0f8205d06b84d6dc98174c3e97438982b671eb93fe3eea5b52bc2c6c3bca
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1100000Z #17 pushing manifest for docker.io/***/mlops-airflow:8924033f9b14c10e3e237ff406f68b979f5e9bbb@sha256:32de0f8205d06b84d6dc98174c3e97438982b671eb93fe3eea5b52bc2c6c3bca 2.2s done
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1102011Z #17 DONE 3.8s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1419227Z 
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1419821Z #19 resolving provenance for metadata file
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1420181Z #19 DONE 0.0s
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1510582Z ##[group]ImageID
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1511382Z sha256:32de0f8205d06b84d6dc98174c3e97438982b671eb93fe3eea5b52bc2c6c3bca
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1516802Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1517770Z ##[group]Digest
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1518932Z sha256:32de0f8205d06b84d6dc98174c3e97438982b671eb93fe3eea5b52bc2c6c3bca
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1520203Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1520966Z ##[group]Metadata
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1521436Z {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1521911Z   "buildx.build.provenance": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1522501Z     "builder": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1523427Z       "id": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46185522279/attempts/1"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1524487Z     },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1525169Z     "buildType": "https://mobyproject.org/buildkit@v1",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1526049Z     "materials": [
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1526531Z       {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1527481Z         "uri": "pkg:docker/***/airflow-mlops@3.2.2-v3?platform=linux%2Famd64",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1528362Z         "digest": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1529200Z           "sha256": "920aa9e6c107b5ae0d829eeda2553615cb45814e62815c79bfc0272f8b0c0a09"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1530056Z         }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1530317Z       }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1530578Z     ],
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1530850Z     "invocation": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1531164Z       "configSource": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1531499Z         "entryPoint": "Dockerfile"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1531856Z       },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1532145Z       "parameters": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1532483Z         "frontend": "dockerfile.v0",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1532879Z         "args": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1533310Z           "build-arg:GIT_SHA": "8924033f9b14c10e3e237ff406f68b979f5e9bbb"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1533811Z         },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1534085Z         "locals": [
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1534370Z           {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1534650Z             "name": "context"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1535012Z           },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1535295Z           {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1536128Z             "name": "dockerfile"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1536581Z           }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1536922Z         ],
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1537261Z         "root": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1537644Z           "configSource": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1538144Z             "path": "Dockerfile"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1538633Z           },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1539044Z           "request": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1539462Z             "args": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1540093Z               "build-arg:GIT_SHA": "8924033f9b14c10e3e237ff406f68b979f5e9bbb",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1540751Z               "vcs:localdir:context": "Proyecto_3/airflow",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1541239Z               "vcs:localdir:dockerfile": "Proyecto_3/airflow",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1541725Z               "vcs:revision": "8924033f9b14c10e3e237ff406f68b979f5e9bbb",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1542305Z               "vcs:source": "https://github.com/Bastter001/MLOPS_PUJ-Talleres"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1542813Z             }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1543057Z           }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1543294Z         },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1543543Z         "compatibilityVersion": 30
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1543847Z       },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1544077Z       "environment": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1544359Z         "dockerfileVersion": "1.29.0",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1544702Z         "github_actor": "Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1545266Z         "github_actor_id": "163361931",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1545964Z         "github_event_name": "push",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1546301Z         "github_event_payload": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1546664Z           "after": "8924033f9b14c10e3e237ff406f68b979f5e9bbb",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1547050Z           "base_ref": null,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1547392Z           "before": "bb635b7052686822e3b67d76de7e6672799f819e",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1547806Z           "commits": [
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1548117Z             {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1548394Z               "author": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1548772Z                 "email": "daniel.arguellor@outlook.com",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1549679Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1550152Z                 "username": "Bastter001"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1550511Z               },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1550763Z               "committer": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1551303Z                 "email": "daniel.arguellor@outlook.com",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1551904Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1552375Z                 "username": "Bastter001"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1552705Z               },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1552968Z               "distinct": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1553336Z               "id": "8924033f9b14c10e3e237ff406f68b979f5e9bbb",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1553809Z               "message": "Calidad de los datos y preprocesamiento",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1554304Z               "timestamp": "2026-11-28T15:17:32-05:00",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1554809Z               "tree_id": "5267f696ea51064cb695c197cfa29c42348d308a",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1555861Z               "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/8924033f9b14c10e3e237ff406f68b979f5e9bbb"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1556621Z             }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1556877Z           ],
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1557417Z           "compare": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/compare/bb635b705268...8924033f9b14",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1558056Z           "created": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1558359Z           "deleted": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1558672Z           "forced": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1558965Z           "head_commit": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1559258Z             "author": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1559591Z               "email": "daniel.arguellor@outlook.com",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1560191Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1560647Z               "username": "Bastter001"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1560974Z             },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1561232Z             "committer": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1561568Z               "email": "daniel.arguellor@outlook.com",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1562125Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1562641Z               "username": "Bastter001"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1562980Z             },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1563241Z             "distinct": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1563619Z             "id": "8924033f9b14c10e3e237ff406f68b979f5e9bbb",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1564089Z             "message": "Calidad de los datos y preprocesamiento",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1564555Z             "timestamp": "2026-11-28T15:17:32-05:00",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1565009Z             "tree_id": "5267f696ea51064cb695c197cfa29c42348d308a",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1566005Z             "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/8924033f9b14c10e3e237ff406f68b979f5e9bbb"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1566675Z           },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1566927Z           "pusher": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1567307Z             "email": "163361931+Bastter001@users.noreply.github.com",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1567773Z             "name": "Bastter001"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1568074Z           },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1568316Z           "ref": "refs/heads/main",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1568657Z           "repository": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1568976Z             "allow_forking": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1569777Z             "archive_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/{archive_format}{/ref}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1570458Z             "archived": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1571036Z             "assignees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/assignees{/user}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1571902Z             "blobs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/blobs{/sha}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1572771Z             "branches_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/branches{/branch}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1573563Z             "clone_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1574402Z             "collaborators_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/collaborators{/collaborator}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1575603Z             "comments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/comments{/number}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1576725Z             "commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/commits{/sha}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1577553Z             "compare_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/compare/{base}...{head}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1578394Z             "contents_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contents/{+path}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1579261Z             "contributors_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contributors",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1579850Z             "created_at": 1787151375,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1580202Z             "default_branch": "main",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1580781Z             "deployments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/deployments",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1582455Z             "description": "Repositorio creado para  el desarrollo y ejecución de las soluciones de talleres de la asignatura MLOPS",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1583340Z             "disabled": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1583910Z             "downloads_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/downloads",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1584688Z             "events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/events",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1585211Z             "fork": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1585760Z             "forks": 0,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1586035Z             "forks_count": 0,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1586523Z             "forks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/forks",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1587098Z             "full_name": "Bastter001/MLOPS_PUJ-Talleres",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1587734Z             "git_commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/commits{/sha}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1588558Z             "git_refs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/refs{/sha}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1589335Z             "git_tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/tags{/sha}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1590009Z             "git_url": "git://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1590460Z             "has_discussions": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1590788Z             "has_downloads": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1591100Z             "has_issues": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1591394Z             "has_pages": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1591695Z             "has_projects": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1592016Z             "has_pull_requests": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1592337Z             "has_wiki": true,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1592625Z             "homepage": null,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1593086Z             "hooks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/hooks",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1593705Z             "html_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1594146Z             "id": 1339706369,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1594428Z             "is_template": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1595049Z             "issue_comment_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/comments{/number}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1596326Z             "issue_events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/events{/number}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1597134Z             "issues_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues{/number}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1597857Z             "keys_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/keys{/key_id}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1598566Z             "labels_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/labels{/name}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1599098Z             "language": "Python",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1599579Z             "languages_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/languages",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1600093Z             "license": null,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1600368Z             "master_branch": "main",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1600833Z             "merges_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/merges",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1601716Z             "milestones_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/milestones{/number}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1602730Z             "mirror_url": null,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1603172Z             "name": "MLOPS_PUJ-Talleres",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1603680Z             "node_id": "R_kgDOT9pMAQ",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1604794Z             "notifications_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/notifications{?since,all,participating}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1606057Z             "open_issues": 0,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1606510Z             "open_issues_count": 0,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1606976Z             "owner": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1607610Z               "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1608479Z               "email": "163361931+Bastter001@users.noreply.github.com",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1609321Z               "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1610252Z               "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1611267Z               "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1612259Z               "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1612977Z               "gravatar_id": "",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1613501Z               "html_url": "https://github.com/Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1614085Z               "id": 163361931,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1614535Z               "login": "Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1615015Z               "name": "Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1615670Z               "node_id": "U_kgDOCby0iw",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1616328Z               "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1617291Z               "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1618219Z               "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1618852Z               "site_admin": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1619529Z               "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1620537Z               "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1621256Z               "type": "User",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1621747Z               "url": "https://api.github.com/users/Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1622381Z               "user_view_type": "public"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1622905Z             },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1623297Z             "private": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1623793Z             "pull_request_creation_policy": "all",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1624583Z             "pulls_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/pulls{/number}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1625517Z             "pushed_at": 1795896985,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1626482Z             "releases_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/releases{/id}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1627257Z             "size": 199805,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1627775Z             "ssh_url": "git@github.com:Bastter001/MLOPS_PUJ-Talleres.git",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1628384Z             "stargazers": 0,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1628787Z             "stargazers_count": 0,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1629515Z             "stargazers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/stargazers",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1630558Z             "statuses_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/statuses/{sha}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1631640Z             "subscribers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscribers",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1632738Z             "subscription_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscription",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1633840Z             "svn_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1634747Z             "tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/tags",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1635835Z             "teams_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/teams",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1636539Z             "topics": [],
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1637180Z             "trees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/trees{/sha}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1637997Z             "updated_at": "2026-11-11T01:27:39Z",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1638702Z             "url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1639359Z             "visibility": "public",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1639763Z             "watchers": 0,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1640137Z             "watchers_count": 0,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1640583Z             "web_commit_signoff_required": false
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1641076Z           },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1641407Z           "sender": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1641984Z             "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1642890Z             "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1643789Z             "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1644725Z             "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1645805Z             "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1646494Z             "gravatar_id": "",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1646986Z             "html_url": "https://github.com/Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1647516Z             "id": 163361931,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1647923Z             "login": "Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1648372Z             "node_id": "U_kgDOCby0iw",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1649077Z             "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1650020Z             "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1651004Z             "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1651619Z             "site_admin": false,
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1652209Z             "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1652786Z             "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1653219Z             "type": "User",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1653515Z             "url": "https://api.github.com/users/Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1653864Z             "user_view_type": "public"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1654124Z           }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1654315Z         },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1654526Z         "github_job": "build-airflow",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1654815Z         "github_ref": "refs/heads/main",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1655095Z         "github_ref_name": "main",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1655571Z         "github_ref_protected": "false",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1656084Z         "github_ref_type": "branch",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1656417Z         "github_repository": "Bastter001/MLOPS_PUJ-Talleres",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1656774Z         "github_repository_id": "1339706369",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1657081Z         "github_repository_owner": "Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1657395Z         "github_repository_owner_id": "163361931",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1657695Z         "github_run_attempt": "1",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1657969Z         "github_run_id": "46185522279",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1658239Z         "github_run_number": "3",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1658500Z         "github_runner_arch": "X64",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1658802Z         "github_runner_environment": "github-hosted",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1659133Z         "github_runner_image_os": "ubuntu26",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1659462Z         "github_runner_image_version": "20261122.9.1",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1659932Z         "github_runner_name": "GitHub Actions 1000000004",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1660253Z         "github_runner_os": "Linux",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1660631Z         "github_runner_tracking_id": "github_742d5c11-fe3d-4016-b830-0a62c1b85b86",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1661072Z         "github_server_url": "https://github.com",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1661396Z         "github_triggering_actor": "Bastter001",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1661731Z         "github_workflow": "Proyecto 3 - Build Airflow",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1662313Z         "github_workflow_ref": "Bastter001/MLOPS_PUJ-Talleres/.github/workflows/proyecto3-airflow.yml@refs/heads/main",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1662949Z         "github_workflow_sha": "8924033f9b14c10e3e237ff406f68b979f5e9bbb",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1663325Z         "platform": "linux/amd64"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1663574Z       }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1663761Z     }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1663940Z   },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1664513Z   "buildx.build.ref": "builder-2c79a791-171a-4cad-8b30-20448cdff8ac/builder-2c79a791-171a-4cad-8b30-20448cdff8ac0/bptoserncf5jr43s5x3atvhiz",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1665211Z   "containerimage.descriptor": {
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1665870Z     "mediaType": "application/vnd.oci.image.index.v1+json",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1666437Z     "digest": "sha256:32de0f8205d06b84d6dc98174c3e97438982b671eb93fe3eea5b52bc2c6c3bca",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1666887Z     "size": 856
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1667088Z   },
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1667500Z   "containerimage.digest": "sha256:32de0f8205d06b84d6dc98174c3e97438982b671eb93fe3eea5b52bc2c6c3bca",
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1668265Z   "image.name": "***/mlops-airflow:8924033f9b14c10e3e237ff406f68b979f5e9bbb"
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1668645Z }
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1669032Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1669402Z ##[group]Reference
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1669937Z builder-2c79a791-171a-4cad-8b30-20448cdff8ac/builder-2c79a791-171a-4cad-8b30-20448cdff8ac0/bptoserncf5jr43s5x3atvhiz
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1670657Z ##[endgroup]
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1671020Z ##[group]Check build summary support
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1671460Z Build summary supported!
+build-airflow	Build and publish Airflow	2026-11-28T20:17:26.1671836Z ##[endgroup]
+build-airflow	Post Build and publish Airflow	﻿2026-11-28T20:17:26.1782406Z Post job cleanup.
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:26.4308128Z ##[group]Generating build summary
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:26.4313411Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-ELZWIi/export
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:26.4326421Z (node:3434) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:26.4327800Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:26.6748536Z [command]/usr/bin/docker buildx history export --builder builder-2c79a791-171a-4cad-8b30-20448cdff8ac --output /home/runner/work/_temp/docker-actions-toolkit-ELZWIi/export/Bastter001~MLOPS_PUJ-Talleres~BPTOSE.dockerbuild bptoserncf5jr43s5x3atvhiz --finalize
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:26.9298290Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-ELZWIi/export/Bastter001~MLOPS_PUJ-Talleres~BPTOSE.dockerbuild (75.82 KB)
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:26.9314757Z Uploading Bastter001~MLOPS_PUJ-Talleres~BPTOSE.dockerbuild to blob storage
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.1612232Z Beginning upload of artifact content to blob storage
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.1705548Z (node:3434) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.1715278Z Uploaded bytes 65536
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.1718731Z Uploaded bytes 77641
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.2283571Z Finished uploading artifact content to blob storage!
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.2289091Z SHA256 hash of uploaded artifact is 46c6835175844313bae947d7085d02f8d39029914ae0542a1cd1b3a8d4484a6c
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.2290567Z Finalizing artifact upload
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5757652Z Artifact successfully finalized (15279850545)
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5759545Z Artifact download URL: https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46185522279/artifacts/15279850545
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5788954Z Writing summary
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5801912Z ##[endgroup]
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5802867Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-1Vaheq
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5806775Z ##[endgroup]
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5807517Z ##[group]Post cache
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5808767Z State not set
+build-airflow	Post Build and publish Airflow	2026-11-28T20:17:27.5809693Z ##[endgroup]
+build-airflow	Post Login to DockerHub	﻿2026-11-28T20:17:27.5986054Z Post job cleanup.
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9280013Z ##[group]Logout from docker.io
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9304055Z (node:3588) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9305920Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9364211Z [command]/usr/bin/docker logout docker.io
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9548254Z Removing login credentials for docker.io
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9610204Z ##[endgroup]
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9611220Z ##[group]Post cache
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9612463Z State not set
+build-airflow	Post Login to DockerHub	2026-11-28T20:17:27.9613542Z ##[endgroup]
+build-airflow	Post Set up Docker Buildx	﻿2026-11-28T20:17:27.9874933Z Post job cleanup.
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:28.2539215Z ##[group]Removing builder
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:28.2545961Z (node:3608) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:28.2547570Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:28.3850032Z [command]/usr/bin/docker buildx rm builder-2c79a791-171a-4cad-8b30-20448cdff8ac
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:34.6158706Z builder-2c79a791-171a-4cad-8b30-20448cdff8ac removed
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:34.6214270Z ##[endgroup]
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:34.6216250Z ##[group]Cleaning up certificates
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:34.6220093Z ##[endgroup]
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:34.6221035Z ##[group]Post cache
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:34.6221585Z State not set
+build-airflow	Post Set up Docker Buildx	2026-11-28T20:17:34.6222150Z ##[endgroup]
+build-airflow	Post Checkout repository	﻿2026-11-28T20:17:34.6430290Z Post job cleanup.
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7343978Z [command]/usr/bin/git version
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7392535Z git version 2.56.1
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7434426Z Temporarily overriding HOME='/home/runner/work/_temp/b40a1f65-7f90-42c8-8164-ef45a5605ab6' before making global git config changes
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7436032Z Adding repository directory to the temporary git global config as a safe directory
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7439632Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7482685Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7521857Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7876920Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7905675Z http.https://github.com/.extraheader
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7918151Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.7969217Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.8334745Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-airflow	Post Checkout repository	2026-11-28T20:17:34.8367275Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-airflow	Complete job	﻿2026-11-28T20:17:34.8817455Z Cleaning up orphan processes
+build-airflow	Complete job	2026-11-28T20:17:34.9298370Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, docker/build-push-action@v6, docker/login-action@v3, docker/setup-buildx-action@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

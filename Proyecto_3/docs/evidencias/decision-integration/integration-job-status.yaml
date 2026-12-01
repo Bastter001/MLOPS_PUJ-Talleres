@@ -1,0 +1,154 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "2"
+    argocd.argoproj.io/tracking-id: proyecto3-decision-validation:batch/Job:mlops-validation/proyecto3-decision-integration-v1
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"batch/v1","kind":"Job","metadata":{"annotations":{"argocd.argoproj.io/sync-wave":"2","argocd.argoproj.io/tracking-id":"proyecto3-decision-validation:batch/Job:mlops-validation/proyecto3-decision-integration-v1"},"labels":{"environment":"validation","group":"8","project":"proyecto3"},"name":"proyecto3-decision-integration-v1","namespace":"mlops-validation"},"spec":{"activeDeadlineSeconds":900,"backoffLimit":0,"template":{"metadata":{"labels":{"app":"decision-integration"}},"spec":{"automountServiceAccountToken":false,"containers":[{"args":["echo \"===== NETWORK ISOLATION =====\"\npython -u /isolation/check_isolation.py\n\necho \"===== UNIT TESTS =====\"\npython -m unittest discover \\\n  -s /opt/airflow/proyecto3-tests \\\n  -p 'test_*.py' -v\n\necho \"===== BRANCH INTEGRATION =====\"\npython -u /integration/validate_branches.py\n"],"command":["bash","-ec"],"env":[{"name":"DATA_API_GROUP","value":"8"},{"name":"DATA_API_URL","value":"http://127.0.0.1:1"},{"name":"PROYECTO3_DB_HOST","value":"validation-postgres"},{"name":"PROYECTO3_DB_PORT","value":"5432"},{"name":"PROYECTO3_DB_NAME","value":"proyecto3_validation"},{"name":"PROYECTO3_DB_USER","value":"proyecto3_training"},{"name":"PROYECTO3_DB_PASSWORD","valueFrom":{"secretKeyRef":{"key":"TRAINING_PASSWORD","name":"validation-db-secret"}}},{"name":"MLFLOW_TRACKING_URI","value":"http://validation-mlflow:5000"},{"name":"MLFLOW_EXPERIMENT_NAME","value":"controlled-branch-validation"},{"name":"REGISTERED_MODEL_NAME","value":"proyecto3-validation-price"},{"name":"MODEL_ALIAS","value":"champion"},{"name":"OMP_NUM_THREADS","value":"1"},{"name":"OPENBLAS_NUM_THREADS","value":"1"},{"name":"MKL_NUM_THREADS","value":"1"},{"name":"PYTHONUNBUFFERED","value":"1"}],"image":"bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898","imagePullPolicy":"IfNotPresent","name":"integration","resources":{"limits":{"cpu":"1","ephemeral-storage":"2Gi","memory":"1536Mi"},"requests":{"cpu":"200m","ephemeral-storage":"256Mi","memory":"512Mi"}},"securityContext":{"allowPrivilegeEscalation":false,"capabilities":{"drop":["ALL"]}},"volumeMounts":[{"mountPath":"/isolation","name":"isolation-script","readOnly":true},{"mountPath":"/integration","name":"integration-script","readOnly":true}]}],"restartPolicy":"Never","securityContext":{"runAsNonRoot":true,"runAsUser":50000,"seccompProfile":{"type":"RuntimeDefault"}},"volumes":[{"configMap":{"name":"validation-isolation-script-8bd9kt42cm"},"name":"isolation-script"},{"configMap":{"name":"validation-integration-script-7cd2bf79fk"},"name":"integration-script"}]}}}}
+  creationTimestamp: "2026-11-30T20:29:02Z"
+  generation: 1
+  labels:
+    environment: validation
+    group: "8"
+    project: proyecto3
+  name: proyecto3-decision-integration-v1
+  namespace: mlops-validation
+  resourceVersion: "3352637"
+  uid: ccebe47e-7942-45ac-a842-d9903050c73e
+spec:
+  activeDeadlineSeconds: 900
+  backoffLimit: 0
+  completionMode: NonIndexed
+  completions: 1
+  manualSelector: false
+  parallelism: 1
+  podReplacementPolicy: TerminatingOrFailed
+  selector:
+    matchLabels:
+      batch.kubernetes.io/controller-uid: ccebe47e-7942-45ac-a842-d9903050c73e
+  suspend: false
+  template:
+    metadata:
+      labels:
+        app: decision-integration
+        batch.kubernetes.io/controller-uid: ccebe47e-7942-45ac-a842-d9903050c73e
+        batch.kubernetes.io/job-name: proyecto3-decision-integration-v1
+        controller-uid: ccebe47e-7942-45ac-a842-d9903050c73e
+        job-name: proyecto3-decision-integration-v1
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - |
+          echo "===== NETWORK ISOLATION ====="
+          python -u /isolation/check_isolation.py
+
+          echo "===== UNIT TESTS ====="
+          python -m unittest discover \
+            -s /opt/airflow/proyecto3-tests \
+            -p 'test_*.py' -v
+
+          echo "===== BRANCH INTEGRATION ====="
+          python -u /integration/validate_branches.py
+        command:
+        - bash
+        - -ec
+        env:
+        - name: DATA_API_GROUP
+          value: "8"
+        - name: DATA_API_URL
+          value: http://127.0.0.1:1
+        - name: PROYECTO3_DB_HOST
+          value: validation-postgres
+        - name: PROYECTO3_DB_PORT
+          value: "5432"
+        - name: PROYECTO3_DB_NAME
+          value: proyecto3_validation
+        - name: PROYECTO3_DB_USER
+          value: proyecto3_training
+        - name: PROYECTO3_DB_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: TRAINING_PASSWORD
+              name: validation-db-secret
+        - name: MLFLOW_TRACKING_URI
+          value: http://validation-mlflow:5000
+        - name: MLFLOW_EXPERIMENT_NAME
+          value: controlled-branch-validation
+        - name: REGISTERED_MODEL_NAME
+          value: proyecto3-validation-price
+        - name: MODEL_ALIAS
+          value: champion
+        - name: OMP_NUM_THREADS
+          value: "1"
+        - name: OPENBLAS_NUM_THREADS
+          value: "1"
+        - name: MKL_NUM_THREADS
+          value: "1"
+        - name: PYTHONUNBUFFERED
+          value: "1"
+        image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+        imagePullPolicy: IfNotPresent
+        name: integration
+        resources:
+          limits:
+            cpu: "1"
+            ephemeral-storage: 2Gi
+            memory: 1536Mi
+          requests:
+            cpu: 200m
+            ephemeral-storage: 256Mi
+            memory: 512Mi
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+        volumeMounts:
+        - mountPath: /isolation
+          name: isolation-script
+          readOnly: true
+        - mountPath: /integration
+          name: integration-script
+          readOnly: true
+      dnsPolicy: ClusterFirst
+      restartPolicy: Never
+      schedulerName: default-scheduler
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 50000
+        seccompProfile:
+          type: RuntimeDefault
+      terminationGracePeriodSeconds: 30
+      volumes:
+      - configMap:
+          defaultMode: 420
+          name: validation-isolation-script-8bd9kt42cm
+        name: isolation-script
+      - configMap:
+          defaultMode: 420
+          name: validation-integration-script-7cd2bf79fk
+        name: integration-script
+status:
+  completionTime: "2026-11-30T20:29:59Z"
+  conditions:
+  - lastProbeTime: "2026-11-30T20:29:59Z"
+    lastTransitionTime: "2026-11-30T20:29:59Z"
+    message: Reached expected number of succeeded pods
+    reason: CompletionsReached
+    status: "True"
+    type: SuccessCriteriaMet
+  - lastProbeTime: "2026-11-30T20:29:59Z"
+    lastTransitionTime: "2026-11-30T20:29:59Z"
+    message: Reached expected number of succeeded pods
+    reason: CompletionsReached
+    status: "True"
+    type: Complete
+  ready: 0
+  startTime: "2026-11-30T20:29:02Z"
+  succeeded: 1
+  terminating: 0
+  uncountedTerminatedPods: {}

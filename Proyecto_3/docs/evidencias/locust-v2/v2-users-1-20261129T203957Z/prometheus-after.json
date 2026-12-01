@@ -1,0 +1,192 @@
+{
+  "captured_at": "2026-11-29T20:40:50.984357+00:00",
+  "software_version": "2.0.0",
+  "metrics": {
+    "requests_total": [
+      {
+        "metric": {},
+        "value": [
+          1795984850.992,
+          "809"
+        ]
+      }
+    ],
+    "requests_by_status": [
+      {
+        "metric": {
+          "status": "200"
+        },
+        "value": [
+          1795984850.999,
+          "808"
+        ]
+      },
+      {
+        "metric": {
+          "status": "422"
+        },
+        "value": [
+          1795984850.999,
+          "1"
+        ]
+      }
+    ],
+    "successful_requests": [
+      {
+        "metric": {},
+        "value": [
+          1795984851.007,
+          "808"
+        ]
+      }
+    ],
+    "audit_errors": [
+      {
+        "metric": {},
+        "value": [
+          1795984851.013,
+          "0"
+        ]
+      }
+    ],
+    "overload_requests": [
+      {
+        "metric": {},
+        "value": [
+          1795984851.021,
+          "0"
+        ]
+      }
+    ],
+    "active_inferences": [
+      {
+        "metric": {
+          "__name__": "inference_active",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1795984851.027,
+          "0"
+        ]
+      }
+    ],
+    "admission_count": [
+      {
+        "metric": {
+          "__name__": "inference_admission_wait_seconds_count",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1795984851.034,
+          "808"
+        ]
+      }
+    ],
+    "process_start_time": [
+      {
+        "metric": {
+          "__name__": "process_start_time_seconds",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1795984851.037,
+          "1795966693.57"
+        ]
+      }
+    ],
+    "model_ready": [
+      {
+        "metric": {
+          "__name__": "model_ready",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1795984851.041,
+          "1"
+        ]
+      }
+    ],
+    "model_version": [
+      {
+        "metric": {
+          "__name__": "loaded_model_info",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "model_name": "proyecto3-real-estate-price",
+          "model_version": "2",
+          "project": "proyecto3",
+          "run_id": "d97353de7b0345b9a3c1a5dc43344afa",
+          "source_group": "8"
+        },
+        "value": [
+          1795984851.048,
+          "1"
+        ]
+      }
+    ],
+    "fastapi_up": [
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1795984851.054,
+          "1"
+        ]
+      }
+    ],
+    "fastapi_cpu_millicores": [
+      {
+        "metric": {},
+        "value": [
+          1795984851.061,
+          "32.30957777777803"
+        ]
+      }
+    ],
+    "fastapi_memory_bytes": [
+      {
+        "metric": {},
+        "value": [
+          1795984851.066,
+          "262062080"
+        ]
+      }
+    ],
+    "locust_cpu_millicores": [
+      {
+        "metric": {},
+        "value": [
+          1795984851.074,
+          "87.90266666666665"
+        ]
+      }
+    ],
+    "locust_memory_bytes": [
+      {
+        "metric": {},
+        "value": [
+          1795984851.079,
+          "46112768"
+        ]
+      }
+    ]
+  },
+  "errors": {}
+}

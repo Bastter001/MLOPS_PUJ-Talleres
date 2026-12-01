@@ -1,0 +1,1233 @@
+build-streamlit	Set up job	﻿2026-11-29T02:15:09.5819866Z Current runner version: '2.338.2'
+build-streamlit	Set up job	2026-11-29T02:15:09.5860188Z ##[group]Runner Image Provisioner
+build-streamlit	Set up job	2026-11-29T02:15:09.5861615Z Hosted Compute Agent
+build-streamlit	Set up job	2026-11-29T02:15:09.5863588Z Version: 20261111.635
+build-streamlit	Set up job	2026-11-29T02:15:09.5864762Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build-streamlit	Set up job	2026-11-29T02:15:09.5866192Z Build Date: 2026-11-11T01:49:01Z
+build-streamlit	Set up job	2026-11-29T02:15:09.5867439Z Worker ID: {a2aa46d2-6f6c-4250-aa46-9d95dce46695}
+build-streamlit	Set up job	2026-11-29T02:15:09.5868997Z Region: eastus
+build-streamlit	Set up job	2026-11-29T02:15:09.5870108Z Cloud: Azure
+build-streamlit	Set up job	2026-11-29T02:15:09.5871412Z ##[endgroup]
+build-streamlit	Set up job	2026-11-29T02:15:09.5874385Z ##[group]Operating System
+build-streamlit	Set up job	2026-11-29T02:15:09.5875718Z Ubuntu
+build-streamlit	Set up job	2026-11-29T02:15:09.5876834Z 26.04.1
+build-streamlit	Set up job	2026-11-29T02:15:09.5877809Z LTS
+build-streamlit	Set up job	2026-11-29T02:15:09.5878959Z ##[endgroup]
+build-streamlit	Set up job	2026-11-29T02:15:09.5880083Z ##[group]Runner Image
+build-streamlit	Set up job	2026-11-29T02:15:09.5881396Z Image: ubuntu-26.04
+build-streamlit	Set up job	2026-11-29T02:15:09.5882527Z Version: 20261122.9.1
+build-streamlit	Set up job	2026-11-29T02:15:09.5884806Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build-streamlit	Set up job	2026-11-29T02:15:09.5887933Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build-streamlit	Set up job	2026-11-29T02:15:09.5889906Z ##[endgroup]
+build-streamlit	Set up job	2026-11-29T02:15:09.5891877Z ##[group]GITHUB_TOKEN Permissions
+build-streamlit	Set up job	2026-11-29T02:15:09.5895247Z Contents: read
+build-streamlit	Set up job	2026-11-29T02:15:09.5896283Z Metadata: read
+build-streamlit	Set up job	2026-11-29T02:15:09.5897376Z ##[endgroup]
+build-streamlit	Set up job	2026-11-29T02:15:09.5900491Z Secret source: Actions
+build-streamlit	Set up job	2026-11-29T02:15:09.5902247Z Cache mode: write
+build-streamlit	Set up job	2026-11-29T02:15:09.5903736Z Prepare workflow directory
+build-streamlit	Set up job	2026-11-29T02:15:09.6395107Z Prepare all required actions
+build-streamlit	Set up job	2026-11-29T02:15:09.6468237Z Getting action download info
+build-streamlit	Set up job	2026-11-29T02:15:09.8443485Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build-streamlit	Set up job	2026-11-29T02:15:09.9369052Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+build-streamlit	Set up job	2026-11-29T02:15:10.1099444Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+build-streamlit	Set up job	2026-11-29T02:15:10.2936196Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+build-streamlit	Set up job	2026-11-29T02:15:10.5701021Z Complete job name: build-streamlit
+build-streamlit	Checkout repository	﻿2026-11-29T02:15:10.6649058Z ##[group]Run actions/checkout@v4
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6650234Z with:
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6650945Z   repository: Bastter001/MLOPS_PUJ-Talleres
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6655568Z   token: ***
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6656251Z   ssh-strict: true
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6656949Z   ssh-user: git
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6657588Z   persist-credentials: true
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6658218Z   clean: true
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6658899Z   sparse-checkout-cone-mode: true
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6659629Z   fetch-depth: 1
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6660285Z   fetch-tags: false
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6660916Z   show-progress: true
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6661493Z   lfs: false
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6662214Z   submodules: false
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6662830Z   set-safe-directory: true
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6663852Z   allow-unsafe-pr-checkout: false
+build-streamlit	Checkout repository	2026-11-29T02:15:10.6665010Z ##[endgroup]
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9365763Z Syncing repository: Bastter001/MLOPS_PUJ-Talleres
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9369044Z ##[group]Getting Git version info
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9370651Z Working directory is '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9373249Z [command]/usr/bin/git version
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9374046Z git version 2.56.1
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9394947Z ##[endgroup]
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9404913Z Temporarily overriding HOME='/home/runner/work/_temp/0788b556-153a-4d43-b710-6bb233170a7e' before making global git config changes
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9407414Z Adding repository directory to the temporary git global config as a safe directory
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9411284Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9483736Z Deleting the contents of '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9486989Z ##[group]Initializing the repository
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9492526Z [command]/usr/bin/git init /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9598178Z hint: Using 'master' as the name for the initial branch. This default branch name
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9600417Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9602506Z hint: to use in all of your new repositories, which will suppress this warning,
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9604783Z hint: call:
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9606041Z hint:
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9607400Z hint: 	git config --global init.defaultBranch <name>
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9608919Z hint:
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9610387Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9612622Z hint: 'development'. The just-created branch can be renamed via this command:
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9614477Z hint:
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9615836Z hint: 	git branch -m <name>
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9617032Z hint:
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9618417Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9620957Z Initialized empty Git repository in /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres/.git/
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9627055Z [command]/usr/bin/git remote add origin https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9691712Z ##[endgroup]
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9694070Z ##[group]Disabling automatic garbage collection
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9695607Z [command]/usr/bin/git config --local gc.auto 0
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9745125Z ##[endgroup]
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9750391Z ##[group]Setting up auth
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9751739Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-streamlit	Checkout repository	2026-11-29T02:15:10.9788423Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-streamlit	Checkout repository	2026-11-29T02:15:11.0256313Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-streamlit	Checkout repository	2026-11-29T02:15:11.0300056Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-streamlit	Checkout repository	2026-11-29T02:15:11.0593507Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-streamlit	Checkout repository	2026-11-29T02:15:11.0630964Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-streamlit	Checkout repository	2026-11-29T02:15:11.0908174Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build-streamlit	Checkout repository	2026-11-29T02:15:11.0948897Z ##[endgroup]
+build-streamlit	Checkout repository	2026-11-29T02:15:11.0950639Z ##[group]Fetching the repository
+build-streamlit	Checkout repository	2026-11-29T02:15:11.0959351Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +d50c9967a7ae2a31189217e0f53ab440abfd1c7a:refs/remotes/origin/main
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8772494Z From https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8773889Z  * [new ref]         d50c9967a7ae2a31189217e0f53ab440abfd1c7a -> origin/main
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8777644Z ##[endgroup]
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8778539Z ##[group]Determining the checkout info
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8780240Z ##[endgroup]
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8786656Z [command]/usr/bin/git sparse-checkout disable
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8839338Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8869488Z ##[group]Checking out the ref
+build-streamlit	Checkout repository	2026-11-29T02:15:16.8874553Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build-streamlit	Checkout repository	2026-11-29T02:15:17.9000058Z Updating files:  31% (323/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.0048792Z Updating files:  32% (325/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.1140068Z Updating files:  33% (335/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.2322722Z Updating files:  34% (345/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.3076838Z Updating files:  35% (355/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.4059552Z Updating files:  36% (365/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.5258853Z Updating files:  37% (375/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.6375639Z Updating files:  38% (385/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.7528295Z Updating files:  39% (396/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.8157572Z Updating files:  40% (406/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.8938844Z Updating files:  41% (416/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:18.9272403Z Updating files:  41% (423/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.0060796Z Updating files:  42% (426/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.0890361Z Updating files:  43% (436/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.1942001Z Updating files:  44% (446/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.2684260Z Updating files:  45% (456/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.3970711Z Updating files:  46% (466/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.5110586Z Updating files:  47% (477/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.5956283Z Updating files:  48% (487/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.6656415Z Updating files:  49% (497/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.7256084Z Updating files:  50% (507/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.8229594Z Updating files:  51% (517/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.9015718Z Updating files:  52% (527/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:19.9436074Z Updating files:  52% (533/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.0543878Z Updating files:  53% (537/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.1470932Z Updating files:  54% (548/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.2252685Z Updating files:  55% (558/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.3392837Z Updating files:  56% (568/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.4599344Z Updating files:  57% (578/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.5625961Z Updating files:  58% (588/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.6577512Z Updating files:  59% (598/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.7367695Z Updating files:  60% (608/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.8272711Z Updating files:  61% (618/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.8856099Z Updating files:  62% (629/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.8971842Z Updating files:  63% (639/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.9405593Z Updating files:  63% (640/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:20.9920846Z Updating files:  64% (649/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0292028Z Updating files:  65% (659/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0913919Z Updating files:  66% (669/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0919835Z Updating files:  67% (679/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0925631Z Updating files:  68% (689/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0931764Z Updating files:  69% (699/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0938167Z Updating files:  70% (710/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0944169Z Updating files:  71% (720/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0949034Z Updating files:  72% (730/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0956645Z Updating files:  73% (740/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0963915Z Updating files:  74% (750/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0972224Z Updating files:  75% (760/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0980965Z Updating files:  76% (770/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0987315Z Updating files:  77% (781/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.0995934Z Updating files:  78% (791/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.1009259Z Updating files:  79% (801/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.1017631Z Updating files:  80% (811/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.1030509Z Updating files:  81% (821/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.1036846Z Updating files:  82% (831/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.1063483Z Updating files:  83% (841/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.1072522Z Updating files:  84% (851/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.1081636Z Updating files:  85% (862/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.1090620Z Updating files:  86% (872/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.2483525Z Updating files:  87% (882/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.3796534Z Updating files:  88% (892/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.4993824Z Updating files:  89% (902/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.5725298Z Updating files:  90% (912/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.6539296Z Updating files:  91% (922/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.7650714Z Updating files:  92% (932/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.8656524Z Updating files:  93% (943/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.9012609Z Updating files:  94% (953/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:21.9692712Z Updating files:  94% (955/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:22.0348245Z Updating files:  95% (963/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1081104Z Updating files:  96% (973/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1103646Z Updating files:  97% (983/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1118179Z Updating files:  98% (993/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1122624Z Updating files:  99% (1003/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1123646Z Updating files: 100% (1013/1013)
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1124130Z Updating files: 100% (1013/1013), done.
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1154301Z Switched to a new branch 'main'
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1160675Z branch 'main' set up to track 'origin/main'.
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1272192Z ##[endgroup]
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1325421Z [command]/usr/bin/git log -1 --format=%H
+build-streamlit	Checkout repository	2026-11-29T02:15:22.1357843Z d50c9967a7ae2a31189217e0f53ab440abfd1c7a
+build-streamlit	Set up Docker Buildx	﻿2026-11-29T02:15:22.1619049Z ##[group]Run docker/setup-buildx-action@v3
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.1619392Z with:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.1619606Z   driver: docker-container
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.1619844Z   use: true
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.1620043Z   keep-state: false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.1620256Z   cache-binary: true
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.1620474Z   cleanup: true
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.1620671Z   install: false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.1620872Z ##[endgroup]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.4199016Z (node:2427) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.4200654Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.4275880Z ##[group]Docker info
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.4299749Z [command]/usr/bin/docker version
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5582581Z Client: Docker Engine - Community
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5583260Z  Version:           29.4.2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5583586Z  API version:       1.54
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5585583Z  Go version:        go1.26.2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5586306Z  Git commit:        055a478
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5586762Z  Built:             Fri May  1 10:24:04 2026
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5587262Z  OS/Arch:           linux/amd64
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5587678Z  Context:           default
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5587932Z 
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5588105Z Server: Docker Engine - Community
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5588525Z  Engine:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5588836Z   Version:          29.4.2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5589280Z   API version:      1.54 (minimum version 1.40)
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5589784Z   Go version:       go1.26.2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5590213Z   Git commit:       d329809
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5591221Z   Built:            Fri May  1 10:24:04 2026
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5591719Z   OS/Arch:          linux/amd64
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5592234Z   Experimental:     false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5592678Z  containerd:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5593501Z   Version:          v2.4.2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5594068Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5594661Z  runc:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5595082Z   Version:          1.5.3
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5595525Z   GitCommit:        v1.5.3-0-g46365c62
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5596008Z  docker-init:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5596398Z   Version:          0.19.0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5596835Z   GitCommit:        de40ad0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.5645004Z [command]/usr/bin/docker info
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7830148Z Client: Docker Engine - Community
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7831169Z  Version:    29.4.2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7831718Z  Context:    default
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7832198Z  Debug Mode: false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7832665Z  Plugins:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7833195Z   buildx: Docker Buildx (Docker Inc.)
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7833674Z     Version:  v0.39.1
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7834176Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7834795Z   compose: Docker Compose (Docker Inc.)
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7835271Z     Version:  v5.1.3
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7835747Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7836191Z 
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7836320Z Server:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7836671Z  Containers: 0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7837009Z   Running: 0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7837332Z   Paused: 0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7837655Z   Stopped: 0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7837976Z  Images: 6
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7838314Z  Server Version: 29.4.2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7838827Z  Storage Driver: overlayfs
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7839294Z   driver-type: io.containerd.snapshotter.v1
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7839817Z  Logging Driver: json-file
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7840230Z  Cgroup Driver: systemd
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7840982Z  Cgroup Version: 2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7841312Z  Plugins:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7841613Z   Volume: local
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7842018Z   Network: bridge host ipvlan macvlan null overlay
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7842747Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7843631Z  CDI spec directories:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7843995Z   /etc/cdi
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7844350Z   /var/run/cdi
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7845045Z  Swarm: inactive
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7845511Z  Runtimes: io.containerd.runc.v2 runc
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7845988Z  Default Runtime: runc
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7846376Z  Init Binary: docker-init
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7846882Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7847482Z  runc version: v1.5.3-0-g46365c62
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7847920Z  init version: de40ad0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7848303Z  Security Options:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7848653Z   apparmor
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7848964Z   seccomp
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7849302Z    Profile: builtin
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7849651Z   cgroupns
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7849975Z  Kernel Version: 7.0.0-1020-azure
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7850433Z  Operating System: Ubuntu 26.04.1 LTS
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7850830Z  OSType: linux
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7851049Z  Architecture: x86_64
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7851262Z  CPUs: 4
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7851461Z  Total Memory: 15.61GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7851686Z  Name: runnervm3lb7s
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7852082Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7852398Z  Docker Root Dir: /var/lib/docker
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7852639Z  Debug Mode: false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7852892Z  Username: githubactions
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7853477Z  Experimental: false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7853700Z  Insecure Registries:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7858572Z   ::1/128
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7858847Z   127.0.0.0/8
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7859079Z  Live Restore Enabled: false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7859363Z  Firewall Backend: iptables
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7859526Z 
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.7859992Z ##[endgroup]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.8695001Z ##[group]Buildx version
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.8727698Z [command]/usr/bin/docker buildx version
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9345628Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9386998Z ##[endgroup]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9573456Z ##[group]Inspecting default docker context
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9746995Z [
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9747282Z   {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9747487Z     "Name": "default",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9747773Z     "Metadata": {},
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9748001Z     "Endpoints": {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9748223Z       "docker": {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9748497Z         "Host": "unix:///var/run/docker.sock",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9748844Z         "SkipTLSVerify": false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9749085Z       }
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9749286Z     },
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9749478Z     "TLSMaterial": {},
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9749911Z     "Storage": {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9750178Z       "MetadataPath": "<IN MEMORY>",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9750458Z       "TLSPath": "<IN MEMORY>"
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9750740Z     }
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9750920Z   }
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9751093Z ]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9751648Z ##[endgroup]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:22.9752040Z ##[group]Creating a new builder instance
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:23.1444804Z [command]/usr/bin/docker buildx create --name builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:23.2156975Z builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:23.2201541Z ##[endgroup]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:23.2202215Z ##[group]Booting builder
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:23.2241925Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:23.3039148Z #1 [internal] booting buildkit
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:23.4547626Z #1 pulling image moby/buildkit:buildx-stable-1
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:25.0057293Z #1 pulling image moby/buildkit:buildx-stable-1 1.7s done
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:25.5759325Z #1 creating container buildx_buildkit_builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1035715Z #1 creating container buildx_buildkit_builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f0 3.5s done
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1346578Z #1 DONE 5.8s
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1698047Z Name:          builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1698626Z Driver:        docker-container
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1698987Z Last Activity: 2026-11-29 02:15:23 +0000 UTC
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1699598Z 
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1699948Z Nodes:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1700287Z Name:                  builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f0
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1700750Z Endpoint:              unix:///var/run/docker.sock
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1701116Z Status:                running
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1701703Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1702313Z BuildKit version:      v0.35.1
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1702692Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/386
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1703389Z Labels:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1704128Z  org.mobyproject.buildkit.worker.executor:         oci
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1704941Z  org.mobyproject.buildkit.worker.hostname:         31bf4e7fa3b2
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1705735Z  org.mobyproject.buildkit.worker.network:          host
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1706492Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1707285Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1708040Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1708665Z GC Policy rule#0:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1709012Z  All:            false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1709631Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1710348Z  Keep Duration:  48h0m0s
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1710743Z  Max Used Space: 488.3MiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1711138Z GC Policy rule#1:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1711500Z  All:            false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1711886Z  Keep Duration:  1440h0m0s
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1712286Z  Reserved Space: 9.313GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1712678Z  Max Used Space: 93.13GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1713297Z  Min Free Space: 27.01GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1713688Z GC Policy rule#2:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1714070Z  All:            false
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1714442Z  Reserved Space: 9.313GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1714823Z  Max Used Space: 93.13GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1715224Z  Min Free Space: 27.01GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1715604Z GC Policy rule#3:
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1715966Z  All:            true
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1716318Z  Reserved Space: 9.313GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1716691Z  Max Used Space: 93.13GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1717054Z  Min Free Space: 27.01GiB
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.1765974Z ##[endgroup]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2790906Z ##[group]Inspect builder
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2847710Z {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2848082Z   "nodes": [
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2848439Z     {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2848961Z       "name": "builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f0",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2849651Z       "endpoint": "unix:///var/run/docker.sock",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2850168Z       "status": "running",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2851100Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2852009Z       "buildkit": "v0.35.1",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2852549Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/386",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2853490Z       "features": {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2854036Z         "Automatically load images to the Docker Engine image store": true,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2854794Z         "Cache export": true,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2855259Z         "Direct push": true,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2855698Z         "Docker exporter": true,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2856173Z         "Multi-platform build": true,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2856654Z         "OCI exporter": true
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2857086Z       },
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2857789Z       "labels": {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2858277Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2859038Z         "org.mobyproject.buildkit.worker.hostname": "31bf4e7fa3b2",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2859851Z         "org.mobyproject.buildkit.worker.network": "host",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2860677Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2861337Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2861981Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2862357Z       },
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2862549Z       "gcPolicy": [
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2862777Z         {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2863183Z           "all": false,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2863445Z           "filter": [
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2863774Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2864146Z           ],
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2864355Z           "keepDuration": "48h0m0s",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2864628Z           "maxUsedSpace": "488.3MiB"
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2864866Z         },
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2865065Z         {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2865252Z           "all": false,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2865505Z           "keepDuration": "1440h0m0s",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2865790Z           "reservedSpace": "9.313GiB",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2866074Z           "maxUsedSpace": "93.13GiB",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2866350Z           "minFreeSpace": "27.01GiB"
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2866618Z         },
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2866812Z         {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2867006Z           "all": false,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2867259Z           "reservedSpace": "9.313GiB",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2867556Z           "maxUsedSpace": "93.13GiB",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2867841Z           "minFreeSpace": "27.01GiB"
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2868099Z         },
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2868284Z         {
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2868484Z           "all": true,
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2868707Z           "reservedSpace": "9.313GiB",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2869019Z           "maxUsedSpace": "93.13GiB",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2869307Z           "minFreeSpace": "27.01GiB"
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2869567Z         }
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2869765Z       ]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2869962Z     }
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2870149Z   ],
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2870399Z   "name": "builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2870733Z   "driver": "docker-container",
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2871003Z   "lastActivity": "2026-11-29T02:15:23.000Z"
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2871278Z }
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2871702Z ##[endgroup]
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2872089Z ##[group]BuildKit version
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2872376Z builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f0: v0.35.1
+build-streamlit	Set up Docker Buildx	2026-11-29T02:15:29.2872838Z ##[endgroup]
+build-streamlit	Login to DockerHub	﻿2026-11-29T02:15:29.3034435Z ##[group]Run docker/login-action@v3
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.3034743Z with:
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.3035167Z   username: ***
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.3035452Z   password: ***
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.3035657Z   logout: true
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.3035855Z ##[endgroup]
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.6173585Z Logging into docker.io...
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.6196952Z (node:2907) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.6198059Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-streamlit	Login to DockerHub	2026-11-29T02:15:29.7319117Z Login Succeeded!
+build-streamlit	Build and publish Streamlit	﻿2026-11-29T02:15:29.7536818Z ##[group]Run docker/build-push-action@v6
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7537165Z with:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7537388Z   context: ./Proyecto_3/streamlit
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7537669Z   platforms: linux/amd64
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7537906Z   push: true
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7538272Z   tags: ***/mlops-streamlit:d50c9967a7ae2a31189217e0f53ab440abfd1c7a
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7538723Z   build-args: GIT_SHA=d50c9967a7ae2a31189217e0f53ab440abfd1c7a
+build-streamlit	Build and publish Streamlit	
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7539077Z   cache-from: type=gha
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7539318Z   cache-to: type=gha,mode=max
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7539566Z   load: false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7539771Z   no-cache: false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7540152Z   pull: false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7542566Z   github-token: ***
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:29.7542793Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0014589Z (node:2928) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0015673Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0035593Z ##[group]GitHub Actions runtime token ACs
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0043724Z refs/heads/main: read/write
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0045458Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0045895Z ##[group]Docker info
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0109551Z [command]/usr/bin/docker version
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0415139Z Client: Docker Engine - Community
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0415531Z  Version:           29.4.2
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0415788Z  API version:       1.54
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0416028Z  Go version:        go1.26.2
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0416279Z  Git commit:        055a478
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0416530Z  Built:             Fri May  1 10:24:04 2026
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0416845Z  OS/Arch:           linux/amd64
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0417097Z  Context:           default
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0417249Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0417355Z Server: Docker Engine - Community
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0417616Z  Engine:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0417808Z   Version:          29.4.2
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0418069Z   API version:      1.54 (minimum version 1.40)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0418382Z   Go version:       go1.26.2
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0418613Z   Git commit:       d329809
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0418858Z   Built:            Fri May  1 10:24:04 2026
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0419131Z   OS/Arch:          linux/amd64
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0419371Z   Experimental:     false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0419605Z  containerd:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0419810Z   Version:          v2.4.2
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0420100Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0420417Z  runc:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0420608Z   Version:          1.5.3
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0420856Z   GitCommit:        v1.5.3-0-g46365c62
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0421140Z  docker-init:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0421388Z   Version:          0.19.0
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0421629Z   GitCommit:        de40ad0
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.0464765Z [command]/usr/bin/docker info
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1073576Z Client: Docker Engine - Community
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1074340Z  Version:    29.4.2
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1077931Z  Context:    default
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1078889Z  Debug Mode: false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1079756Z  Plugins:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1080914Z   buildx: Docker Buildx (Docker Inc.)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1081652Z     Version:  v0.39.1
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1082490Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1083636Z   compose: Docker Compose (Docker Inc.)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1084415Z     Version:  v5.1.3
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1085198Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1085918Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1086267Z Server:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1086805Z  Containers: 1
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1087396Z   Running: 1
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1087941Z   Paused: 0
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1088467Z   Stopped: 0
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1089021Z  Images: 7
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1089556Z  Server Version: 29.4.2
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1090161Z  Storage Driver: overlayfs
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1090847Z   driver-type: io.containerd.snapshotter.v1
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1091593Z  Logging Driver: json-file
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1092652Z  Cgroup Driver: systemd
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1093526Z  Cgroup Version: 2
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1094121Z  Plugins:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1094679Z   Volume: local
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1095354Z   Network: bridge host ipvlan macvlan null overlay
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1096392Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1097455Z  CDI spec directories:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1098060Z   /etc/cdi
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1098592Z   /var/run/cdi
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1099165Z  Swarm: inactive
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1099785Z  Runtimes: io.containerd.runc.v2 runc
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1100522Z  Default Runtime: runc
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1101553Z  Init Binary: docker-init
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1102435Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1103780Z  runc version: v1.5.3-0-g46365c62
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1104754Z  init version: de40ad0
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1105428Z  Security Options:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1106059Z   apparmor
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1106653Z   seccomp
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1107211Z    Profile: builtin
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1107796Z   cgroupns
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1108372Z  Kernel Version: 7.0.0-1020-azure
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1109096Z  Operating System: Ubuntu 26.04.1 LTS
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1109862Z  OSType: linux
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1110488Z  Architecture: x86_64
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1111189Z  CPUs: 4
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1111767Z  Total Memory: 15.61GiB
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1112392Z  Name: runnervm3lb7s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1113329Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1114149Z  Docker Root Dir: /var/lib/docker
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1115161Z  Debug Mode: false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1116219Z  Username: ***
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1116983Z  Experimental: false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1117664Z  Insecure Registries:
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1118356Z   ::1/128
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1118978Z   127.0.0.0/8
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1119584Z  Live Restore Enabled: false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1120276Z  Firewall Backend: iptables
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1120823Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1121806Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1122861Z ##[group]Proxy configuration
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1123824Z No proxy configuration found
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1124801Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1905733Z ##[group]Buildx version
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.1935121Z [command]/usr/bin/docker buildx version
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.2568709Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.2610490Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.2611186Z ##[group]Builder info
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3757430Z {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3757972Z   "nodes": [
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3758328Z     {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3758870Z       "name": "builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f0",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3759569Z       "endpoint": "unix:///var/run/docker.sock",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3760139Z       "status": "running",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3761133Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3762229Z       "buildkit": "v0.35.1",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3762836Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/386",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3763763Z       "features": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3764377Z         "Automatically load images to the Docker Engine image store": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3765190Z         "Cache export": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3765655Z         "Direct push": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3766145Z         "Docker exporter": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3766652Z         "Multi-platform build": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3767144Z         "OCI exporter": true
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3767612Z       },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3767974Z       "labels": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3768448Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3769249Z         "org.mobyproject.buildkit.worker.hostname": "31bf4e7fa3b2",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3770057Z         "org.mobyproject.buildkit.worker.network": "host",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3770930Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3772201Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3773258Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3773904Z       },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3774239Z       "gcPolicy": [
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3774600Z         {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3774926Z           "all": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3775371Z           "filter": [
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3775979Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3776736Z           ],
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3777488Z           "keepDuration": "48h0m0s",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3778034Z           "maxUsedSpace": "488.3MiB"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3778497Z         },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3778845Z         {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3779192Z           "all": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3779627Z           "keepDuration": "1440h0m0s",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3780146Z           "reservedSpace": "9.313GiB",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3780704Z           "maxUsedSpace": "93.13GiB",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3781226Z           "minFreeSpace": "27.01GiB"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3781709Z         },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3782048Z         {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3782437Z           "all": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3782875Z           "reservedSpace": "9.313GiB",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3783664Z           "maxUsedSpace": "93.13GiB",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3784121Z           "minFreeSpace": "27.01GiB"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3784581Z         },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3784918Z         {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3785306Z           "all": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3785753Z           "reservedSpace": "9.313GiB",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3786270Z           "maxUsedSpace": "93.13GiB",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3786771Z           "minFreeSpace": "27.01GiB"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3787269Z         }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3787604Z       ]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3787924Z     }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3788242Z   ],
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3788717Z   "name": "builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3789414Z   "driver": "docker-container",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3789924Z   "lastActivity": "2026-11-29T02:15:23.000Z"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3790506Z }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.3791928Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.5598459Z [command]/usr/bin/docker buildx build --build-arg GIT_SHA=d50c9967a7ae2a31189217e0f53ab440abfd1c7a --cache-from type=gha --cache-to type=gha,mode=max --iidfile /home/runner/work/_temp/docker-actions-toolkit-BzvqS2/build-iidfile-b176cbf8be.txt --platform linux/amd64 --attest type=provenance,mode=max,builder-id=https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46214907379/attempts/1 --tag ***/mlops-streamlit:d50c9967a7ae2a31189217e0f53ab440abfd1c7a --metadata-file /home/runner/work/_temp/docker-actions-toolkit-BzvqS2/build-metadata-c3b924afb4.json --push ./Proyecto_3/streamlit
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8756951Z #0 building with "builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f" instance using docker-container driver
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8757896Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8758137Z #1 [internal] load build definition from Dockerfile
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8758584Z #1 transferring dockerfile: 884B done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8758916Z #1 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8759070Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8759261Z #2 [auth] library/python:pull token for registry-1.docker.io
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8759656Z #2 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8759793Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:30.8760010Z #3 [internal] load metadata for docker.io/library/python:3.12-slim
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.0181017Z #3 DONE 0.3s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1340257Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1342030Z #4 [internal] load .dockerignore
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1342744Z #4 transferring context: 104B done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1343694Z #4 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1343935Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1344122Z #5 [internal] load build context
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1344583Z #5 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1344793Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1345479Z #6 [ 1/10] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1347104Z #6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1347694Z #6 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1347815Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1347962Z #7 importing cache manifest from gha:6676348759519764386
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.1348271Z #7 DONE 0.1s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2507074Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2509200Z #5 [internal] load build context
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2510130Z #5 transferring context: 26.93kB done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2510652Z #5 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2510880Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2511599Z #6 [ 1/10] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2513316Z #6 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.0s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2514382Z #6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.0s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.2515416Z #6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.4379815Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.4381470Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.9426781Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.7s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:31.9428598Z #6 DONE 0.8s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.1648396Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.1649725Z #6 [ 1/10] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.1651212Z #6 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.1651944Z #6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.3597051Z #6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.3s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.3598620Z #6 DONE 1.2s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.4792623Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.4795559Z #6 [ 1/10] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.4797185Z #6 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.4798058Z #6 DONE 1.2s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.4798263Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.4798413Z #8 [ 2/10] WORKDIR /app
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.4798803Z #8 DONE 0.1s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.7274509Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.7275637Z #9 [ 3/10] RUN groupadd --gid 10001 appuser     && useradd --uid 10001        --gid 10001        --create-home appuser
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.7276485Z #9 DONE 0.1s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.7276878Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.7277284Z #10 [ 4/10] COPY requirements.txt .
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.7277831Z #10 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.7278067Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:32.7278497Z #11 [ 5/10] RUN pip install --no-cache-dir     -r requirements.txt     && pip check
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:33.8940746Z #11 1.317 Collecting streamlit==1.45.1 (from -r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.0135804Z #11 1.437   Downloading streamlit-1.45.1-py3-none-any.whl.metadata (8.9 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.1648926Z #11 1.588 Collecting pandas==2.2.3 (from -r requirements.txt (line 2))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.3521643Z #11 1.625   Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (89 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.5000214Z #11 1.923 Collecting numpy==2.2.6 (from -r requirements.txt (line 3))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.6272101Z #11 1.961   Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.6274701Z #11 2.014 Collecting requests==2.32.4 (from -r requirements.txt (line 4))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.6276306Z #11 2.051   Downloading requests-2.32.4-py3-none-any.whl.metadata (4.9 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.7341651Z #11 2.120 Collecting psycopg2-binary==2.9.10 (from -r requirements.txt (line 5))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.7343835Z #11 2.158   Downloading psycopg2_binary-2.9.10-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.8562549Z #11 2.209 Collecting plotly==6.1.2 (from -r requirements.txt (line 6))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.8565082Z #11 2.246   Downloading plotly-6.1.2-py3-none-any.whl.metadata (6.9 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.8565867Z #11 2.280 Collecting altair<6,>=4.0 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.9582409Z #11 2.317   Downloading altair-5.5.0-py3-none-any.whl.metadata (11 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.9584882Z #11 2.345 Collecting blinker<2,>=1.5.0 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:34.9586369Z #11 2.382   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.0602315Z #11 2.416 Collecting cachetools<6,>=4.0 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.0604075Z #11 2.453   Downloading cachetools-5.5.2-py3-none-any.whl.metadata (5.4 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.0605380Z #11 2.484 Collecting click<9,>=7.0 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.1670545Z #11 2.520   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.1672181Z #11 2.554 Collecting packaging<25,>=20 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.1673503Z #11 2.591   Downloading packaging-24.2-py3-none-any.whl.metadata (3.2 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.3346177Z #11 2.758 Collecting pillow<12,>=7.1.0 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.5232569Z #11 2.796   Downloading pillow-11.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.0 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.5452330Z #11 2.969 Collecting protobuf<7,>=3.20 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.6728858Z #11 3.005   Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.6730035Z #11 3.096 Collecting pyarrow>=7.0 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.7850730Z #11 3.133   Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.7851931Z #11 3.171 Collecting tenacity<10,>=8.1.0 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.7852906Z #11 3.208   Downloading tenacity-9.2.1-py3-none-any.whl.metadata (1.4 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.9172498Z #11 3.237 Collecting toml<2,>=0.10.1 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.9173799Z #11 3.274   Downloading toml-0.10.2-py2.py3-none-any.whl.metadata (7.1 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.9174923Z #11 3.304 Collecting typing-extensions<5,>=4.4.0 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:35.9176080Z #11 3.341   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.0724376Z #11 3.400 Collecting watchdog<7,>=2.1.5 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.0725519Z #11 3.436   Downloading watchdog-6.0.0-py3-none-manylinux2014_x86_64.whl.metadata (44 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.0726283Z #11 3.496 Collecting gitpython!=3.1.19,<4,>=3.0.7 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.1794944Z #11 3.532   Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.1795864Z #11 3.566 Collecting pydeck<1,>=0.8.0b4 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.1796655Z #11 3.603   Downloading pydeck-0.9.3-py2.py3-none-any.whl.metadata (4.2 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.3088384Z #11 3.661 Collecting tornado<7,>=6.0.3 (from streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.3091407Z #11 3.698   Downloading tornado-6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (2.6 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.3093242Z #11 3.732 Collecting python-dateutil>=2.8.2 (from pandas==2.2.3->-r requirements.txt (line 2))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.4316212Z #11 3.769   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.4318071Z #11 3.818 Collecting pytz>=2020.1 (from pandas==2.2.3->-r requirements.txt (line 2))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.4319104Z #11 3.855   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.6339438Z #11 3.885 Collecting tzdata>=2022.7 (from pandas==2.2.3->-r requirements.txt (line 2))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.6342625Z #11 3.922   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.6343851Z #11 4.057 Collecting charset_normalizer<4,>=2 (from requests==2.32.4->-r requirements.txt (line 4))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.7419604Z #11 4.094   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.7421370Z #11 4.128 Collecting idna<4,>=2.5 (from requests==2.32.4->-r requirements.txt (line 4))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.7422403Z #11 4.165   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.8556375Z #11 4.207 Collecting urllib3<3,>=1.21.1 (from requests==2.32.4->-r requirements.txt (line 4))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.8557922Z #11 4.244   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.8559382Z #11 4.279 Collecting certifi>=2017.4.17 (from requests==2.32.4->-r requirements.txt (line 4))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.9857270Z #11 4.316   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.9858355Z #11 4.372 Collecting narwhals>=1.15.1 (from plotly==6.1.2->-r requirements.txt (line 6))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:36.9859572Z #11 4.409   Downloading narwhals-2.29.0-py3-none-any.whl.metadata (15 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.0908951Z #11 4.442 Collecting jinja2 (from altair<6,>=4.0->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.0910481Z #11 4.478   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.0911773Z #11 4.514 Collecting jsonschema>=3.0 (from altair<6,>=4.0->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.2204019Z #11 4.551   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.2205206Z #11 4.607 Collecting gitdb<5,>=4.0.1 (from gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.2206196Z #11 4.644   Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.3813985Z #11 4.705 Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.3815304Z #11 4.741   Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.3816466Z #11 4.805 Collecting MarkupSafe>=2.0 (from jinja2->altair<6,>=4.0->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.4831035Z #11 4.842   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.4832542Z #11 4.870 Collecting attrs>=22.2.0 (from jsonschema>=3.0->altair<6,>=4.0->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.4833837Z #11 4.906   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.5840351Z #11 4.932 Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair<6,>=4.0->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.5842345Z #11 4.969   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.5844578Z #11 5.007 Collecting referencing>=0.28.4 (from jsonschema>=3.0->altair<6,>=4.0->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.7717066Z #11 5.044   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:37.9068312Z #11 5.330 Collecting rpds-py>=0.25.0 (from jsonschema>=3.0->altair<6,>=4.0->streamlit==1.45.1->-r requirements.txt (line 1))
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.1542372Z #11 5.367   Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.1543861Z #11 5.427 Downloading streamlit-1.45.1-py3-none-any.whl (9.9 MB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.3343824Z #11 5.642    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 58.5 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.3345283Z #11 5.680 Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.7 MB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.3346766Z #11 5.720    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.7/12.7 MB 334.1 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.3348064Z #11 5.758 Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.4558536Z #11 5.805    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 363.5 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.4560015Z #11 5.842 Downloading requests-2.32.4-py3-none-any.whl (64 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.4561145Z #11 5.879 Downloading psycopg2_binary-2.9.10-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.5662515Z #11 5.889    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 461.3 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.5664441Z #11 5.926 Downloading plotly-6.1.2-py3-none-any.whl (16.3 MB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.6810845Z #11 5.989    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.3/16.3 MB 264.1 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.6811941Z #11 6.028 Downloading altair-5.5.0-py3-none-any.whl (731 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.6813252Z #11 6.031    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 731.2/731.2 kB 821.1 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.6814148Z #11 6.068 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.6814752Z #11 6.104 Downloading cachetools-5.5.2-py3-none-any.whl (10 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.7927123Z #11 6.141 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.7928983Z #11 6.178 Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.7930547Z #11 6.216 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.9037065Z #11 6.253 Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.9039065Z #11 6.290 Downloading idna-3.20-py3-none-any.whl (69 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:38.9040701Z #11 6.327 Downloading narwhals-2.29.0-py3-none-any.whl (501 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.0373589Z #11 6.365 Downloading packaging-24.2-py3-none-any.whl (65 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.0376212Z #11 6.411 Downloading pillow-11.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.6 MB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.0378128Z #11 6.423    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 643.2 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.0378824Z #11 6.461 Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.2247921Z #11 6.498 Downloading pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl (55.0 MB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.3815592Z #11 6.670    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 324.6 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.3819651Z #11 6.707 Downloading pydeck-0.9.3-py2.py3-none-any.whl (11.4 MB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.3820919Z #11 6.731    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.4/11.4 MB 532.6 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.3821807Z #11 6.768 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.3822627Z #11 6.805 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.4935659Z #11 6.843 Downloading tenacity-9.2.1-py3-none-any.whl (32 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.4937138Z #11 6.880 Downloading toml-0.10.2-py2.py3-none-any.whl (16 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.4938635Z #11 6.917 Downloading tornado-6.6.1-cp311-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (534 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.6077860Z #11 6.921    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 534.5/534.5 kB 689.4 MB/s eta 0:00:00
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.6078844Z #11 6.957 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.6079567Z #11 6.994 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.6080352Z #11 7.031 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.7181724Z #11 7.068 Downloading watchdog-6.0.0-py3-none-manylinux2014_x86_64.whl (79 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.7182674Z #11 7.105 Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.7184271Z #11 7.142 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.8292354Z #11 7.179 Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.8293423Z #11 7.216 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.8294319Z #11 7.253 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.9400541Z #11 7.290 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.9402208Z #11 7.327 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:39.9403241Z #11 7.363 Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (371 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:40.1283606Z #11 7.401 Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:40.3919518Z #11 7.815 Installing collected packages: pytz, watchdog, urllib3, tzdata, typing-extensions, tornado, toml, tenacity, smmap, rpds-py, pyarrow, psycopg2-binary, protobuf, pillow, packaging, numpy, narwhals, MarkupSafe, idna, click, charset_normalizer, certifi, cachetools, blinker, attrs, requests, referencing, python-dateutil, plotly, jinja2, gitdb, pydeck, pandas, jsonschema-specifications, gitpython, jsonschema, altair, streamlit
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:59.1434982Z #11 26.57 Successfully installed MarkupSafe-3.0.4 altair-5.5.0 attrs-26.1.0 blinker-1.9.0 cachetools-5.5.2 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 gitdb-4.0.12 gitpython-3.2.1 idna-3.20 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 narwhals-2.29.0 numpy-2.2.6 packaging-24.2 pandas-2.2.3 pillow-11.3.0 plotly-6.1.2 protobuf-6.33.6 psycopg2-binary-2.9.10 pyarrow-26.0.1 pydeck-0.9.3 python-dateutil-4.0.0 pytz-2026.6 referencing-0.37.0 requests-2.32.4 rpds-py-2026.9.1 smmap-5.0.3 streamlit-1.45.1 tenacity-9.2.1 toml-0.10.2 tornado-6.6.1 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 watchdog-6.0.0
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:59.2936870Z #11 26.57 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:59.3175384Z #11 26.74 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:59.3176026Z #11 26.74 [notice] A new release of pip is available: 25.0.1 -> 26.3
+build-streamlit	Build and publish Streamlit	2026-11-29T02:15:59.3176876Z #11 26.74 [notice] To update, run: pip install --upgrade pip
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:00.2731328Z #11 27.70 WARNING: The directory '/home/appuser/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:00.3842169Z #11 27.81 No broken requirements found.
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.4080170Z #11 DONE 28.8s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.5593248Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.5593865Z #12 [ 6/10] COPY --chown=10001:10001 src/ /app/src/
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.6838152Z #12 DONE 0.3s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.8530451Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.8531156Z #13 [ 7/10] COPY --chown=10001:10001 tests/ /app/tests/
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.8531629Z #13 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.8531781Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.8531982Z #14 [ 8/10] COPY --chown=10001:10001 .streamlit/ /app/.streamlit/
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.8532416Z #14 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.8532557Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:01.8532820Z #15 [ 9/10] RUN python -m unittest discover     -s /app/tests     -p 'test_*.py' -v
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5091860Z #15 0.625 test_connection_error (test_api_client.APIClientTests.test_connection_error) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5093202Z #15 0.626 test_http_error (test_api_client.APIClientTests.test_http_error) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5094383Z #15 0.627 test_model_info (test_api_client.APIClientTests.test_model_info) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5095008Z #15 0.628 test_prediction (test_api_client.APIClientTests.test_prediction) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5095662Z #15 0.628 test_invalid_json (test_presentation.PresentationTests.test_invalid_json) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5096384Z #15 0.629 test_json_conversion (test_presentation.PresentationTests.test_json_conversion) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5097124Z #15 0.629 test_missing_number (test_presentation.PresentationTests.test_missing_number) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5098028Z #15 0.629 test_number_format (test_presentation.PresentationTests.test_number_format) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5098720Z #15 0.629 test_percentage (test_presentation.PresentationTests.test_percentage) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5099469Z #15 0.629 test_reason_translation (test_presentation.PresentationTests.test_reason_translation) ... ok
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5100026Z #15 0.629 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5100346Z #15 0.629 ----------------------------------------------------------------------
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5100757Z #15 0.629 Ran 10 tests in 0.003s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5101025Z #15 0.629 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5101228Z #15 0.629 OK
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5101446Z #15 DONE 0.7s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5101572Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5101725Z #16 [10/10] RUN python -m compileall -q /app/src
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.5963294Z #16 DONE 0.2s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.7485031Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.7485565Z #17 exporting to image
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:02.7486022Z #17 exporting layers
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.0136281Z #17 exporting layers 18.4s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2147606Z #17 ...
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2147991Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2150567Z #18 [auth] ***/mlops-streamlit:pull,push token for registry-1.docker.io
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2151106Z #18 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2151252Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2151374Z #17 exporting to image
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2151915Z #17 exporting manifest sha256:2a738858a4ab8394e1ff508d5d0b938d76aba53162385af6c03336e4fd969d54 done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2152800Z #17 exporting config sha256:a3bde01506c9d7e7e0a26a0e6813b0f10c5bdaa05cab911e9110d80a3618f758 done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2154033Z #17 exporting attestation manifest sha256:df13ad998498d43e56c27cf483c17067081612db4e68359f003a8b9ef7f77752 done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2154961Z #17 exporting manifest list sha256:8620e7fc4cfb7c47945dd4004088e9137c8e2c9b5ab614d072cd14c4ac37c479 done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2155570Z #17 pushing layers
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2155818Z #17 ...
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2155940Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2156067Z #19 exporting to GitHub Actions Cache
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2156442Z #19 preparing build cache for export 0.0s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2156794Z #19 sending cache export
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2157270Z #19 writing layer sha256:035811dc88677a9727334ca9348dfb213dedf8f7a17a8ce2c6c2a0167cb50a9c
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.2260432Z #19 writing layer sha256:035811dc88677a9727334ca9348dfb213dedf8f7a17a8ce2c6c2a0167cb50a9c 0.2s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.3736910Z #19 writing layer sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.5455288Z #19 writing layer sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.5711092Z #19 writing layer sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.2s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.7276590Z #19 writing layer sha256:45dd819e085eb36ef00be342c86052ff895cb418b2a88b043be88ac8b5362649 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:21.8607588Z #19 writing layer sha256:74ae1658e46403ec1701b499056e41bb7b1bea523d6a6bdd30ce25e5f18ed652 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:22.0139834Z #19 writing layer sha256:969c6ef2e01277fe3f35644344bfe6c322c16896a654515699bb4b6d3776e7f2 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:22.1524044Z #19 writing layer sha256:c1d7489ea03bfd8d43bfc0a3c0bb00b1fe8ea52af31517ffb5f60c21688808d1 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:22.2664927Z #19 writing layer sha256:d9dc0e155bd3356e4a5d9b130ed8b744b6fa23282dcb5a6b87ef589f014e36f3 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:22.4146560Z #19 writing layer sha256:daf6f4ce475483b51c03a288714ece44e5f14a5862a9de92baa75edf8f96b6f1 0.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:22.5851608Z #19 writing layer sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:23.0121220Z #19 writing layer sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.6s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:23.1887538Z #19 writing layer sha256:e732a8b3e3989fed6a146ceabdad26ef6bce8d2f11b42781745df751ed5c4848
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:26.5158683Z #19 ...
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:26.5159359Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:26.5159970Z #17 exporting to image
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:26.5160564Z #17 pushing layers 3.3s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:26.5162392Z #17 pushing manifest for docker.io/***/mlops-streamlit:d50c9967a7ae2a31189217e0f53ab440abfd1c7a@sha256:8620e7fc4cfb7c47945dd4004088e9137c8e2c9b5ab614d072cd14c4ac37c479 2.1s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:26.5163493Z #17 DONE 23.9s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:26.6664880Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:26.6665196Z #19 exporting to GitHub Actions Cache
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.7349132Z #19 writing layer sha256:e732a8b3e3989fed6a146ceabdad26ef6bce8d2f11b42781745df751ed5c4848 6.7s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.8759568Z #19 sending cache export 8.8s done
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.8760591Z #19 DONE 8.8s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9056366Z 
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9057001Z #20 resolving provenance for metadata file
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9057643Z #20 DONE 0.0s
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9146496Z ##[group]ImageID
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9147212Z sha256:8620e7fc4cfb7c47945dd4004088e9137c8e2c9b5ab614d072cd14c4ac37c479
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9148330Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9148943Z ##[group]Digest
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9154160Z sha256:8620e7fc4cfb7c47945dd4004088e9137c8e2c9b5ab614d072cd14c4ac37c479
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9155342Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9155868Z ##[group]Metadata
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9156076Z {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9156290Z   "buildx.build.provenance": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9156575Z     "builder": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9157021Z       "id": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46214907379/attempts/1"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9157500Z     },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9157766Z     "buildType": "https://mobyproject.org/buildkit@v1",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9158101Z     "materials": [
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9158302Z       {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9158588Z         "uri": "pkg:docker/python@3.12-slim?platform=linux%2Famd64",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9159208Z         "digest": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9159725Z           "sha256": "5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9160459Z         }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9160873Z       }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9161160Z     ],
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9161358Z     "invocation": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9161685Z       "configSource": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9161935Z         "entryPoint": "Dockerfile"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9162230Z       },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9162439Z       "parameters": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9162716Z         "frontend": "dockerfile.v0",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9163299Z         "args": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9163829Z           "build-arg:GIT_SHA": "d50c9967a7ae2a31189217e0f53ab440abfd1c7a"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9164498Z         },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9164838Z         "locals": [
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9165116Z           {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9165384Z             "name": "context"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9165797Z           },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9166167Z           {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9166530Z             "name": "dockerfile"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9166981Z           }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9167303Z         ],
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9167621Z         "root": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9167978Z           "configSource": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9168400Z             "path": "Dockerfile"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9168825Z           },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9169194Z           "request": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9169593Z             "args": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9170154Z               "build-arg:GIT_SHA": "d50c9967a7ae2a31189217e0f53ab440abfd1c7a",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9170779Z               "vcs:localdir:context": "Proyecto_3/streamlit",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9171156Z               "vcs:localdir:dockerfile": "Proyecto_3/streamlit",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9171778Z               "vcs:revision": "d50c9967a7ae2a31189217e0f53ab440abfd1c7a",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9172285Z               "vcs:source": "https://github.com/Bastter001/MLOPS_PUJ-Talleres"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9172677Z             }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9172894Z           }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9173299Z         },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9173537Z         "compatibilityVersion": 30
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9173821Z       },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9174028Z       "environment": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9174282Z         "dockerfileVersion": "1.29.0",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9174560Z         "github_actor": "Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9175060Z         "github_actor_id": "163361931",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9175361Z         "github_event_name": "push",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9175628Z         "github_event_payload": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9175952Z           "after": "d50c9967a7ae2a31189217e0f53ab440abfd1c7a",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9176289Z           "base_ref": null,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9176628Z           "before": "6e91d8cf34bcd5e52e62eee080e6498c86f14f80",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9176977Z           "commits": [
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9177203Z             {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9177419Z               "author": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9177707Z                 "email": "daniel.arguellor@outlook.com",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9178355Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9178735Z                 "username": "Bastter001"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9178994Z               },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9179215Z               "committer": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9179489Z                 "email": "daniel.arguellor@outlook.com",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9180037Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9180394Z                 "username": "Bastter001"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9180684Z               },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9180893Z               "distinct": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9181187Z               "id": "d50c9967a7ae2a31189217e0f53ab440abfd1c7a",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9181663Z               "message": "Implementacion Streamlit prediccion y seguimiento MLOps grupo 8",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9182136Z               "timestamp": "2026-11-28T21:16:20-05:00",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9182475Z               "tree_id": "839c8490fee926440e5416386ed9d6e104b2a60b",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9183408Z               "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/d50c9967a7ae2a31189217e0f53ab440abfd1c7a"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9184015Z             }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9184212Z           ],
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9184633Z           "compare": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/compare/6e91d8cf34bc...d50c9967a7ae",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9185126Z           "created": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9185357Z           "deleted": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9185583Z           "forced": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9185847Z           "head_commit": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9186112Z             "author": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9186392Z               "email": "daniel.arguellor@outlook.com",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9186938Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9187366Z               "username": "Bastter001"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9187659Z             },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9187881Z             "committer": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9188178Z               "email": "daniel.arguellor@outlook.com",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9188641Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9189012Z               "username": "Bastter001"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9189277Z             },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9189486Z             "distinct": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9189789Z             "id": "d50c9967a7ae2a31189217e0f53ab440abfd1c7a",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9190270Z             "message": "Implementacion Streamlit prediccion y seguimiento MLOps grupo 8",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9190732Z             "timestamp": "2026-11-28T21:16:20-05:00",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9191091Z             "tree_id": "839c8490fee926440e5416386ed9d6e104b2a60b",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9191882Z             "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/d50c9967a7ae2a31189217e0f53ab440abfd1c7a"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9192427Z           },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9192625Z           "pusher": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9192933Z             "email": "163361931+Bastter001@users.noreply.github.com",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9193530Z             "name": "Bastter001"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9193765Z           },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9193994Z           "ref": "refs/heads/main",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9194272Z           "repository": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9194512Z             "allow_forking": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9195175Z             "archive_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/{archive_format}{/ref}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9195726Z             "archived": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9196202Z             "assignees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/assignees{/user}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9196915Z             "blobs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/blobs{/sha}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9197598Z             "branches_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/branches{/branch}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9198214Z             "clone_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9198928Z             "collaborators_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/collaborators{/collaborator}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9199715Z             "comments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/comments{/number}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9200409Z             "commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/commits{/sha}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9201129Z             "compare_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/compare/{base}...{head}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9201842Z             "contents_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contents/{+path}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9202538Z             "contributors_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contributors",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9203321Z             "created_at": 1787151375,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9203601Z             "default_branch": "main",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9204096Z             "deployments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/deployments",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9205066Z             "description": "Repositorio creado para  el desarrollo y ejecución de las soluciones de talleres de la asignatura MLOPS",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9205684Z             "disabled": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9206139Z             "downloads_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/downloads",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9206797Z             "events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/events",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9207346Z             "fork": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9207596Z             "forks": 0,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9207825Z             "forks_count": 0,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9208220Z             "forks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/forks",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9208707Z             "full_name": "Bastter001/MLOPS_PUJ-Talleres",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9209268Z             "git_commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/commits{/sha}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9209967Z             "git_refs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/refs{/sha}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9210638Z             "git_tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/tags{/sha}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9211227Z             "git_url": "git://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9211623Z             "has_discussions": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9211928Z             "has_downloads": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9212204Z             "has_issues": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9212461Z             "has_pages": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9212909Z             "has_projects": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9213424Z             "has_pull_requests": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9213717Z             "has_wiki": true,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9213977Z             "homepage": null,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9214395Z             "hooks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/hooks",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9214946Z             "html_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9215325Z             "id": 1339706369,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9215578Z             "is_template": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9216109Z             "issue_comment_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/comments{/number}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9217054Z             "issue_events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/events{/number}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9217794Z             "issues_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues{/number}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9218453Z             "keys_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/keys{/key_id}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9219127Z             "labels_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/labels{/name}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9219604Z             "language": "Python",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9220102Z             "languages_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/languages",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9220604Z             "license": null,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9220874Z             "master_branch": "main",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9221325Z             "merges_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/merges",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9221961Z             "milestones_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/milestones{/number}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9222442Z             "mirror_url": null,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9222701Z             "name": "MLOPS_PUJ-Talleres",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9223204Z             "node_id": "R_kgDOT9pMAQ",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9223811Z             "notifications_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/notifications{?since,all,participating}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9224393Z             "open_issues": 0,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9224669Z             "open_issues_count": 0,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9224925Z             "owner": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9225281Z               "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9226051Z               "email": "163361931+Bastter001@users.noreply.github.com",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9226939Z               "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9227547Z               "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9228125Z               "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9228692Z               "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9229093Z               "gravatar_id": "",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9229385Z               "html_url": "https://github.com/Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9229697Z               "id": 163361931,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9229940Z               "login": "Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9230199Z               "name": "Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9230466Z               "node_id": "U_kgDOCby0iw",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9230842Z               "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9231376Z               "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9231888Z               "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9232257Z               "site_admin": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9232650Z               "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9233463Z               "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9234062Z               "type": "User",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9234364Z               "url": "https://api.github.com/users/Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9234696Z               "user_view_type": "public"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9234954Z             },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9235162Z             "private": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9235434Z             "pull_request_creation_policy": "all",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9235903Z             "pulls_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/pulls{/number}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9236359Z             "pushed_at": 1795918505,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9236906Z             "releases_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/releases{/id}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9237360Z             "size": 199886,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9237667Z             "ssh_url": "git@github.com:Bastter001/MLOPS_PUJ-Talleres.git",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9238017Z             "stargazers": 0,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9238260Z             "stargazers_count": 0,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9238686Z             "stargazers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/stargazers",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9239315Z             "statuses_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/statuses/{sha}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9239945Z             "subscribers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscribers",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9240588Z             "subscription_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscription",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9241132Z             "svn_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9241619Z             "tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/tags",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9242164Z             "teams_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/teams",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9242572Z             "topics": [],
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9243257Z             "trees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/trees{/sha}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9243851Z             "updated_at": "2026-11-11T01:27:39Z",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9244245Z             "url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9244632Z             "visibility": "public",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9244888Z             "watchers": 0,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9245126Z             "watchers_count": 0,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9245390Z             "web_commit_signoff_required": false
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9245821Z           },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9246206Z           "sender": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9246593Z             "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9247140Z             "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9247947Z             "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9248897Z             "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9249865Z             "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9250548Z             "gravatar_id": "",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9251035Z             "html_url": "https://github.com/Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9251564Z             "id": 163361931,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9251973Z             "login": "Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9252437Z             "node_id": "U_kgDOCby0iw",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9253293Z             "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9254253Z             "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9255145Z             "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9255778Z             "site_admin": false,
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9256451Z             "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9257621Z             "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9258357Z             "type": "User",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9258850Z             "url": "https://api.github.com/users/Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9259418Z             "user_view_type": "public"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9259859Z           }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9260197Z         },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9260558Z         "github_job": "build-streamlit",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9261047Z         "github_ref": "refs/heads/main",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9261520Z         "github_ref_name": "main",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9262142Z         "github_ref_protected": "false",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9262626Z         "github_ref_type": "branch",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9263328Z         "github_repository": "Bastter001/MLOPS_PUJ-Talleres",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9263913Z         "github_repository_id": "1339706369",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9264432Z         "github_repository_owner": "Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9265027Z         "github_repository_owner_id": "163361931",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9265563Z         "github_run_attempt": "1",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9266029Z         "github_run_id": "46214907379",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9266495Z         "github_run_number": "1",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9266940Z         "github_runner_arch": "X64",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9267436Z         "github_runner_environment": "github-hosted",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9267948Z         "github_runner_image_os": "ubuntu26",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9268451Z         "github_runner_image_version": "20261122.9.1",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9269013Z         "github_runner_name": "GitHub Actions 1000000011",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9269565Z         "github_runner_os": "Linux",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9270225Z         "github_runner_tracking_id": "github_36dd4fdb-954d-4570-9853-24ddd36df067",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9270979Z         "github_server_url": "https://github.com",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9271538Z         "github_triggering_actor": "Bastter001",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9272137Z         "github_workflow": "Proyecto 3 - Build Streamlit",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9273318Z         "github_workflow_ref": "Bastter001/MLOPS_PUJ-Talleres/.github/workflows/proyecto3-streamlit.yml@refs/heads/main",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9274443Z         "github_workflow_sha": "d50c9967a7ae2a31189217e0f53ab440abfd1c7a",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9275071Z         "platform": "linux/amd64"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9275504Z       }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9275821Z     }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9276123Z   },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9277125Z   "buildx.build.ref": "builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f/builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f0/c44sppd3ywv4objbz50l5atd3",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9278329Z   "containerimage.descriptor": {
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9278901Z     "mediaType": "application/vnd.oci.image.index.v1+json",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9279763Z     "digest": "sha256:8620e7fc4cfb7c47945dd4004088e9137c8e2c9b5ab614d072cd14c4ac37c479",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9280516Z     "size": 856
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9280852Z   },
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9281556Z   "containerimage.digest": "sha256:8620e7fc4cfb7c47945dd4004088e9137c8e2c9b5ab614d072cd14c4ac37c479",
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9282890Z   "image.name": "***/mlops-streamlit:d50c9967a7ae2a31189217e0f53ab440abfd1c7a"
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9283672Z }
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9284244Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9284828Z ##[group]Reference
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9285732Z builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f/builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f0/c44sppd3ywv4objbz50l5atd3
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9286985Z ##[endgroup]
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9287624Z ##[group]Check build summary support
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9288352Z Build summary supported!
+build-streamlit	Build and publish Streamlit	2026-11-29T02:16:29.9289001Z ##[endgroup]
+build-streamlit	Post Build and publish Streamlit	﻿2026-11-29T02:16:29.9393758Z Post job cleanup.
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.1843500Z ##[group]Generating build summary
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.1849284Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-KTjR1V/export
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.1863143Z (node:3388) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.1864481Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.4307798Z [command]/usr/bin/docker buildx history export --builder builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f --output /home/runner/work/_temp/docker-actions-toolkit-KTjR1V/export/Bastter001~MLOPS_PUJ-Talleres~C44SPP.dockerbuild c44sppd3ywv4objbz50l5atd3 --finalize
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.6119391Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-KTjR1V/export/Bastter001~MLOPS_PUJ-Talleres~C44SPP.dockerbuild (67.48 KB)
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.6145648Z Uploading Bastter001~MLOPS_PUJ-Talleres~C44SPP.dockerbuild to blob storage
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.8225917Z Beginning upload of artifact content to blob storage
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.8316040Z (node:3388) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.8327331Z Uploaded bytes 65536
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.8331077Z Uploaded bytes 69099
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.8838497Z Finished uploading artifact content to blob storage!
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.8843545Z SHA256 hash of uploaded artifact is 8dd6becf798acb409b674d7b68a21c41868598d235e5ba6968b894564be92be7
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:30.8845582Z Finalizing artifact upload
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2174074Z Artifact successfully finalized (15291611525)
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2175934Z Artifact download URL: https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46214907379/artifacts/15291611525
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2202540Z Writing summary
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2216620Z ##[endgroup]
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2217589Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-BzvqS2
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2220842Z ##[endgroup]
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2221576Z ##[group]Post cache
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2222833Z State not set
+build-streamlit	Post Build and publish Streamlit	2026-11-29T02:16:31.2223872Z ##[endgroup]
+build-streamlit	Post Login to DockerHub	﻿2026-11-29T02:16:31.2400327Z Post job cleanup.
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5519015Z ##[group]Logout from docker.io
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5542154Z (node:3539) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5543506Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5574167Z [command]/usr/bin/docker logout docker.io
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5752091Z Removing login credentials for docker.io
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5794264Z ##[endgroup]
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5795025Z ##[group]Post cache
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5795285Z State not set
+build-streamlit	Post Login to DockerHub	2026-11-29T02:16:31.5795689Z ##[endgroup]
+build-streamlit	Post Set up Docker Buildx	﻿2026-11-29T02:16:31.6035380Z Post job cleanup.
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:31.8625662Z ##[group]Removing builder
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:31.8634035Z (node:3560) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:31.8635482Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:31.9952676Z [command]/usr/bin/docker buildx rm builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:35.8140499Z builder-ca5b6f18-6085-4238-bb12-4b3c34cefc3f removed
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:35.8195219Z ##[endgroup]
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:35.8196032Z ##[group]Cleaning up certificates
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:35.8198250Z ##[endgroup]
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:35.8198970Z ##[group]Post cache
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:35.8200870Z State not set
+build-streamlit	Post Set up Docker Buildx	2026-11-29T02:16:35.8201595Z ##[endgroup]
+build-streamlit	Post Checkout repository	﻿2026-11-29T02:16:35.8384309Z Post job cleanup.
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9284713Z [command]/usr/bin/git version
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9335337Z git version 2.56.1
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9377453Z Temporarily overriding HOME='/home/runner/work/_temp/7e7ecfe4-fe9e-428b-9ffd-36da41cc5285' before making global git config changes
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9379140Z Adding repository directory to the temporary git global config as a safe directory
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9383596Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9427884Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9468650Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9840762Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9865092Z http.https://github.com/.extraheader
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9878035Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build-streamlit	Post Checkout repository	2026-11-29T02:16:35.9953548Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-streamlit	Post Checkout repository	2026-11-29T02:16:36.0275462Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-streamlit	Post Checkout repository	2026-11-29T02:16:36.0313772Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-streamlit	Complete job	﻿2026-11-29T02:16:36.0758486Z Cleaning up orphan processes
+build-streamlit	Complete job	2026-11-29T02:16:36.1103831Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, docker/build-push-action@v6, docker/login-action@v3, docker/setup-buildx-action@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

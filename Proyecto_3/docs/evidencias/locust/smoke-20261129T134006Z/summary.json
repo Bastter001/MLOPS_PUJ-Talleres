@@ -1,0 +1,28 @@
+{
+  "scenario": "smoke-20261129T134006Z",
+  "requests": 15,
+  "failures": 0,
+  "success_rate_percent": 100.0,
+  "requests_per_second": 0.5452864400644974,
+  "average_latency_ms": 155.12396367266774,
+  "p50_ms": 150.0,
+  "p95_ms": 260.0,
+  "p99_ms": 260.0,
+  "maximum_latency_ms": 261.875047814101,
+  "prometheus_requests_delta": 15.0,
+  "database_requests_delta": 15,
+  "audit_errors_delta": 0.0,
+  "server_errors_delta": 0.0,
+  "fastapi_unchanged": true,
+  "locust_exit_code": 0,
+  "checks": {
+    "success_rate": true,
+    "p95": true,
+    "p99": true,
+    "audit_errors": true,
+    "server_errors": true,
+    "fastapi_unchanged": true,
+    "requests_reconciled": true
+  },
+  "accepted": true
+}

@@ -1,0 +1,1351 @@
+build-and-publish	Set up job	﻿2026-12-01T13:58:07.1065379Z Current runner version: '2.338.2'
+build-and-publish	Set up job	2026-12-01T13:58:07.1090838Z ##[group]Runner Image Provisioner
+build-and-publish	Set up job	2026-12-01T13:58:07.1091718Z Hosted Compute Agent
+build-and-publish	Set up job	2026-12-01T13:58:07.1092246Z Version: 20261111.635
+build-and-publish	Set up job	2026-12-01T13:58:07.1092897Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build-and-publish	Set up job	2026-12-01T13:58:07.1093588Z Build Date: 2026-11-11T01:49:01Z
+build-and-publish	Set up job	2026-12-01T13:58:07.1094224Z Worker ID: {010a81f4-dce6-4f94-af6c-8b76041466eb}
+build-and-publish	Set up job	2026-12-01T13:58:07.1094872Z Region: westus3
+build-and-publish	Set up job	2026-12-01T13:58:07.1095358Z Cloud: Azure
+build-and-publish	Set up job	2026-12-01T13:58:07.1095945Z ##[endgroup]
+build-and-publish	Set up job	2026-12-01T13:58:07.1097346Z ##[group]Operating System
+build-and-publish	Set up job	2026-12-01T13:58:07.1098423Z Ubuntu
+build-and-publish	Set up job	2026-12-01T13:58:07.1099219Z 26.04.1
+build-and-publish	Set up job	2026-12-01T13:58:07.1099929Z LTS
+build-and-publish	Set up job	2026-12-01T13:58:07.1100449Z ##[endgroup]
+build-and-publish	Set up job	2026-12-01T13:58:07.1100972Z ##[group]Runner Image
+build-and-publish	Set up job	2026-12-01T13:58:07.1101899Z Image: ubuntu-26.04
+build-and-publish	Set up job	2026-12-01T13:58:07.1102468Z Version: 20261122.9.1
+build-and-publish	Set up job	2026-12-01T13:58:07.1103727Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build-and-publish	Set up job	2026-12-01T13:58:07.1105335Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build-and-publish	Set up job	2026-12-01T13:58:07.1106240Z ##[endgroup]
+build-and-publish	Set up job	2026-12-01T13:58:07.1107285Z ##[group]GITHUB_TOKEN Permissions
+build-and-publish	Set up job	2026-12-01T13:58:07.1109856Z Contents: read
+build-and-publish	Set up job	2026-12-01T13:58:07.1110429Z Metadata: read
+build-and-publish	Set up job	2026-12-01T13:58:07.1111018Z ##[endgroup]
+build-and-publish	Set up job	2026-12-01T13:58:07.1113446Z Secret source: Actions
+build-and-publish	Set up job	2026-12-01T13:58:07.1114460Z Cache mode: write
+build-and-publish	Set up job	2026-12-01T13:58:07.1115126Z Prepare workflow directory
+build-and-publish	Set up job	2026-12-01T13:58:07.1452146Z Prepare all required actions
+build-and-publish	Set up job	2026-12-01T13:58:07.1521009Z Getting action download info
+build-and-publish	Set up job	2026-12-01T13:58:07.5875627Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build-and-publish	Set up job	2026-12-01T13:58:07.7231059Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+build-and-publish	Set up job	2026-12-01T13:58:08.4132008Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+build-and-publish	Set up job	2026-12-01T13:58:09.1152221Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+build-and-publish	Set up job	2026-12-01T13:58:09.8847436Z Complete job name: build-and-publish
+build-and-publish	Checkout repository	﻿2026-12-01T13:58:09.9811418Z ##[group]Run actions/checkout@v4
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9812925Z with:
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9813960Z   repository: Bastter001/MLOPS_PUJ-Talleres
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9823056Z   token: ***
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9823992Z   ssh-strict: true
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9824951Z   ssh-user: git
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9825976Z   persist-credentials: true
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9826995Z   clean: true
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9828109Z   sparse-checkout-cone-mode: true
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9829215Z   fetch-depth: 1
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9830226Z   fetch-tags: false
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9831220Z   show-progress: true
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9832147Z   lfs: false
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9833070Z   submodules: false
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9834044Z   set-safe-directory: true
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9835193Z   allow-unsafe-pr-checkout: false
+build-and-publish	Checkout repository	2026-12-01T13:58:09.9836688Z ##[endgroup]
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2554976Z Syncing repository: Bastter001/MLOPS_PUJ-Talleres
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2559693Z ##[group]Getting Git version info
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2561819Z Working directory is '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2565486Z [command]/usr/bin/git version
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2566643Z git version 2.56.1
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2573519Z ##[endgroup]
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2589087Z Temporarily overriding HOME='/home/runner/work/_temp/869ed3d9-53cd-4370-861c-a6913380255a' before making global git config changes
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2594299Z Adding repository directory to the temporary git global config as a safe directory
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2599460Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2656571Z Deleting the contents of '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2661865Z ##[group]Initializing the repository
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2665740Z [command]/usr/bin/git init /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2784520Z hint: Using 'master' as the name for the initial branch. This default branch name
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2788742Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2792214Z hint: to use in all of your new repositories, which will suppress this warning,
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2795015Z hint: call:
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2796679Z hint:
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2799182Z hint: 	git config --global init.defaultBranch <name>
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2801664Z hint:
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2804105Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2807747Z hint: 'development'. The just-created branch can be renamed via this command:
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2810008Z hint:
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2811166Z hint: 	git branch -m <name>
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2812772Z hint:
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2815429Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2820033Z Initialized empty Git repository in /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres/.git/
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2829247Z [command]/usr/bin/git remote add origin https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2861726Z ##[endgroup]
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2864444Z ##[group]Disabling automatic garbage collection
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2867589Z [command]/usr/bin/git config --local gc.auto 0
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2902465Z ##[endgroup]
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2904065Z ##[group]Setting up auth
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2909999Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-and-publish	Checkout repository	2026-12-01T13:58:10.2963869Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-and-publish	Checkout repository	2026-12-01T13:58:10.3403079Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-and-publish	Checkout repository	2026-12-01T13:58:10.3456163Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-and-publish	Checkout repository	2026-12-01T13:58:10.3716881Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-and-publish	Checkout repository	2026-12-01T13:58:10.3750125Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-and-publish	Checkout repository	2026-12-01T13:58:10.3970872Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build-and-publish	Checkout repository	2026-12-01T13:58:10.4009558Z ##[endgroup]
+build-and-publish	Checkout repository	2026-12-01T13:58:10.4011314Z ##[group]Fetching the repository
+build-and-publish	Checkout repository	2026-12-01T13:58:10.4019637Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +dd2645e9caeabf01b3a9fd7c046a4e1d36e67379:refs/remotes/origin/main
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7162376Z From https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7163506Z  * [new ref]         dd2645e9caeabf01b3a9fd7c046a4e1d36e67379 -> origin/main
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7165350Z ##[endgroup]
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7174617Z ##[group]Determining the checkout info
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7175394Z ##[endgroup]
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7175731Z [command]/usr/bin/git sparse-checkout disable
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7229663Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7255306Z ##[group]Checking out the ref
+build-and-publish	Checkout repository	2026-12-01T13:58:16.7259941Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build-and-publish	Checkout repository	2026-12-01T13:58:17.8569381Z Updating files:  29% (323/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.0181614Z Updating files:  30% (330/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.1745813Z Updating files:  31% (341/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.3007307Z Updating files:  32% (352/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.4341542Z Updating files:  33% (363/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.5679632Z Updating files:  34% (374/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.7229228Z Updating files:  35% (385/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.7328523Z Updating files:  36% (396/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.8748060Z Updating files:  36% (397/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:18.9744948Z Updating files:  37% (407/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.0994000Z Updating files:  38% (418/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.2183531Z Updating files:  39% (429/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.3286617Z Updating files:  40% (440/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.4659968Z Updating files:  41% (451/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.5696413Z Updating files:  42% (462/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.7263003Z Updating files:  43% (473/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.7437539Z Updating files:  44% (484/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.8755759Z Updating files:  44% (485/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:19.9746904Z Updating files:  45% (495/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.0361969Z Updating files:  46% (506/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.1354718Z Updating files:  47% (517/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.3101371Z Updating files:  48% (528/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.4224551Z Updating files:  49% (539/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.5690167Z Updating files:  50% (549/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.6797545Z Updating files:  51% (560/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.7456571Z Updating files:  52% (571/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.8348057Z Updating files:  52% (575/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:20.9906167Z Updating files:  53% (582/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.1239024Z Updating files:  54% (593/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.2601673Z Updating files:  55% (604/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.3752682Z Updating files:  56% (615/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.4740840Z Updating files:  57% (626/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.5398872Z Updating files:  58% (637/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.6161310Z Updating files:  59% (648/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.6680161Z Updating files:  60% (659/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7643923Z Updating files:  61% (670/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7644370Z Updating files:  61% (680/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7648491Z Updating files:  62% (681/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7652224Z Updating files:  63% (692/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7655916Z Updating files:  64% (703/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7660933Z Updating files:  65% (714/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7664681Z Updating files:  66% (725/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7668465Z Updating files:  67% (736/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7671448Z Updating files:  68% (747/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7675393Z Updating files:  69% (758/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7679106Z Updating files:  70% (769/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7681445Z Updating files:  71% (780/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7685213Z Updating files:  72% (791/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7689708Z Updating files:  73% (802/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7693496Z Updating files:  74% (813/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7698045Z Updating files:  75% (824/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7701227Z Updating files:  76% (835/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7704803Z Updating files:  77% (846/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7707956Z Updating files:  78% (857/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7716761Z Updating files:  79% (868/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7720765Z Updating files:  80% (879/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7725311Z Updating files:  81% (890/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7729492Z Updating files:  82% (901/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7740114Z Updating files:  83% (912/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7743966Z Updating files:  84% (923/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7771297Z Updating files:  85% (934/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7776685Z Updating files:  86% (945/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.7781998Z Updating files:  87% (956/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:21.9527380Z Updating files:  88% (967/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.0991243Z Updating files:  89% (978/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.2438406Z Updating files:  90% (989/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.3503353Z Updating files:  91% (1000/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.4745391Z Updating files:  92% (1011/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.6324977Z Updating files:  93% (1022/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.7378208Z Updating files:  94% (1033/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.7770027Z Updating files:  94% (1041/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.8689080Z Updating files:  95% (1044/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.9911742Z Updating files:  96% (1055/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.9924612Z Updating files:  97% (1066/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.9945451Z Updating files:  98% (1077/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.9948230Z Updating files:  99% (1088/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.9948641Z Updating files: 100% (1098/1098)
+build-and-publish	Checkout repository	2026-12-01T13:58:22.9949021Z Updating files: 100% (1098/1098), done.
+build-and-publish	Checkout repository	2026-12-01T13:58:22.9979240Z Switched to a new branch 'main'
+build-and-publish	Checkout repository	2026-12-01T13:58:22.9985140Z branch 'main' set up to track 'origin/main'.
+build-and-publish	Checkout repository	2026-12-01T13:58:23.0041561Z ##[endgroup]
+build-and-publish	Checkout repository	2026-12-01T13:58:23.0092405Z [command]/usr/bin/git log -1 --format=%H
+build-and-publish	Checkout repository	2026-12-01T13:58:23.0120784Z dd2645e9caeabf01b3a9fd7c046a4e1d36e67379
+build-and-publish	Set up Docker Buildx	﻿2026-12-01T13:58:23.0349105Z ##[group]Run docker/setup-buildx-action@v3
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.0349420Z with:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.0349647Z   driver: docker-container
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.0349888Z   use: true
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.0350085Z   keep-state: false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.0350295Z   cache-binary: true
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.0350506Z   cleanup: true
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.0350712Z   install: false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.0350947Z ##[endgroup]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.2804411Z (node:2405) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.2805594Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.2882179Z ##[group]Docker info
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.2923069Z [command]/usr/bin/docker version
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4250683Z Client: Docker Engine - Community
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4251202Z  Version:           29.4.2
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4251578Z  API version:       1.54
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4251963Z  Go version:        go1.26.2
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4252386Z  Git commit:        055a478
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4254299Z  Built:             Fri May  1 10:24:04 2026
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4255148Z  OS/Arch:           linux/amd64
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4255795Z  Context:           default
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4256209Z 
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4256585Z Server: Docker Engine - Community
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4257260Z  Engine:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4257503Z   Version:          29.4.2
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4257911Z   API version:      1.54 (minimum version 1.40)
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4258232Z   Go version:       go1.26.2
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4258480Z   Git commit:       d329809
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4258723Z   Built:            Fri May  1 10:24:04 2026
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4259003Z   OS/Arch:          linux/amd64
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4259355Z   Experimental:     false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4259584Z  containerd:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4259792Z   Version:          v2.4.2
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4260267Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4260876Z  runc:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4261244Z   Version:          1.5.3
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4261688Z   GitCommit:        v1.5.3-0-g46365c62
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4262155Z  docker-init:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4262504Z   Version:          0.19.0
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4262901Z   GitCommit:        de40ad0
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.4293227Z [command]/usr/bin/docker info
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8387279Z Client: Docker Engine - Community
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8387943Z  Version:    29.4.2
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8388343Z  Context:    default
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8388560Z  Debug Mode: false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8388773Z  Plugins:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8388986Z   buildx: Docker Buildx (Docker Inc.)
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8389258Z     Version:  v0.39.1
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8389544Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8389886Z   compose: Docker Compose (Docker Inc.)
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8390137Z     Version:  v5.1.3
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8390410Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8390698Z 
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8390782Z Server:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8390960Z  Containers: 0
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8391157Z   Running: 0
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8391353Z   Paused: 0
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8391534Z   Stopped: 0
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8391758Z  Images: 6
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8391948Z  Server Version: 29.4.2
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8392173Z  Storage Driver: overlayfs
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8392764Z   driver-type: io.containerd.snapshotter.v1
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8393048Z  Logging Driver: json-file
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8393276Z  Cgroup Driver: systemd
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8393488Z  Cgroup Version: 2
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8393682Z  Plugins:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8394026Z   Volume: local
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8394399Z   Network: bridge host ipvlan macvlan null overlay
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8395011Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8395601Z  CDI spec directories:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8395930Z   /etc/cdi
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8396220Z   /var/run/cdi
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8396903Z  Swarm: inactive
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8397276Z  Runtimes: io.containerd.runc.v2 runc
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8397692Z  Default Runtime: runc
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8398228Z  Init Binary: docker-init
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8398705Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8399227Z  runc version: v1.5.3-0-g46365c62
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8399583Z  init version: de40ad0
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8399889Z  Security Options:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8400191Z   apparmor
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8400454Z   seccomp
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8400723Z    Profile: builtin
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8401023Z   cgroupns
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8401328Z  Kernel Version: 7.0.0-1020-azure
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8401725Z  Operating System: Ubuntu 26.04.1 LTS
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8402083Z  OSType: linux
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8402373Z  Architecture: x86_64
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8402685Z  CPUs: 4
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8402994Z  Total Memory: 15.61GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8403344Z  Name: runnervm3lb7s
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8403706Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8404221Z  Docker Root Dir: /var/lib/docker
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8404621Z  Debug Mode: false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8404938Z  Username: githubactions
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8405276Z  Experimental: false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8405586Z  Insecure Registries:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8413101Z   ::1/128
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8413498Z   127.0.0.0/8
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8413862Z  Live Restore Enabled: false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8414314Z  Firewall Backend: iptables
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8414578Z 
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.8415187Z ##[endgroup]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.9158669Z ##[group]Buildx version
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.9182746Z [command]/usr/bin/docker buildx version
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.9813150Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:23.9853381Z ##[endgroup]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0018496Z ##[group]Inspecting default docker context
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0175447Z [
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0176185Z   {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0176530Z     "Name": "default",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0177115Z     "Metadata": {},
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0177539Z     "Endpoints": {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0178038Z       "docker": {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0178462Z         "Host": "unix:///var/run/docker.sock",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0178962Z         "SkipTLSVerify": false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0179518Z       }
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0179836Z     },
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0180289Z     "TLSMaterial": {},
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0180669Z     "Storage": {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0181057Z       "MetadataPath": "<IN MEMORY>",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0181531Z       "TLSPath": "<IN MEMORY>"
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0182000Z     }
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0182323Z   }
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0182755Z ]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0183980Z ##[endgroup]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.0184681Z ##[group]Creating a new builder instance
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.1411254Z [command]/usr/bin/docker buildx create --name builder-bfcaa195-1362-484f-93b1-1e32dd1c9081 --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.2112054Z builder-bfcaa195-1362-484f-93b1-1e32dd1c9081
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.2141975Z ##[endgroup]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.2142679Z ##[group]Booting builder
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.2175423Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-bfcaa195-1362-484f-93b1-1e32dd1c9081
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.2749874Z #1 [internal] booting buildkit
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:24.4257774Z #1 pulling image moby/buildkit:buildx-stable-1
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:26.6583458Z #1 pulling image moby/buildkit:buildx-stable-1 2.4s done
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:27.6213484Z #1 creating container buildx_buildkit_builder-bfcaa195-1362-484f-93b1-1e32dd1c90810
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3167340Z #1 creating container buildx_buildkit_builder-bfcaa195-1362-484f-93b1-1e32dd1c90810 3.7s done
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3466128Z #1 DONE 7.0s
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3807521Z Name:          builder-bfcaa195-1362-484f-93b1-1e32dd1c9081
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3808844Z Driver:        docker-container
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3809406Z Last Activity: 2026-12-01 13:58:24 +0000 UTC
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3810090Z 
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3810177Z Nodes:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3810441Z Name:                  builder-bfcaa195-1362-484f-93b1-1e32dd1c90810
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3810802Z Endpoint:              unix:///var/run/docker.sock
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3811109Z Status:                running
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3811642Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3812165Z BuildKit version:      v0.35.1
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3812538Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/amd64/v4, linux/386
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3812922Z Labels:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3813183Z  org.mobyproject.buildkit.worker.executor:         oci
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3813581Z  org.mobyproject.buildkit.worker.hostname:         8777e46421e4
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3813981Z  org.mobyproject.buildkit.worker.network:          host
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3814373Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3814787Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3815187Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3815515Z GC Policy rule#0:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3815723Z  All:            false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3816064Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3816456Z  Keep Duration:  48h0m0s
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3816735Z  Max Used Space: 488.3MiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3816955Z GC Policy rule#1:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3817152Z  All:            false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3817373Z  Keep Duration:  1440h0m0s
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3817600Z  Reserved Space: 9.313GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3818117Z  Max Used Space: 93.13GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3818354Z  Min Free Space: 27.01GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3818571Z GC Policy rule#2:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3818780Z  All:            false
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3819007Z  Reserved Space: 9.313GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3819236Z  Max Used Space: 93.13GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3819469Z  Min Free Space: 27.01GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3819694Z GC Policy rule#3:
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3819895Z  All:            true
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3820107Z  Reserved Space: 9.313GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3820335Z  Max Used Space: 93.13GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3820595Z  Min Free Space: 27.01GiB
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.3849130Z ##[endgroup]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4796822Z ##[group]Inspect builder
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4856299Z {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4856778Z   "nodes": [
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4857129Z     {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4857604Z       "name": "builder-bfcaa195-1362-484f-93b1-1e32dd1c90810",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4858402Z       "endpoint": "unix:///var/run/docker.sock",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4858800Z       "status": "running",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4859335Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4860264Z       "buildkit": "v0.35.1",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4860893Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4861617Z       "features": {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4862172Z         "Automatically load images to the Docker Engine image store": true,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4862809Z         "Cache export": true,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4863231Z         "Direct push": true,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4863984Z         "Docker exporter": true,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4864426Z         "Multi-platform build": true,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4864798Z         "OCI exporter": true
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4865017Z       },
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4865195Z       "labels": {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4865472Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4865883Z         "org.mobyproject.buildkit.worker.hostname": "8777e46421e4",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4866276Z         "org.mobyproject.buildkit.worker.network": "host",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4866736Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4867217Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4867758Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4868365Z       },
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4868583Z       "gcPolicy": [
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4868807Z         {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4869032Z           "all": false,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4869254Z           "filter": [
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4869570Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4869922Z           ],
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4870121Z           "keepDuration": "48h0m0s",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4870388Z           "maxUsedSpace": "488.3MiB"
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4870615Z         },
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4870816Z         {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4871023Z           "all": false,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4871279Z           "keepDuration": "1440h0m0s",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4871566Z           "reservedSpace": "9.313GiB",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4871868Z           "maxUsedSpace": "93.13GiB",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4872178Z           "minFreeSpace": "27.01GiB"
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4872433Z         },
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4872646Z         {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4872853Z           "all": false,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4873118Z           "reservedSpace": "9.313GiB",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4873401Z           "maxUsedSpace": "93.13GiB",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4873699Z           "minFreeSpace": "27.01GiB"
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4873994Z         },
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4874196Z         {
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4874371Z           "all": true,
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4874582Z           "reservedSpace": "9.313GiB",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4874831Z           "maxUsedSpace": "93.13GiB",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4875098Z           "minFreeSpace": "27.01GiB"
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4875325Z         }
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4875496Z       ]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4875670Z     }
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4875849Z   ],
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4876086Z   "name": "builder-bfcaa195-1362-484f-93b1-1e32dd1c9081",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4876402Z   "driver": "docker-container",
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4876673Z   "lastActivity": "2026-12-01T13:58:24.000Z"
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4877019Z }
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4877641Z ##[endgroup]
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4878341Z ##[group]BuildKit version
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4878681Z builder-bfcaa195-1362-484f-93b1-1e32dd1c90810: v0.35.1
+build-and-publish	Set up Docker Buildx	2026-12-01T13:58:31.4879330Z ##[endgroup]
+build-and-publish	Login to DockerHub	﻿2026-12-01T13:58:31.5021057Z ##[group]Run docker/login-action@v3
+build-and-publish	Login to DockerHub	2026-12-01T13:58:31.5021483Z with:
+build-and-publish	Login to DockerHub	2026-12-01T13:58:31.5021812Z   username: ***
+build-and-publish	Login to DockerHub	2026-12-01T13:58:31.5022075Z   password: ***
+build-and-publish	Login to DockerHub	2026-12-01T13:58:31.5022282Z   logout: true
+build-and-publish	Login to DockerHub	2026-12-01T13:58:31.5022473Z ##[endgroup]
+build-and-publish	Login to DockerHub	2026-12-01T13:58:31.8053268Z Logging into docker.io...
+build-and-publish	Login to DockerHub	2026-12-01T13:58:31.8074979Z (node:2894) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-and-publish	Login to DockerHub	2026-12-01T13:58:31.8075658Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-and-publish	Login to DockerHub	2026-12-01T13:58:32.3106789Z Login Succeeded!
+build-and-publish	Build and publish MLflow	﻿2026-12-01T13:58:32.3288278Z ##[group]Run docker/build-push-action@v6
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3288602Z with:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3288817Z   context: ./Proyecto_3/mlflow
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3289079Z   file: ./Proyecto_3/mlflow/Dockerfile
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3289347Z   platforms: linux/amd64
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3289566Z   push: true
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3289914Z   tags: ***/mlops-mlflow:dd2645e9caeabf01b3a9fd7c046a4e1d36e67379
+build-and-publish	Build and publish MLflow	
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3290451Z   build-args: GIT_SHA=dd2645e9caeabf01b3a9fd7c046a4e1d36e67379
+build-and-publish	Build and publish MLflow	
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3290785Z   cache-from: type=gha
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3291021Z   cache-to: type=gha,mode=max
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3291265Z   load: false
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3291463Z   no-cache: false
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3291665Z   pull: false
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3294096Z   github-token: ***
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.3294305Z ##[endgroup]
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.5618618Z (node:2916) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.5619833Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.5640016Z ##[group]GitHub Actions runtime token ACs
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.5647493Z refs/heads/main: read/write
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.5648654Z ##[endgroup]
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.5649309Z ##[group]Docker info
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.5691511Z [command]/usr/bin/docker version
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6033767Z Client: Docker Engine - Community
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6034695Z  Version:           29.4.2
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6035468Z  API version:       1.54
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6036053Z  Go version:        go1.26.2
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6036599Z  Git commit:        055a478
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6037169Z  Built:             Fri May  1 10:24:04 2026
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6038032Z  OS/Arch:           linux/amd64
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6038851Z  Context:           default
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6039235Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6039534Z Server: Docker Engine - Community
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6040104Z  Engine:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6040566Z   Version:          29.4.2
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6041175Z   API version:      1.54 (minimum version 1.40)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6041797Z   Go version:       go1.26.2
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6042346Z   Git commit:       d329809
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6042915Z   Built:            Fri May  1 10:24:04 2026
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6043542Z   OS/Arch:          linux/amd64
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6044134Z   Experimental:     false
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6044667Z  containerd:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6045162Z   Version:          v2.4.2
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6045841Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6046567Z  runc:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6047031Z   Version:          1.5.3
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6047584Z   GitCommit:        v1.5.3-0-g46365c62
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6049116Z  docker-init:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6049612Z   Version:          0.19.0
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6050152Z   GitCommit:        de40ad0
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6120215Z [command]/usr/bin/docker info
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6819404Z Client: Docker Engine - Community
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6835843Z  Version:    29.4.2
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6836425Z  Context:    default
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6836849Z  Debug Mode: false
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6837249Z  Plugins:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6837691Z   buildx: Docker Buildx (Docker Inc.)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6838321Z     Version:  v0.39.1
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6838847Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6839487Z   compose: Docker Compose (Docker Inc.)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6840025Z     Version:  v5.1.3
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6840561Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6841057Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6877133Z Server:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6878065Z  Containers: 1
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6878597Z   Running: 1
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6879054Z   Paused: 0
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6879498Z   Stopped: 0
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6879979Z  Images: 7
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6880422Z  Server Version: 29.4.2
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6880939Z  Storage Driver: overlayfs
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6881578Z   driver-type: io.containerd.snapshotter.v1
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6900716Z  Logging Driver: json-file
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6918713Z  Cgroup Driver: systemd
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6919372Z  Cgroup Version: 2
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6919985Z  Plugins:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6920821Z   Volume: local
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6921520Z   Network: bridge host ipvlan macvlan null overlay
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6922568Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6923949Z  CDI spec directories:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6924553Z   /etc/cdi
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6925071Z   /var/run/cdi
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6925701Z  Swarm: inactive
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6926251Z  Runtimes: io.containerd.runc.v2 runc
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6926982Z  Default Runtime: runc
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6927588Z  Init Binary: docker-init
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6928588Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6929450Z  runc version: v1.5.3-0-g46365c62
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6930222Z  init version: de40ad0
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6937376Z  Security Options:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6938305Z   apparmor
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6939015Z   seccomp
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6939540Z    Profile: builtin
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6940108Z   cgroupns
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6940782Z  Kernel Version: 7.0.0-1020-azure
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6941515Z  Operating System: Ubuntu 26.04.1 LTS
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6942859Z  OSType: linux
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6943335Z  Architecture: x86_64
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6943899Z  CPUs: 4
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6944338Z  Total Memory: 15.61GiB
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6944867Z  Name: runnervm3lb7s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6945389Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6945950Z  Docker Root Dir: /var/lib/docker
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6946556Z  Debug Mode: false
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6947319Z  Username: ***
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6947791Z  Experimental: false
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6948581Z  Insecure Registries:
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6949161Z   ::1/128
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6949625Z   127.0.0.0/8
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6950116Z  Live Restore Enabled: false
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6950702Z  Firewall Backend: iptables
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6951027Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6951937Z ##[endgroup]
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6953416Z ##[group]Proxy configuration
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6954369Z No proxy configuration found
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.6955698Z ##[endgroup]
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.7510924Z ##[group]Buildx version
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.7531946Z [command]/usr/bin/docker buildx version
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8054539Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8079583Z ##[endgroup]
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8080520Z ##[group]Builder info
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8992811Z {
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8994687Z   "nodes": [
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8995305Z     {
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8995734Z       "name": "builder-bfcaa195-1362-484f-93b1-1e32dd1c90810",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8996269Z       "endpoint": "unix:///var/run/docker.sock",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8996660Z       "status": "running",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8997224Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8998072Z       "buildkit": "v0.35.1",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8998518Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8999100Z       "features": {
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8999538Z         "Automatically load images to the Docker Engine image store": true,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.8999966Z         "Cache export": true,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9000340Z         "Direct push": true,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9000682Z         "Docker exporter": true,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9001032Z         "Multi-platform build": true,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9001415Z         "OCI exporter": true
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9001693Z       },
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9002013Z       "labels": {
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9002422Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9002943Z         "org.mobyproject.buildkit.worker.hostname": "8777e46421e4",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9003408Z         "org.mobyproject.buildkit.worker.network": "host",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9004197Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9004733Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9005287Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9005816Z       },
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9006083Z       "gcPolicy": [
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9006770Z         {
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9007151Z           "all": false,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9007576Z           "filter": [
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9008627Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9009254Z           ],
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9009690Z           "keepDuration": "48h0m0s",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9010171Z           "maxUsedSpace": "488.3MiB"
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9010540Z         },
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9010865Z         {
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9011134Z           "all": false,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9011456Z           "keepDuration": "1440h0m0s",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9011824Z           "reservedSpace": "9.313GiB",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9012237Z           "maxUsedSpace": "93.13GiB",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9012628Z           "minFreeSpace": "27.01GiB"
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9012960Z         },
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9013226Z         {
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9013523Z           "all": false,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9013849Z           "reservedSpace": "9.313GiB",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9014236Z           "maxUsedSpace": "93.13GiB",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9014564Z           "minFreeSpace": "27.01GiB"
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9014881Z         },
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9015225Z         {
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9015468Z           "all": true,
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9015795Z           "reservedSpace": "9.313GiB",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9016138Z           "maxUsedSpace": "93.13GiB",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9016516Z           "minFreeSpace": "27.01GiB"
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9016861Z         }
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9017094Z       ]
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9017404Z     }
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9017665Z   ],
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9018338Z   "name": "builder-bfcaa195-1362-484f-93b1-1e32dd1c9081",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9018847Z   "driver": "docker-container",
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9019173Z   "lastActivity": "2026-12-01T13:58:24.000Z"
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9019538Z }
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:32.9020144Z ##[endgroup]
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.0705538Z [command]/usr/bin/docker buildx build --build-arg GIT_SHA=dd2645e9caeabf01b3a9fd7c046a4e1d36e67379 --cache-from type=gha --cache-to type=gha,mode=max --file ./Proyecto_3/mlflow/Dockerfile --iidfile /home/runner/work/_temp/docker-actions-toolkit-b4ETO0/build-iidfile-968614c48f.txt --platform linux/amd64 --attest type=provenance,mode=max,builder-id=https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46662039664/attempts/1 --tag ***/mlops-mlflow:dd2645e9caeabf01b3a9fd7c046a4e1d36e67379 --metadata-file /home/runner/work/_temp/docker-actions-toolkit-b4ETO0/build-metadata-46694770a3.json --push ./Proyecto_3/mlflow
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.3451891Z #0 building with "builder-bfcaa195-1362-484f-93b1-1e32dd1c9081" instance using docker-container driver
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.3452592Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.3452788Z #1 [internal] load build definition from Dockerfile
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.3453274Z #1 transferring dockerfile: 963B done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.3453791Z #1 DONE 0.0s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.3453956Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.3454235Z #2 [internal] load metadata for docker.io/library/python:3.11.18-slim
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.5208499Z #2 ...
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.5209147Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.5209471Z #3 [auth] library/python:pull token for registry-1.docker.io
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.5210106Z #3 DONE 0.0s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.6702894Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.6705381Z #2 [internal] load metadata for docker.io/library/python:3.11.18-slim
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:33.9454407Z #2 DONE 0.8s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1119060Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1119776Z #4 [internal] load .dockerignore
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1120480Z #4 transferring context: 113B done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1120905Z #4 DONE 0.0s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1121157Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1121284Z #5 [internal] load build context
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1122354Z #5 DONE 0.0s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1122519Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1123026Z #6 [1/7] FROM docker.io/library/python:3.11.18-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1124153Z #6 resolve docker.io/library/python:3.11.18-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1125034Z #6 DONE 0.0s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1125193Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.1125441Z #7 importing cache manifest from gha:7924124208731728361
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.3757734Z #7 DONE 0.4s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.5460923Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.5462101Z #5 [internal] load build context
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.5462759Z #5 transferring context: 5.52kB done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.5463552Z #5 DONE 0.0s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.5463800Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.5464454Z #6 [1/7] FROM docker.io/library/python:3.11.18-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.5465877Z #6 sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 248B / 248B 0.1s done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.5467092Z #6 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 13.63MB / 14.47MB 0.2s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.6862857Z #6 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 14.47MB / 14.47MB 0.2s done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.6864201Z #6 sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 1.29MB / 1.29MB 0.2s done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.6865468Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.3s done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:34.8384973Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.2054192Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.5s done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.2055030Z #6 DONE 0.8s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.4064059Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.4065814Z #6 [1/7] FROM docker.io/library/python:3.11.18-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.4067364Z #6 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 0.1s done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.4068654Z #6 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.5706967Z #6 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 0.3s done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.5708853Z #6 DONE 1.2s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.6720589Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.6723990Z #6 [1/7] FROM docker.io/library/python:3.11.18-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.6726398Z #6 extracting sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea done
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.6728060Z #6 DONE 1.2s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.6728389Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.6728814Z #8 [2/7] WORKDIR /app
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.6729346Z #8 DONE 0.1s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.9022466Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.9023591Z #9 [3/7] RUN groupadd --gid 10001 mlflow     && useradd --uid 10001        --gid 10001        --create-home        mlflow
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.9024874Z #9 DONE 0.1s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.9025090Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.9025294Z #10 [4/7] COPY requirements.txt /app/requirements.txt
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.9025765Z #10 DONE 0.0s
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.9025984Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:35.9026408Z #11 [5/7] RUN python -m pip install     --no-cache-dir     -r /app/requirements.txt     && python -m pip check
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.0530280Z #11 1.301 Collecting alembic==1.20.1 (from -r /app/requirements.txt (line 1))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1547105Z #11 1.326   Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1548818Z #11 1.338 Collecting annotated-doc==0.0.5 (from -r /app/requirements.txt (line 2))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1549842Z #11 1.342   Downloading annotated_doc-0.0.5-py3-none-any.whl.metadata (6.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1550903Z #11 1.353 Collecting annotated-types==0.8.0 (from -r /app/requirements.txt (line 3))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1552480Z #11 1.357   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1553511Z #11 1.383 Collecting anyio==4.16.0 (from -r /app/requirements.txt (line 4))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1554532Z #11 1.387   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1555363Z #11 1.400 Collecting blinker==1.9.0 (from -r /app/requirements.txt (line 5))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.1556436Z #11 1.403   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.6059577Z #11 1.854 Collecting boto3==1.43.123 (from -r /app/requirements.txt (line 6))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:37.7600688Z #11 1.858   Downloading boto3-1.43.123-py3-none-any.whl.metadata (6.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.1223475Z #11 2.371 Collecting botocore==1.43.123 (from -r /app/requirements.txt (line 7))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.2936852Z #11 2.376   Downloading botocore-1.43.123-py3-none-any.whl.metadata (5.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.2938255Z #11 2.405 Collecting cachetools==6.2.6 (from -r /app/requirements.txt (line 8))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.2938955Z #11 2.409   Downloading cachetools-6.2.6-py3-none-any.whl.metadata (5.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.2939795Z #11 2.432 Collecting certifi==2026.10.23 (from -r /app/requirements.txt (line 9))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.2940429Z #11 2.435   Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.2940964Z #11 2.542 Collecting cffi==2.1.1 (from -r /app/requirements.txt (line 10))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.4359418Z #11 2.546   Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.4361074Z #11 2.684 Collecting charset-normalizer==3.5.2 (from -r /app/requirements.txt (line 11))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.5554949Z #11 2.688   Downloading charset_normalizer-3.5.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.5557154Z #11 2.691      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.4/46.4 kB 313.3 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.5558548Z #11 2.715 Collecting click==8.5.0 (from -r /app/requirements.txt (line 12))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.5559474Z #11 2.719   Downloading click-8.5.0-py3-none-any.whl.metadata (2.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.5560182Z #11 2.735 Collecting cloudpickle==3.1.2 (from -r /app/requirements.txt (line 13))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.5560856Z #11 2.739   Downloading cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.5561525Z #11 2.804 Collecting contourpy==1.3.3 (from -r /app/requirements.txt (line 14))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.7099552Z #11 2.808   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.8329667Z #11 3.081 Collecting cryptography==46.0.7 (from -r /app/requirements.txt (line 15))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.9364115Z #11 3.085   Downloading cryptography-46.0.7-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (5.7 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.9365217Z #11 3.096 Collecting cycler==0.12.1 (from -r /app/requirements.txt (line 16))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.9366357Z #11 3.100   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.9367105Z #11 3.151 Collecting databricks-sdk==0.160.0 (from -r /app/requirements.txt (line 17))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.9368004Z #11 3.156   Downloading databricks_sdk-0.160.0-py3-none-any.whl.metadata (44 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.9368914Z #11 3.158      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.3/44.3 kB 303.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:38.9369639Z #11 3.185 Collecting docker==7.2.0 (from -r /app/requirements.txt (line 18))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.0546052Z #11 3.189   Downloading docker-7.2.0-py3-none-any.whl.metadata (3.8 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.0547581Z #11 3.276 Collecting fastapi==0.162.0 (from -r /app/requirements.txt (line 19))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.0548957Z #11 3.280   Downloading fastapi-0.162.0-py3-none-any.whl.metadata (26 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.0549774Z #11 3.303 Collecting Flask==3.1.3 (from -r /app/requirements.txt (line 20))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.2319020Z #11 3.307   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.2321023Z #11 3.325 Collecting flask-cors==6.0.5 (from -r /app/requirements.txt (line 21))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.2321919Z #11 3.330   Downloading flask_cors-6.0.5-py3-none-any.whl.metadata (5.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.3117606Z #11 3.560 Collecting fonttools==4.68.0 (from -r /app/requirements.txt (line 22))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.4562132Z #11 3.565   Downloading fonttools-4.68.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (139 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.4564611Z #11 3.567      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 139.9/139.9 kB 342.6 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.4565720Z #11 3.586 Collecting gitdb==4.0.12 (from -r /app/requirements.txt (line 23))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.4566791Z #11 3.589   Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.4567497Z #11 3.621 Collecting GitPython==3.2.1 (from -r /app/requirements.txt (line 24))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.4568475Z #11 3.625   Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.4569289Z #11 3.704 Collecting google-auth==2.62.1 (from -r /app/requirements.txt (line 25))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.6875542Z #11 3.708   Downloading google_auth-2.62.1-py3-none-any.whl.metadata (6.0 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.6876662Z #11 3.728 Collecting graphene==3.4.3 (from -r /app/requirements.txt (line 26))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.6877302Z #11 3.733   Downloading graphene-3.4.3-py2.py3-none-any.whl.metadata (6.9 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.6878148Z #11 3.763 Collecting graphql-core==3.2.13 (from -r /app/requirements.txt (line 27))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.6879853Z #11 3.767   Downloading graphql_core-3.2.13-py3-none-any.whl.metadata (11 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.6880767Z #11 3.782 Collecting graphql-relay==3.2.0 (from -r /app/requirements.txt (line 28))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.6881378Z #11 3.785   Downloading graphql_relay-3.2.0-py3-none-any.whl.metadata (12 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.7122496Z #11 3.960 Collecting greenlet==3.5.6 (from -r /app/requirements.txt (line 29))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.8293338Z #11 3.964   Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.8294945Z #11 3.987 Collecting gunicorn==23.0.0 (from -r /app/requirements.txt (line 30))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.8296197Z #11 3.991   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.8297226Z #11 4.004 Collecting h11==0.16.0 (from -r /app/requirements.txt (line 31))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.8298389Z #11 4.010   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.8299271Z #11 4.026 Collecting idna==3.20 (from -r /app/requirements.txt (line 32))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.8300230Z #11 4.031   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.8301154Z #11 4.078 Collecting importlib_metadata==8.9.0 (from -r /app/requirements.txt (line 33))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9833414Z #11 4.081   Downloading importlib_metadata-8.9.0-py3-none-any.whl.metadata (4.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9834781Z #11 4.095 Collecting itsdangerous==2.2.0 (from -r /app/requirements.txt (line 34))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9835603Z #11 4.098   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9836337Z #11 4.116 Collecting Jinja2==3.1.6 (from -r /app/requirements.txt (line 35))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9836937Z #11 4.119   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9837480Z #11 4.132 Collecting jmespath==1.1.0 (from -r /app/requirements.txt (line 36))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9838396Z #11 4.135   Downloading jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9839064Z #11 4.158 Collecting joblib==1.6.0 (from -r /app/requirements.txt (line 37))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9839675Z #11 4.162   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:39.9840235Z #11 4.232 Collecting kiwisolver==1.5.1 (from -r /app/requirements.txt (line 38))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.1512498Z #11 4.235   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.1514186Z #11 4.257 Collecting Mako==1.4.3 (from -r /app/requirements.txt (line 39))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.1515015Z #11 4.261   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.1515800Z #11 4.399 Collecting MarkupSafe==3.0.4 (from -r /app/requirements.txt (line 40))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.2988250Z #11 4.403   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.2989739Z #11 4.547 Collecting matplotlib==3.11.2 (from -r /app/requirements.txt (line 41))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.4157214Z #11 4.551   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.4159108Z #11 4.554      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.3/80.3 kB 424.1 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.4159666Z #11 4.613 Collecting mlflow==3.5.1 (from -r /app/requirements.txt (line 42))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.4160258Z #11 4.618   Downloading mlflow-3.5.1-py3-none-any.whl.metadata (30 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.4160904Z #11 4.664 Collecting mlflow-skinny==3.5.1 (from -r /app/requirements.txt (line 43))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.5161571Z #11 4.668   Downloading mlflow_skinny-3.5.1-py3-none-any.whl.metadata (31 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.5163009Z #11 4.692 Collecting mlflow-tracing==3.5.1 (from -r /app/requirements.txt (line 44))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.5164557Z #11 4.696   Downloading mlflow_tracing-3.5.1-py3-none-any.whl.metadata (19 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.5165837Z #11 4.761 Collecting narwhals==2.28.0 (from -r /app/requirements.txt (line 45))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.5167045Z #11 4.765   Downloading narwhals-2.28.0-py3-none-any.whl.metadata (15 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.7331647Z #11 4.981 Collecting numpy==2.4.6 (from -r /app/requirements.txt (line 46))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.8539963Z #11 4.985   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.8541428Z #11 5.014 Collecting opentelemetry-api==1.45.2 (from -r /app/requirements.txt (line 47))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.8542829Z #11 5.018   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.8544050Z #11 5.044 Collecting opentelemetry-proto==1.45.2 (from -r /app/requirements.txt (line 48))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.8544984Z #11 5.047   Downloading opentelemetry_proto-1.45.2-py3-none-any.whl.metadata (2.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.8545834Z #11 5.075 Collecting opentelemetry-sdk==1.45.2 (from -r /app/requirements.txt (line 49))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.8546572Z #11 5.078   Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl.metadata (1.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:40.8547514Z #11 5.102 Collecting opentelemetry-semantic-conventions==0.66b2 (from -r /app/requirements.txt (line 50))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.0352255Z #11 5.106   Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl.metadata (2.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.0353657Z #11 5.129 Collecting packaging==25.0 (from -r /app/requirements.txt (line 51))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.0354449Z #11 5.133   Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.1244105Z #11 5.373 Collecting pandas==2.3.3 (from -r /app/requirements.txt (line 52))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.2813072Z #11 5.377   Downloading pandas-2.3.3-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.2814459Z #11 5.379      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 91.2/91.2 kB 446.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.3245785Z #11 5.573 Collecting pillow==13.0.0 (from -r /app/requirements.txt (line 53))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.4790156Z #11 5.577   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.4964703Z #11 5.745 Collecting protobuf==6.33.6 (from -r /app/requirements.txt (line 54))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.6645639Z #11 5.749   Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.6647112Z #11 5.815 Collecting psycopg2-binary==2.9.13 (from -r /app/requirements.txt (line 55))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.6649415Z #11 5.819   Downloading psycopg2_binary-2.9.13-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.6650283Z #11 5.913 Collecting pyarrow==21.0.0 (from -r /app/requirements.txt (line 56))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.8898442Z #11 5.918   Downloading pyarrow-21.0.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.8899876Z #11 5.943 Collecting pyasn1==0.6.5 (from -r /app/requirements.txt (line 57))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.8900719Z #11 5.946   Downloading pyasn1-0.6.5-py3-none-any.whl.metadata (8.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.8901458Z #11 5.967 Collecting pyasn1_modules==0.4.2 (from -r /app/requirements.txt (line 58))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.8902139Z #11 5.971   Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.8902897Z #11 5.984 Collecting pycparser==3.12 (from -r /app/requirements.txt (line 59))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.8903562Z #11 5.988   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:41.9918816Z #11 6.240 Collecting pydantic==2.14.2 (from -r /app/requirements.txt (line 60))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:42.1488770Z #11 6.244   Downloading pydantic-2.14.2-py3-none-any.whl.metadata (137 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:42.1490252Z #11 6.246      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 137.6/137.6 kB 397.5 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:42.7137319Z #11 6.962 Collecting pydantic_core==2.50.2 (from -r /app/requirements.txt (line 61))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:42.8688237Z #11 6.966   Downloading pydantic_core-2.50.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:42.8953010Z #11 7.144 Collecting pyparsing==3.3.3 (from -r /app/requirements.txt (line 62))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.0302606Z #11 7.148   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.0324885Z #11 7.164 Collecting python-dateutil==2.9.0.post0 (from -r /app/requirements.txt (line 63))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.0325785Z #11 7.168   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.0326527Z #11 7.186 Collecting python-dotenv==1.2.4 (from -r /app/requirements.txt (line 64))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.0327064Z #11 7.190   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.0327544Z #11 7.233 Collecting pytz==2026.6 (from -r /app/requirements.txt (line 65))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.0328153Z #11 7.237   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.0328732Z #11 7.279 Collecting PyYAML==6.0.3 (from -r /app/requirements.txt (line 66))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.1843655Z #11 7.283   Downloading pyyaml-6.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.1845227Z #11 7.314 Collecting requests==2.34.2 (from -r /app/requirements.txt (line 67))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.1845997Z #11 7.318   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.1846572Z #11 7.339 Collecting s3transfer==0.19.3 (from -r /app/requirements.txt (line 68))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.1847195Z #11 7.343   Downloading s3transfer-0.19.3-py3-none-any.whl.metadata (1.7 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.1847777Z #11 7.433 Collecting scikit-learn==1.9.1 (from -r /app/requirements.txt (line 69))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.3205696Z #11 7.437   Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.3206819Z #11 7.569 Collecting scipy==1.17.1 (from -r /app/requirements.txt (line 70))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.5224444Z #11 7.573   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.5225493Z #11 7.575      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.1/62.1 kB 389.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.5226062Z #11 7.598 Collecting six==1.17.0 (from -r /app/requirements.txt (line 71))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.5226623Z #11 7.602   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.5227531Z #11 7.615 Collecting smmap==5.0.3 (from -r /app/requirements.txt (line 72))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.5228327Z #11 7.620   Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.7207270Z #11 7.969 Collecting SQLAlchemy==2.0.55 (from -r /app/requirements.txt (line 73))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.8283144Z #11 7.974   Downloading sqlalchemy-2.0.55-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.8284739Z #11 7.990 Collecting sqlparse==0.6.1 (from -r /app/requirements.txt (line 74))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.8285545Z #11 7.993   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.8286416Z #11 8.034 Collecting starlette==1.10.0 (from -r /app/requirements.txt (line 75))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.8287329Z #11 8.038   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.8288330Z #11 8.052 Collecting threadpoolctl==3.7.0 (from -r /app/requirements.txt (line 76))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.8288861Z #11 8.055   Downloading threadpoolctl-3.7.0-py3-none-any.whl.metadata (24 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.8289378Z #11 8.077 Collecting typing_extensions==4.16.0 (from -r /app/requirements.txt (line 77))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.9452398Z #11 8.081   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.9453318Z #11 8.092 Collecting typing-inspection==0.4.4 (from -r /app/requirements.txt (line 78))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.9454267Z #11 8.098   Downloading typing_inspection-0.4.4-py3-none-any.whl.metadata (2.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.9454868Z #11 8.115 Collecting tzdata==2026.6 (from -r /app/requirements.txt (line 79))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.9455441Z #11 8.119   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.9455994Z #11 8.155 Collecting urllib3==2.8.0 (from -r /app/requirements.txt (line 80))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.9456521Z #11 8.159   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:43.9457064Z #11 8.194 Collecting uvicorn==0.54.0 (from -r /app/requirements.txt (line 81))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:44.1645314Z #11 8.199   Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:44.1646382Z #11 8.232 Collecting Werkzeug==3.1.9 (from -r /app/requirements.txt (line 82))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:44.1647310Z #11 8.235   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:44.1648364Z #11 8.259 Collecting zipp==4.1.2 (from -r /app/requirements.txt (line 83))
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:44.1649253Z #11 8.262   Downloading zipp-4.1.2-py3-none-any.whl.metadata (3.6 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.7449300Z #11 9.993 Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8468484Z #11 9.996    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 270.4/270.4 kB 345.8 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8469259Z #11 10.00 Downloading annotated_doc-0.0.5-py3-none-any.whl (5.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8469991Z #11 10.00 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8470712Z #11 10.01 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8471599Z #11 10.01    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 429.8 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8472338Z #11 10.01 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8472710Z #11 10.02 Downloading boto3-1.43.123-py3-none-any.whl (140 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8473178Z #11 10.02    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 140.0/140.0 kB 380.5 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8473604Z #11 10.02 Downloading botocore-1.43.123-py3-none-any.whl (16.2 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8474084Z #11 10.07    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.2/16.2 MB 418.8 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8474523Z #11 10.07 Downloading cachetools-6.2.6-py3-none-any.whl (11 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8475050Z #11 10.08 Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8475615Z #11 10.08    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.1/135.1 kB 385.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8476197Z #11 10.08 Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8477179Z #11 10.09    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 217.8/217.8 kB 505.5 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8478147Z #11 10.09 Downloading charset_normalizer-3.5.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (269 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8479036Z #11 10.09    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 270.0/270.0 kB 532.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.8479659Z #11 10.10 Downloading click-8.5.0-py3-none-any.whl (125 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9502963Z #11 10.10    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 125.3/125.3 kB 283.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9504570Z #11 10.10 Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9506009Z #11 10.10 Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9507245Z #11 10.11    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 355.2/355.2 kB 438.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9508135Z #11 10.11 Downloading cryptography-46.0.7-cp311-abi3-manylinux_2_34_x86_64.whl (4.5 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9509099Z #11 10.12    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 403.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9509534Z #11 10.13 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9510046Z #11 10.13 Downloading databricks_sdk-0.160.0-py3-none-any.whl (1.2 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9510650Z #11 10.14    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 485.8 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9511045Z #11 10.14 Downloading docker-7.2.0-py3-none-any.whl (148 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9511640Z #11 10.14    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 148.8/148.8 kB 486.6 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9512122Z #11 10.15 Downloading fastapi-0.162.0-py3-none-any.whl (148 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9512592Z #11 10.15    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 148.9/148.9 kB 475.6 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9513154Z #11 10.15 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9513723Z #11 10.15    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 103.4/103.4 kB 448.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9514200Z #11 10.16 Downloading flask_cors-6.0.5-py3-none-any.whl (16 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:45.9514813Z #11 10.16 Downloading fonttools-4.68.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.5 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0510021Z #11 10.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 162.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0510871Z #11 10.20 Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0511733Z #11 10.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.8/62.8 kB 366.9 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0512480Z #11 10.21 Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0513249Z #11 10.21    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 231.5/231.5 kB 503.9 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0513695Z #11 10.21 Downloading google_auth-2.62.1-py3-none-any.whl (267 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0514580Z #11 10.22    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 268.0/268.0 kB 480.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0515011Z #11 10.22 Downloading graphene-3.4.3-py2.py3-none-any.whl (114 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0515489Z #11 10.22    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 114.9/114.9 kB 456.9 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0516222Z #11 10.23 Downloading graphql_core-3.2.13-py3-none-any.whl (268 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0516831Z #11 10.23    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 268.2/268.2 kB 454.1 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0517235Z #11 10.23 Downloading graphql_relay-3.2.0-py3-none-any.whl (16 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0517755Z #11 10.24 Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (624 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0518670Z #11 10.24    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 624.4/624.4 kB 477.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0519064Z #11 10.24 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0519548Z #11 10.25    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 85.0/85.0 kB 437.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0520123Z #11 10.25 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0520640Z #11 10.25 Downloading idna-3.20-py3-none-any.whl (69 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0521210Z #11 10.26    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 329.0 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0521644Z #11 10.26 Downloading importlib_metadata-8.9.0-py3-none-any.whl (27 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0522059Z #11 10.26 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0522435Z #11 10.27 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0522908Z #11 10.27    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 463.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0523563Z #11 10.27 Downloading jmespath-1.1.0-py3-none-any.whl (20 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0523948Z #11 10.28 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0524438Z #11 10.28    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 306.1/306.1 kB 491.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0524976Z #11 10.28 Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0525582Z #11 10.29    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 467.0 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0526044Z #11 10.29 Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0526860Z #11 10.29    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.2/80.2 kB 439.8 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0527688Z #11 10.30 Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.0528637Z #11 10.30 Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.2004501Z #11 10.32    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 430.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.2005402Z #11 10.33 Downloading mlflow-3.5.1-py3-none-any.whl (8.8 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.2006723Z #11 10.35    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.8/8.8 MB 429.0 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.2007491Z #11 10.36 Downloading mlflow_skinny-3.5.1-py3-none-any.whl (2.3 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.2008583Z #11 10.36    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 498.9 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.2009085Z #11 10.37 Downloading mlflow_tracing-3.5.1-py3-none-any.whl (1.3 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3253254Z #11 10.45    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 16.5 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3254610Z #11 10.45 Downloading narwhals-2.28.0-py3-none-any.whl (490 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3256505Z #11 10.46    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 490.6/490.6 kB 436.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3257492Z #11 10.46 Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3258789Z #11 10.51    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 301.0 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3259406Z #11 10.52 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3260469Z #11 10.52    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.3/60.3 kB 360.3 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3261141Z #11 10.52 Downloading opentelemetry_proto-1.45.2-py3-none-any.whl (72 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3261866Z #11 10.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 72.5/72.5 kB 413.6 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3262515Z #11 10.53 Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl (141 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3263234Z #11 10.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 141.8/141.8 kB 427.1 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3263929Z #11 10.54 Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl (206 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3264678Z #11 10.54    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 206.3/206.3 kB 458.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3265167Z #11 10.54 Downloading packaging-25.0-py3-none-any.whl (66 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3265773Z #11 10.54    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.5/66.5 kB 412.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.3266400Z #11 10.55 Downloading pandas-2.3.3-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.8 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.5241582Z #11 10.57    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 541.6 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.5242368Z #11 10.58 Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.5243164Z #11 10.60    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 437.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.5243717Z #11 10.60 Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.5244354Z #11 10.60    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 323.4/323.4 kB 465.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.5245024Z #11 10.61 Downloading psycopg2_binary-2.9.13-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.5245760Z #11 10.62    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 516.3 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.5246576Z #11 10.62 Downloading pyarrow-21.0.0-cp311-cp311-manylinux_2_28_x86_64.whl (42.8 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6633237Z #11 10.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.8/42.8 MB 304.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6634553Z #11 10.80 Downloading pyasn1-0.6.5-py3-none-any.whl (84 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6636060Z #11 10.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84.8/84.8 kB 379.9 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6636586Z #11 10.81 Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6637111Z #11 10.81    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 181.3/181.3 kB 443.3 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6637605Z #11 10.81 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6638288Z #11 10.82    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.6/62.6 kB 393.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6638733Z #11 10.82 Downloading pydantic-2.14.2-py3-none-any.whl (490 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6639275Z #11 10.82    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 490.4/490.4 kB 519.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6639939Z #11 10.83 Downloading pydantic_core-2.50.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.2 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6640631Z #11 10.83    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 372.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6641026Z #11 10.84 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6641636Z #11 10.84    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.4/126.4 kB 423.5 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6642181Z #11 10.84 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6642763Z #11 10.85    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 229.9/229.9 kB 512.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6643175Z #11 10.85 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6643702Z #11 10.85 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6644183Z #11 10.86    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 506.3/506.3 kB 481.5 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6644884Z #11 10.86 Downloading pyyaml-6.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (806 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6645617Z #11 10.87    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 806.6/806.6 kB 470.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6646078Z #11 10.87 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6646556Z #11 10.87    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 413.4 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6647039Z #11 10.87 Downloading s3transfer-0.19.3-py3-none-any.whl (90 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6648220Z #11 10.88    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.3/90.3 kB 426.6 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.6648932Z #11 10.88 Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.7679543Z #11 10.91    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 321.5 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.7680923Z #11 10.92 Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.7682108Z #11 11.00    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 507.8 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.7682849Z #11 11.00 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.7683516Z #11 11.01 Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.7684747Z #11 11.01 Downloading sqlalchemy-2.0.55-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.4 MB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9866633Z #11 11.03    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 245.8 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9867632Z #11 11.03 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9868870Z #11 11.04    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 51.2/51.2 kB 332.3 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9869710Z #11 11.04 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9870324Z #11 11.04    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.6/80.6 kB 418.2 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9871028Z #11 11.05 Downloading threadpoolctl-3.7.0-py3-none-any.whl (26 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9871546Z #11 11.05 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9872142Z #11 11.05    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 342.6 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9872665Z #11 11.06 Downloading typing_inspection-0.4.4-py3-none-any.whl (14 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9873172Z #11 11.06 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9873749Z #11 11.06    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 348.2/348.2 kB 480.6 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9874223Z #11 11.06 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9874770Z #11 11.07    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 kB 474.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9875238Z #11 11.07 Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9875811Z #11 11.07    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 87.4/87.4 kB 420.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9876274Z #11 11.08 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9876824Z #11 11.08    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.7/228.7 kB 465.7 MB/s eta 0:00:00
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:46.9877283Z #11 11.08 Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:47.8277560Z #11 12.08 Installing collected packages: pytz, zipp, urllib3, tzdata, typing_extensions, threadpoolctl, sqlparse, smmap, six, PyYAML, python-dotenv, pyparsing, pycparser, pyasn1, pyarrow, psycopg2-binary, protobuf, pillow, packaging, numpy, narwhals, MarkupSafe, kiwisolver, jmespath, itsdangerous, idna, h11, greenlet, graphql-core, fonttools, cycler, cloudpickle, click, charset-normalizer, certifi, cachetools, blinker, annotated-types, annotated-doc, Werkzeug, uvicorn, typing-inspection, SQLAlchemy, scipy, requests, python-dateutil, pydantic_core, pyasn1_modules, opentelemetry-proto, opentelemetry-api, Mako, joblib, Jinja2, importlib_metadata, gunicorn, graphql-relay, gitdb, contourpy, cffi, anyio, starlette, scikit-learn, pydantic, pandas, opentelemetry-semantic-conventions, matplotlib, graphene, GitPython, Flask, docker, cryptography, botocore, alembic, s3transfer, opentelemetry-sdk, google-auth, flask-cors, fastapi, databricks-sdk, boto3, mlflow-tracing, mlflow-skinny, mlflow
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:49.8049188Z #11 14.05   Attempting uninstall: packaging
+build-and-publish	Build and publish MLflow	2026-12-01T13:58:49.9652410Z #11 14.06     Found existing installation: packaging 26.4
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:11.2271275Z #11 14.06     Uninstalling packaging-26.4:
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:11.2271821Z #11 14.06       Successfully uninstalled packaging-26.4
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:11.2278357Z #11 35.48 Successfully installed Flask-3.1.3 GitPython-3.2.1 Jinja2-3.1.6 Mako-1.4.3 MarkupSafe-3.0.4 PyYAML-6.0.3 SQLAlchemy-2.0.55 Werkzeug-3.1.9 alembic-1.20.1 annotated-doc-0.0.5 annotated-types-0.8.0 anyio-4.16.0 blinker-1.9.0 boto3-1.43.123 botocore-1.43.123 cachetools-6.2.6 certifi-2026.10.23 cffi-2.1.1 charset-normalizer-3.5.2 click-8.5.0 cloudpickle-3.1.2 contourpy-1.3.3 cryptography-46.0.7 cycler-0.12.1 databricks-sdk-0.160.0 docker-7.2.0 fastapi-0.162.0 flask-cors-6.0.5 fonttools-4.68.0 gitdb-4.0.12 google-auth-2.62.1 graphene-3.4.3 graphql-core-3.2.13 graphql-relay-3.2.0 greenlet-3.5.6 gunicorn-23.0.0 h11-0.16.0 idna-3.20 importlib_metadata-8.9.0 itsdangerous-2.2.0 jmespath-1.1.0 joblib-1.6.0 kiwisolver-1.5.1 matplotlib-3.11.2 mlflow-3.5.1 mlflow-skinny-3.5.1 mlflow-tracing-3.5.1 narwhals-2.28.0 numpy-2.4.6 opentelemetry-api-1.45.2 opentelemetry-proto-1.45.2 opentelemetry-sdk-1.45.2 opentelemetry-semantic-conventions-0.66b2 packaging-25.0 pandas-2.3.3 pillow-13.0.0 protobuf-6.33.6 psycopg2-binary-2.9.13 pyarrow-21.0.0 pyasn1-0.6.5 pyasn1_modules-0.4.2 pycparser-3.12 pydantic-2.14.2 pydantic_core-2.50.2 pyparsing-3.3.3 python-dateutil-2.9.0.post0 python-dotenv-1.2.4 pytz-2026.6 requests-2.34.2 s3transfer-0.19.3 scikit-learn-1.9.1 scipy-1.17.1 six-1.17.0 smmap-5.0.3 sqlparse-0.6.1 starlette-1.10.0 threadpoolctl-3.7.0 typing-inspection-0.4.4 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 uvicorn-0.54.0 zipp-4.1.2
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:11.4494065Z #11 35.48 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:11.4495173Z #11 35.55 
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:11.4495517Z #11 35.55 [notice] A new release of pip is available: 24.0 -> 26.3
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:11.4495978Z #11 35.55 [notice] To update, run: pip install --upgrade pip
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:14.1539435Z #11 38.40 No broken requirements found.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:15.3305234Z #11 DONE 39.6s
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:15.4421816Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:15.4422652Z #12 [6/7] COPY tests /app/tests
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:15.4423209Z #12 DONE 0.1s
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:15.5938960Z 
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:15.5939674Z #13 [7/7] RUN python -m unittest discover     -s /app/tests     -p 'test_*.py' -v
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.1613066Z #13 1.540 test_boto3_version (test_dependencies.DependencyTests.test_boto3_version) ... ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.1614354Z #13 1.563 test_botocore_version (test_dependencies.DependencyTests.test_botocore_version) ... ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.1615445Z #13 1.563 test_mlflow_client (test_dependencies.DependencyTests.test_mlflow_client) ... ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.1616225Z #13 1.563 test_mlflow_version (test_dependencies.DependencyTests.test_mlflow_version) ... ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.1617095Z #13 1.565 test_postgres_connection_interface (test_dependencies.DependencyTests.test_postgres_connection_interface) ... ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.1618256Z #13 1.565 test_postgres_driver (test_dependencies.DependencyTests.test_postgres_driver) ... ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.1619427Z #13 1.565 test_python_version (test_dependencies.DependencyTests.test_python_version) ... ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.1620145Z #13 1.568 test_sqlalchemy_version (test_dependencies.DependencyTests.test_sqlalchemy_version) ... ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.2405243Z #13 1.568 test_champion_alias (test_registry.RegistryTests.test_champion_alias) ... 2026/12/01 13:59:17 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.3466395Z #13 1.807 2026/12/01 13:59:17 INFO mlflow.store.db.utils: Updating database tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.3467022Z #13 1.811 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.3468200Z #13 1.811 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.3468955Z #13 1.904 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4473745Z #13 1.919 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4474978Z #13 1.925 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4476275Z #13 1.934 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4477579Z #13 1.937 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4479204Z #13 1.945 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4480403Z #13 1.953 2026-12-01 13:59:17 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4481557Z #13 1.954 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4483019Z #13 1.954 2026-12-01 13:59:17 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4484104Z #13 1.958 2026-12-01 13:59:17 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4485471Z #13 1.959 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4487151Z #13 1.968 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4488846Z #13 1.969 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4490215Z #13 1.972 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4491677Z #13 1.975 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4493107Z #13 1.977 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4494723Z #13 1.986 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4496478Z #13 2.003 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.4498233Z #13 2.004 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5481560Z #13 2.012 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5482885Z #13 2.014 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5484560Z #13 2.024 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5485539Z #13 2.027 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5486437Z #13 2.030 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5487297Z #13 2.039 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5488684Z #13 2.048 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5489971Z #13 2.050 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5490930Z #13 2.059 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5492036Z #13 2.075 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5492855Z #13 2.077 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5493715Z #13 2.087 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5494549Z #13 2.096 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.5495283Z #13 2.105 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6540409Z #13 2.108 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6542069Z #13 2.117 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6543535Z #13 2.122 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6544794Z #13 2.130 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6546106Z #13 2.138 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6547554Z #13 2.143 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6550286Z #13 2.153 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6551591Z #13 2.159 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6552940Z #13 2.178 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6554026Z #13 2.180 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6555016Z #13 2.196 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6556001Z #13 2.196 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.6557550Z #13 2.211 2026/12/01 13:59:17 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7581872Z #13 2.212 2026/12/01 13:59:17 INFO mlflow.store.db.utils: Updating database tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7582834Z #13 2.214 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7593532Z #13 2.214 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7594670Z #13 2.257 ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7596031Z #13 2.257 test_model_version (test_registry.RegistryTests.test_model_version) ... 2026/12/01 13:59:17 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7611615Z #13 2.265 2026/12/01 13:59:17 INFO mlflow.store.db.utils: Updating database tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7612595Z #13 2.267 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7613309Z #13 2.267 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7614071Z #13 2.278 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7614976Z #13 2.289 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7615856Z #13 2.294 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7616867Z #13 2.304 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7617728Z #13 2.307 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.7618823Z #13 2.315 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8588314Z #13 2.323 2026-12-01 13:59:17 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8589716Z #13 2.324 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8590697Z #13 2.324 2026-12-01 13:59:17 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8591432Z #13 2.327 2026-12-01 13:59:17 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8592142Z #13 2.329 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8592973Z #13 2.341 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8593771Z #13 2.342 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8594564Z #13 2.345 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8595333Z #13 2.347 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8596241Z #13 2.350 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8597072Z #13 2.357 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8598662Z #13 2.374 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8600499Z #13 2.375 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8601775Z #13 2.380 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8603175Z #13 2.382 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8605417Z #13 2.391 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8606999Z #13 2.394 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8608588Z #13 2.397 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8610178Z #13 2.406 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.8611745Z #13 2.415 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9619398Z #13 2.418 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9621287Z #13 2.426 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9623264Z #13 2.444 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9624644Z #13 2.445 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9626103Z #13 2.454 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9627566Z #13 2.464 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9629304Z #13 2.473 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9630921Z #13 2.476 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9632610Z #13 2.485 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9634156Z #13 2.490 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9635671Z #13 2.497 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9637220Z #13 2.505 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9639066Z #13 2.509 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:17.9640226Z #13 2.519 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0674204Z #13 2.526 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0675737Z #13 2.544 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0677044Z #13 2.547 2026-12-01 13:59:17 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0678070Z #13 2.561 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0678979Z #13 2.561 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0679799Z #13 2.568 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0680309Z #13 2.569 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Updating database tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0680766Z #13 2.571 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0681274Z #13 2.571 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0681660Z #13 2.590 FAIL
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0682260Z #13 2.591 test_registered_model (test_registry.RegistryTests.test_registered_model) ... 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0683002Z #13 2.599 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Updating database tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0683459Z #13 2.601 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0683963Z #13 2.601 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0684552Z #13 2.612 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.0685243Z #13 2.624 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1711721Z #13 2.630 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1713368Z #13 2.639 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1714678Z #13 2.642 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1715605Z #13 2.651 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1716288Z #13 2.657 2026-12-01 13:59:18 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1716956Z #13 2.659 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1717771Z #13 2.659 2026-12-01 13:59:18 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1718947Z #13 2.662 2026-12-01 13:59:18 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1719911Z #13 2.664 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1720834Z #13 2.673 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1721793Z #13 2.674 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1722583Z #13 2.677 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1723357Z #13 2.680 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1724114Z #13 2.683 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1725170Z #13 2.691 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1726118Z #13 2.710 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1727071Z #13 2.711 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1728029Z #13 2.717 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1728867Z #13 2.719 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.1730043Z #13 2.728 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3411017Z #13 2.732 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3412788Z #13 2.735 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3414546Z #13 2.745 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3416300Z #13 2.754 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3418181Z #13 2.757 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3419896Z #13 2.765 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3421734Z #13 2.781 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3423358Z #13 2.782 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3425170Z #13 2.792 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3426533Z #13 2.802 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.3427712Z #13 2.898 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4612287Z #13 2.901 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4614092Z #13 2.911 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4615546Z #13 2.916 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4616974Z #13 2.924 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4618542Z #13 2.932 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4620063Z #13 2.936 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4621803Z #13 2.945 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4623225Z #13 2.952 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4624832Z #13 2.969 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4626616Z #13 2.971 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4628003Z #13 2.986 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4628999Z #13 2.986 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4630033Z #13 2.994 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4631013Z #13 2.996 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Updating database tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4631906Z #13 2.997 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4632879Z #13 2.997 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.4633603Z #13 3.018 ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5771834Z #13 3.018 test_rejected_candidate_preserves_alias (test_registry.RegistryTests.test_rejected_candidate_preserves_alias) ... 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5773531Z #13 3.027 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Updating database tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5774262Z #13 3.029 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5774834Z #13 3.029 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5775583Z #13 3.040 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5776586Z #13 3.051 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5778150Z #13 3.056 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5780154Z #13 3.067 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5781538Z #13 3.070 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5782496Z #13 3.078 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5783430Z #13 3.085 2026-12-01 13:59:18 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5784384Z #13 3.086 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5785563Z #13 3.086 2026-12-01 13:59:18 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5786772Z #13 3.089 2026-12-01 13:59:18 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5787751Z #13 3.091 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5788966Z #13 3.100 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5789871Z #13 3.101 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5790957Z #13 3.104 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5791847Z #13 3.107 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5792692Z #13 3.109 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5793879Z #13 3.117 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.5794955Z #13 3.134 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6786869Z #13 3.135 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6788521Z #13 3.142 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6789991Z #13 3.144 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6791747Z #13 3.154 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6793330Z #13 3.158 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6794793Z #13 3.160 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6796491Z #13 3.170 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6798581Z #13 3.179 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6800150Z #13 3.182 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6801631Z #13 3.190 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6803242Z #13 3.206 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6805200Z #13 3.207 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6807385Z #13 3.216 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6809164Z #13 3.225 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6810589Z #13 3.234 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.6812065Z #13 3.236 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8211114Z #13 3.247 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8213170Z #13 3.252 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8214763Z #13 3.260 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8216394Z #13 3.268 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8217353Z #13 3.273 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8218669Z #13 3.283 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8219505Z #13 3.290 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8220386Z #13 3.308 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8221231Z #13 3.310 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8221931Z #13 3.324 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8222481Z #13 3.324 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8223102Z #13 3.331 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8223712Z #13 3.332 2026/12/01 13:59:18 INFO mlflow.store.db.utils: Updating database tables
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8224264Z #13 3.334 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8224777Z #13 3.334 2026-12-01 13:59:18 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8225274Z #13 3.378 ok
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8225470Z #13 3.378 
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8225793Z #13 3.378 ======================================================================
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8226228Z #13 3.378 FAIL: test_model_version (test_registry.RegistryTests.test_model_version)
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8226769Z #13 3.378 ----------------------------------------------------------------------
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8227122Z #13 3.378 Traceback (most recent call last):
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8227585Z #13 3.378   File "/app/tests/test_registry.py", line 63, in test_model_version
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8228122Z #13 3.378     self.assertEqual(model.version, "1")
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8228419Z #13 3.378 AssertionError: 1 != '1'
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8228700Z #13 3.378 
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.8229016Z #13 3.378 ----------------------------------------------------------------------
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.9712297Z #13 3.378 Ran 12 tests in 1.838s
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.9712789Z #13 3.378 
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:18.9713086Z #13 3.378 FAILED (failures=1)
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3203409Z #13 ERROR: process "/bin/sh -c python -m unittest discover     -s /app/tests     -p 'test_*.py' -v" did not complete successfully: exit code: 1
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3363959Z ------
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3364820Z  > [7/7] RUN python -m unittest discover     -s /app/tests     -p 'test_*.py' -v:
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3365629Z 3.378 ----------------------------------------------------------------------
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3366288Z 3.378 Traceback (most recent call last):
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3366977Z 3.378   File "/app/tests/test_registry.py", line 63, in test_model_version
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3368453Z 3.378     self.assertEqual(model.version, "1")
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3369180Z 3.378 AssertionError: 1 != '1'
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3370056Z 3.378 
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3370615Z 3.378 ----------------------------------------------------------------------
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3371156Z 3.378 Ran 12 tests in 1.838s
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3371512Z 3.378 
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3371829Z 3.378 FAILED (failures=1)
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3372175Z ------
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3377309Z Dockerfile:35
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3387101Z --------------------
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3387954Z   34 |     
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3389297Z   35 | >>> RUN python -m unittest discover \
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3389845Z   36 | >>>     -s /app/tests \
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3390242Z   37 | >>>     -p 'test_*.py' -v
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3390649Z   38 |     
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3390952Z --------------------
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3391784Z ERROR: failed to build: failed to solve: process "/bin/sh -c python -m unittest discover     -s /app/tests     -p 'test_*.py' -v" did not complete successfully: exit code: 1
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.3749344Z ##[group]Reference
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.4704084Z builder-bfcaa195-1362-484f-93b1-1e32dd1c9081/builder-bfcaa195-1362-484f-93b1-1e32dd1c90810/rs19gppyhr4zc0ps1vb8i8bjk
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.4710419Z ##[endgroup]
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.4713074Z ##[group]Check build summary support
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.4715646Z Build summary supported!
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.4727096Z ##[endgroup]
+build-and-publish	Build and publish MLflow	2026-12-01T13:59:19.4751489Z ##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c python -m unittest discover     -s /app/tests     -p 'test_*.py' -v" did not complete successfully: exit code: 1
+build-and-publish	Post Build and publish MLflow	﻿2026-12-01T13:59:19.4923107Z Post job cleanup.
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:19.7211120Z ##[group]Generating build summary
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:19.7215348Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-36clyl/export
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:19.7228412Z (node:3475) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:19.7229227Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:19.9473888Z [command]/usr/bin/docker buildx history export --builder builder-bfcaa195-1362-484f-93b1-1e32dd1c9081 --output /home/runner/work/_temp/docker-actions-toolkit-36clyl/export/Bastter001~MLOPS_PUJ-Talleres~RS19GP.dockerbuild rs19gppyhr4zc0ps1vb8i8bjk --finalize
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:20.0734237Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-36clyl/export/Bastter001~MLOPS_PUJ-Talleres~RS19GP.dockerbuild (34.85 KB)
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:20.0756224Z Uploading Bastter001~MLOPS_PUJ-Talleres~RS19GP.dockerbuild to blob storage
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:20.4368831Z Beginning upload of artifact content to blob storage
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:20.4452032Z (node:3475) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:20.4461148Z Uploaded bytes 35686
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:20.6943540Z Finished uploading artifact content to blob storage!
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:20.6949486Z SHA256 hash of uploaded artifact is 19813f5616350596ebf1940e4c340f373779028bc3e02131e3249be470e7baf9
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:20.6951013Z Finalizing artifact upload
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2145762Z Artifact successfully finalized (15495541104)
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2147435Z Artifact download URL: https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46662039664/artifacts/15495541104
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2181019Z Writing summary
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2195918Z ##[endgroup]
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2197029Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-b4ETO0
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2198397Z ##[endgroup]
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2199124Z ##[group]Post cache
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2200457Z State not set
+build-and-publish	Post Build and publish MLflow	2026-12-01T13:59:21.2201153Z ##[endgroup]
+build-and-publish	Post Login to DockerHub	﻿2026-12-01T13:59:21.2350577Z Post job cleanup.
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5362181Z ##[group]Logout from docker.io
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5383585Z (node:3612) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5384341Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5421480Z [command]/usr/bin/docker logout docker.io
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5576925Z Removing login credentials for docker.io
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5606483Z ##[endgroup]
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5607436Z ##[group]Post cache
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5608223Z State not set
+build-and-publish	Post Login to DockerHub	2026-12-01T13:59:21.5609492Z ##[endgroup]
+build-and-publish	Post Set up Docker Buildx	﻿2026-12-01T13:59:21.5781859Z Post job cleanup.
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:21.8291261Z ##[group]Removing builder
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:21.8298411Z (node:3633) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:21.8299609Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:21.9486681Z [command]/usr/bin/docker buildx rm builder-bfcaa195-1362-484f-93b1-1e32dd1c9081
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:23.5418895Z builder-bfcaa195-1362-484f-93b1-1e32dd1c9081 removed
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:23.5454316Z ##[endgroup]
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:23.5454948Z ##[group]Cleaning up certificates
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:23.5456432Z ##[endgroup]
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:23.5457233Z ##[group]Post cache
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:23.5460062Z State not set
+build-and-publish	Post Set up Docker Buildx	2026-12-01T13:59:23.5460680Z ##[endgroup]
+build-and-publish	Post Checkout repository	﻿2026-12-01T13:59:23.5611387Z Post job cleanup.
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6460992Z [command]/usr/bin/git version
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6504310Z git version 2.56.1
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6545796Z Temporarily overriding HOME='/home/runner/work/_temp/18f3c967-e61a-4f76-809e-4eeaee2a781a' before making global git config changes
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6547173Z Adding repository directory to the temporary git global config as a safe directory
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6552785Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6604820Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6650102Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6925650Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6951613Z http.https://github.com/.extraheader
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6962602Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.6998044Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.7290481Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-and-publish	Post Checkout repository	2026-12-01T13:59:23.7318574Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-and-publish	Complete job	﻿2026-12-01T13:59:23.7713546Z Cleaning up orphan processes
+build-and-publish	Complete job	2026-12-01T13:59:23.8035916Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, docker/build-push-action@v6, docker/login-action@v3, docker/setup-buildx-action@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

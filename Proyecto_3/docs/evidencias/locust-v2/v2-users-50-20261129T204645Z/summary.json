@@ -1,0 +1,189 @@
+{
+  "scenario": "v2-users-50-20261129T204645Z",
+  "statistics_source": "locust_final_runtime_stats",
+  "csv_requests": 2534,
+  "requests": 2546,
+  "failures": 1313,
+  "successful_requests": 1233,
+  "success_rate_percent": 48.42890809112333,
+  "requests_per_second": 14.189257951988555,
+  "average_latency_ms": 1455.082886926581,
+  "p50_ms": 1400.0,
+  "p95_ms": 1900.0,
+  "p99_ms": 2100.0,
+  "maximum_latency_ms": 2935.99142273888,
+  "failure_categories": {
+    "overload": 1313,
+    "server_errors": 0,
+    "transport_errors": 0,
+    "invalid_response": 0,
+    "other_errors": 0
+  },
+  "prometheus_requests_delta": 2546.0,
+  "prometheus_success_delta": 1233.0,
+  "audit_errors_delta": 0.0,
+  "overload_delta": 1313.0,
+  "database_requests_delta": 2546,
+  "database_success_delta": 1233,
+  "database_overload_delta": 1313,
+  "fastapi_unchanged": true,
+  "process_unchanged": true,
+  "locust_exit_code": 1,
+  "issues": [],
+  "performance_checks": {
+    "success_rate": false,
+    "p95": true,
+    "p99": true
+  },
+  "stability_checks": {
+    "requests_generated": true,
+    "process_unchanged": true,
+    "audit_errors": true,
+    "scrape_up_at_boundaries": true,
+    "no_uncontrolled_failures": true,
+    "failures_classified": true,
+    "requests_reconciled": true,
+    "successful_requests_reconciled": true,
+    "overload_reconciled": true,
+    "locust_exit_consistent": true,
+    "evidence_readable": true,
+    "range_coverage_complete": true,
+    "scrape_up_during_test": true,
+    "model_ready_during_test": true,
+    "process_stable_during_test": true,
+    "concurrency_within_limit": true,
+    "range_capture_without_errors": true,
+    "capture_without_errors": true
+  },
+  "range_coverage": {
+    "benchmark_up": 1.0,
+    "benchmark_ready": 1.0,
+    "benchmark_process_start": 1.0,
+    "active_inferences": 1.0
+  },
+  "range_statistics": {
+    "fastapi_cpu_millicores": {
+      "samples": 37,
+      "minimum": 3.0963333333337077,
+      "maximum": 779.8861555555561,
+      "average": 522.0149249249249
+    },
+    "fastapi_memory_mib": {
+      "samples": 37,
+      "minimum": 249.91796875,
+      "maximum": 260.28125,
+      "average": 257.22677364864865
+    },
+    "locust_cpu_millicores": {
+      "samples": 37,
+      "minimum": 27.72002222222222,
+      "maximum": 99.76326666666662,
+      "average": 55.101383783783774
+    },
+    "locust_memory_mib": {
+      "samples": 37,
+      "minimum": 52.64453125,
+      "maximum": 86.55078125,
+      "average": 83.40255489864865
+    },
+    "postgres_cpu_millicores": {
+      "samples": 37,
+      "minimum": 26.329822222113656,
+      "maximum": 84.96968888891084,
+      "average": 61.20334054053149
+    },
+    "postgres_memory_mib": {
+      "samples": 37,
+      "minimum": 171.24609375,
+      "maximum": 176.703125,
+      "average": 172.7269847972973
+    },
+    "requests_per_second": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 14.598938259035705,
+      "average": 11.295311052099246
+    },
+    "latency_p95_ms": {
+      "samples": 35,
+      "minimum": 981.25,
+      "maximum": 1986.070959264126,
+      "average": 1932.7462895639433
+    },
+    "model_ready": {
+      "samples": 37,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "average": 1.0
+    },
+    "fastapi_up": {
+      "samples": 37,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "average": 1.0
+    },
+    "active_inferences": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "average": 3.7567567567567566
+    },
+    "overload_rate": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 7.90952233758205,
+      "average": 5.757711009944702
+    },
+    "audit_error_rate": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "average": 0.0
+    },
+    "admission_wait_p95_ms": {
+      "samples": 35,
+      "minimum": 756.2499999999997,
+      "maximum": 1912.2494432071271,
+      "average": 1866.5000689750314
+    },
+    "http_429_rate": {
+      "samples": 33,
+      "minimum": 0.8333566573370651,
+      "maximum": 7.854973907667691,
+      "average": 6.412133566739749
+    },
+    "http_200_rate": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 7.1632456411468475,
+      "average": 5.576381114196225
+    },
+    "http_5xx_rate": {
+      "samples": 0,
+      "minimum": null,
+      "maximum": null,
+      "average": null
+    },
+    "benchmark_up": {
+      "samples": 37,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "average": 1.0
+    },
+    "benchmark_ready": {
+      "samples": 37,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "average": 1.0
+    },
+    "benchmark_process_start": {
+      "samples": 37,
+      "minimum": 1795966693.57,
+      "maximum": 1795966693.57,
+      "average": 1795966693.57
+    }
+  },
+  "performance_accepted": false,
+  "stability_accepted": true,
+  "accepted": false
+}

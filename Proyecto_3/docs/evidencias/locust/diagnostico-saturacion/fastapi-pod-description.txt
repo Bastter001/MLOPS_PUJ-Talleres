@@ -1,0 +1,84 @@
+Name:             inference-api-75c8595dd-tt9bz
+Namespace:        mlops
+Priority:         0
+Service Account:  default
+Node:             nbam02/10.43.97.91
+Start Time:       Sat, 28 Nov 2026 18:50:22 -0500
+Labels:           app=inference-api
+                  group=8
+                  pod-template-hash=75c8595dd
+                  project=proyecto3
+Annotations:      <none>
+Status:           Running
+SeccompProfile:   RuntimeDefault
+IP:               10.42.0.172
+IPs:
+  IP:           10.42.0.172
+Controlled By:  ReplicaSet/inference-api-75c8595dd
+Containers:
+  fastapi:
+    Container ID:   containerd://79fe00a55c77c713a1f73c3f42655ba42db613b5e8242a57263d82adc40ea759
+    Image:          bastter/mlops-fastapi@sha256:c0d7cd0a91de57f6a4f40a94b40f0bcf3f425ea3473feb26a363cc16225d2c97
+    Image ID:       docker.io/bastter/mlops-fastapi@sha256:c0d7cd0a91de57f6a4f40a94b40f0bcf3f425ea3473feb26a363cc16225d2c97
+    Port:           8000/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Running
+      Started:      Sun, 29 Nov 2026 09:08:40 -0500
+    Last State:     Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Sun, 29 Nov 2026 09:06:16 -0500
+      Finished:     Sun, 29 Nov 2026 09:08:38 -0500
+    Ready:          True
+    Restart Count:  2
+    Limits:
+      cpu:                750m
+      ephemeral-storage:  2Gi
+      memory:             1Gi
+    Requests:
+      cpu:                100m
+      ephemeral-storage:  256Mi
+      memory:             256Mi
+    Liveness:             http-get http://:http/health delay=0s timeout=5s period=15s successThreshold=1 failureThreshold=3
+    Readiness:            http-get http://:http/ready delay=0s timeout=7s period=10s successThreshold=1 failureThreshold=3
+    Startup:              http-get http://:http/health delay=0s timeout=3s period=5s successThreshold=1 failureThreshold=60
+    Environment:
+      MLFLOW_TRACKING_URI:              http://mlflow:5000
+      REGISTERED_MODEL_NAME:            proyecto3-real-estate-price
+      MODEL_ALIAS:                      champion
+      MODEL_REFRESH_SECONDS:            30
+      PROYECTO3_DB_HOST:                postgres
+      PROYECTO3_DB_PORT:                5432
+      PROYECTO3_DB_NAME:                proyecto3_data
+      PROYECTO3_DB_USER:                proyecto3_inference
+      PROYECTO3_DB_PASSWORD:            <set to the key 'INFERENCE_PASSWORD' in secret 'proyecto3-db-credentials'>  Optional: false
+      MLFLOW_HTTP_REQUEST_TIMEOUT:      60
+      MLFLOW_HTTP_REQUEST_MAX_RETRIES:  2
+      OMP_NUM_THREADS:                  1
+      OPENBLAS_NUM_THREADS:             1
+      MKL_NUM_THREADS:                  1
+    Mounts:                             <none>
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:                      <none>
+QoS Class:                    Burstable
+Node-Selectors:               <none>
+Tolerations:                  node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                              node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                From     Message
+  ----     ------     ----               ----     -------
+  Warning  Unhealthy  13m (x4 over 13m)  kubelet  spec.containers{fastapi}: Readiness probe failed: Get "http://10.42.0.172:8000/ready": dial tcp 10.42.0.172:8000: connect: connection refused
+  Warning  Unhealthy  13m (x5 over 14h)  kubelet  spec.containers{fastapi}: Startup probe failed: Get "http://10.42.0.172:8000/health": dial tcp 10.42.0.172:8000: connect: connection refused
+  Warning  Unhealthy  12m (x7 over 14h)  kubelet  spec.containers{fastapi}: Readiness probe failed: HTTP probe failed with statuscode: 503
+  Warning  Unhealthy  11m (x6 over 14m)  kubelet  spec.containers{fastapi}: Readiness probe failed: Get "http://10.42.0.172:8000/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+  Warning  Unhealthy  11m (x7 over 17m)  kubelet  spec.containers{fastapi}: Liveness probe failed: Get "http://10.42.0.172:8000/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+  Normal   Killing    11m (x2 over 14m)  kubelet  spec.containers{fastapi}: Container fastapi failed liveness probe, will be restarted
+  Normal   Pulled     11m (x3 over 14h)  kubelet  spec.containers{fastapi}: Container image "bastter/mlops-fastapi@sha256:c0d7cd0a91de57f6a4f40a94b40f0bcf3f425ea3473feb26a363cc16225d2c97" already present on machine and can be accessed by the pod
+  Normal   Created    11m (x3 over 14h)  kubelet  spec.containers{fastapi}: Container created
+  Normal   Started    11m (x3 over 14h)  kubelet  spec.containers{fastapi}: Container started

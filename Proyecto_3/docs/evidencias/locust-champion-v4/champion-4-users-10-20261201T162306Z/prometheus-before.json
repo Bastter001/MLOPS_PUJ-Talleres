@@ -1,0 +1,201 @@
+{
+  "captured_at": "2026-12-01T16:23:12.316438+00:00",
+  "software_version": "2.0.0",
+  "metrics": {
+    "requests_total": [
+      {
+        "metric": {},
+        "value": [
+          1796142192.323,
+          "8756"
+        ]
+      }
+    ],
+    "requests_by_status": [
+      {
+        "metric": {
+          "status": "200"
+        },
+        "value": [
+          1796142192.329,
+          "3758"
+        ]
+      },
+      {
+        "metric": {
+          "status": "422"
+        },
+        "value": [
+          1796142192.329,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "status": "429"
+        },
+        "value": [
+          1796142192.329,
+          "4997"
+        ]
+      }
+    ],
+    "successful_requests": [
+      {
+        "metric": {},
+        "value": [
+          1796142192.337,
+          "3758"
+        ]
+      }
+    ],
+    "audit_errors": [
+      {
+        "metric": {},
+        "value": [
+          1796142192.343,
+          "0"
+        ]
+      }
+    ],
+    "overload_requests": [
+      {
+        "metric": {},
+        "value": [
+          1796142192.355,
+          "4997"
+        ]
+      }
+    ],
+    "active_inferences": [
+      {
+        "metric": {
+          "__name__": "inference_active",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1796142192.36,
+          "0"
+        ]
+      }
+    ],
+    "admission_count": [
+      {
+        "metric": {
+          "__name__": "inference_admission_wait_seconds_count",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1796142192.368,
+          "8755"
+        ]
+      }
+    ],
+    "process_start_time": [
+      {
+        "metric": {
+          "__name__": "process_start_time_seconds",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1796142192.378,
+          "1795966693.57"
+        ]
+      }
+    ],
+    "model_ready": [
+      {
+        "metric": {
+          "__name__": "model_ready",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1796142192.384,
+          "1"
+        ]
+      }
+    ],
+    "model_version": [
+      {
+        "metric": {
+          "__name__": "loaded_model_info",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "model_name": "proyecto3-real-estate-price",
+          "model_version": "4",
+          "project": "proyecto3",
+          "run_id": "dd2c997827df46e8b8b2e2fea9012727",
+          "source_group": "8"
+        },
+        "value": [
+          1796142192.396,
+          "1"
+        ]
+      }
+    ],
+    "fastapi_up": [
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1796142192.408,
+          "1"
+        ]
+      }
+    ],
+    "fastapi_cpu_millicores": [
+      {
+        "metric": {},
+        "value": [
+          1796142192.416,
+          "3.24011111110849"
+        ]
+      }
+    ],
+    "fastapi_memory_bytes": [
+      {
+        "metric": {},
+        "value": [
+          1796142192.421,
+          "359174144"
+        ]
+      }
+    ],
+    "locust_cpu_millicores": [
+      {
+        "metric": {},
+        "value": [
+          1796142192.426,
+          "4.121088888888893"
+        ]
+      }
+    ],
+    "locust_memory_bytes": [
+      {
+        "metric": {},
+        "value": [
+          1796142192.43,
+          "48906240"
+        ]
+      }
+    ]
+  },
+  "errors": {}
+}

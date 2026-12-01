@@ -1,0 +1,343 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-11-29T15:38:12Z",
+                "generateName": "inference-api-578596d8f4-",
+                "generation": 1,
+                "labels": {
+                    "app": "inference-api",
+                    "group": "8",
+                    "pod-template-hash": "578596d8f4",
+                    "project": "proyecto3"
+                },
+                "name": "inference-api-578596d8f4-254db",
+                "namespace": "mlops",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "ReplicaSet",
+                        "name": "inference-api-578596d8f4",
+                        "uid": "ccb3f0ac-db49-4a26-af0a-7493ecac6816"
+                    }
+                ],
+                "resourceVersion": "3237702",
+                "uid": "7e370e1a-33d2-43de-a3c7-7740dc6217d0"
+            },
+            "spec": {
+                "automountServiceAccountToken": false,
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "MLFLOW_TRACKING_URI",
+                                "value": "http://mlflow:5000"
+                            },
+                            {
+                                "name": "REGISTERED_MODEL_NAME",
+                                "value": "proyecto3-real-estate-price"
+                            },
+                            {
+                                "name": "MODEL_ALIAS",
+                                "value": "champion"
+                            },
+                            {
+                                "name": "MODEL_REFRESH_SECONDS",
+                                "value": "30"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_HOST",
+                                "value": "postgres"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_PORT",
+                                "value": "5432"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_NAME",
+                                "value": "proyecto3_data"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_USER",
+                                "value": "proyecto3_inference"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_PASSWORD",
+                                "valueFrom": {
+                                    "secretKeyRef": {
+                                        "key": "INFERENCE_PASSWORD",
+                                        "name": "proyecto3-db-credentials"
+                                    }
+                                }
+                            },
+                            {
+                                "name": "MLFLOW_HTTP_REQUEST_TIMEOUT",
+                                "value": "60"
+                            },
+                            {
+                                "name": "MLFLOW_HTTP_REQUEST_MAX_RETRIES",
+                                "value": "2"
+                            },
+                            {
+                                "name": "MAX_CONCURRENT_INFERENCES",
+                                "value": "4"
+                            },
+                            {
+                                "name": "INFERENCE_QUEUE_TIMEOUT",
+                                "value": "1.0"
+                            },
+                            {
+                                "name": "DB_POOL_MIN",
+                                "value": "2"
+                            },
+                            {
+                                "name": "DB_POOL_MAX",
+                                "value": "10"
+                            },
+                            {
+                                "name": "DB_POOL_WAIT_SECONDS",
+                                "value": "2.0"
+                            },
+                            {
+                                "name": "MODEL_INFERENCE_N_JOBS",
+                                "value": "1"
+                            },
+                            {
+                                "name": "OMP_NUM_THREADS",
+                                "value": "1"
+                            },
+                            {
+                                "name": "OPENBLAS_NUM_THREADS",
+                                "value": "1"
+                            },
+                            {
+                                "name": "MKL_NUM_THREADS",
+                                "value": "1"
+                            }
+                        ],
+                        "image": "bastter/mlops-fastapi@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690",
+                        "imagePullPolicy": "IfNotPresent",
+                        "livenessProbe": {
+                            "failureThreshold": 3,
+                            "httpGet": {
+                                "path": "/health",
+                                "port": "http",
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 15,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 5
+                        },
+                        "name": "fastapi",
+                        "ports": [
+                            {
+                                "containerPort": 8000,
+                                "name": "http",
+                                "protocol": "TCP"
+                            }
+                        ],
+                        "readinessProbe": {
+                            "failureThreshold": 3,
+                            "httpGet": {
+                                "path": "/ready",
+                                "port": "http",
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 10,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 7
+                        },
+                        "resources": {
+                            "limits": {
+                                "cpu": "750m",
+                                "ephemeral-storage": "2Gi",
+                                "memory": "1Gi"
+                            },
+                            "requests": {
+                                "cpu": "100m",
+                                "ephemeral-storage": "256Mi",
+                                "memory": "256Mi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            }
+                        },
+                        "startupProbe": {
+                            "failureThreshold": 60,
+                            "httpGet": {
+                                "path": "/health",
+                                "port": "http",
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 5,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 3
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File"
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "nbam02",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Always",
+                "schedulerName": "default-scheduler",
+                "securityContext": {
+                    "fsGroup": 10001,
+                    "runAsGroup": 10001,
+                    "runAsNonRoot": true,
+                    "runAsUser": 10001,
+                    "seccompProfile": {
+                        "type": "RuntimeDefault"
+                    }
+                },
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "100m",
+                    "ephemeral-storage": "256Mi",
+                    "memory": "256Mi"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T15:38:14Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T15:38:13Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T15:39:03Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T15:39:03Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-11-29T15:38:12Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "100m",
+                            "ephemeral-storage": "256Mi",
+                            "memory": "256Mi"
+                        },
+                        "containerID": "containerd://6d59c0e5340a72ca8d185f8256a209ece36d7b3b0e055b8cbca50d813e13a04a",
+                        "image": "sha256:2ec722dcaf0ae48c158c29419e287802c8d9391acfef82a97db9ecb889bd449c",
+                        "imageID": "docker.io/bastter/mlops-fastapi@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690",
+                        "lastState": {},
+                        "name": "fastapi",
+                        "ready": true,
+                        "resources": {
+                            "limits": {
+                                "cpu": "750m",
+                                "ephemeral-storage": "2Gi",
+                                "memory": "1Gi"
+                            },
+                            "requests": {
+                                "cpu": "100m",
+                                "ephemeral-storage": "256Mi",
+                                "memory": "256Mi"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": true,
+                        "state": {
+                            "running": {
+                                "startedAt": "2026-11-29T15:38:14Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 10001,
+                                "supplementalGroups": [
+                                    10001
+                                ],
+                                "uid": 10001
+                            }
+                        }
+                    }
+                ],
+                "hostIP": "10.43.97.91",
+                "hostIPs": [
+                    {
+                        "ip": "10.43.97.91"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Running",
+                "podIP": "10.42.0.189",
+                "podIPs": [
+                    {
+                        "ip": "10.42.0.189"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "limits": {
+                        "cpu": "750m",
+                        "memory": "1Gi"
+                    },
+                    "requests": {
+                        "cpu": "79m",
+                        "memory": "256Mi"
+                    }
+                },
+                "startTime": "2026-11-29T15:38:13Z"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

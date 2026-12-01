@@ -1,0 +1,66 @@
+2026/11/28 19:02:28 INFO mlflow.tracking.fluent: Experiment with name 'proyecto3-grupo8-training' does not exist. Creating a new experiment.
+BATCH_ID: g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9
+===== DATA QUALITY =====
+{
+  "records_received": 73784,
+  "exact_duplicates": 0,
+  "invalid_records": 0,
+  "records_valid": 73784,
+  "valid_ratio": 1.0,
+  "minimum_valid_ratio": 0.8,
+  "minimum_training_records": 1000,
+  "status": "PASSED"
+}
+===== MODEL TRAINING =====
+🏃 View run dummy at: http://mlflow:5000/#/experiments/4/runs/19626f0d90aa4311aa98b0909ab297b8
+🧪 View experiment at: http://mlflow:5000/#/experiments/4
+🏃 View run random_forest at: http://mlflow:5000/#/experiments/4/runs/54020a76599947c8bb6d155ac364462b
+🧪 View experiment at: http://mlflow:5000/#/experiments/4
+Traceback (most recent call last):
+  File "/tmp/proyecto3-training.e8mjJw/train_initial_model.py", line 75, in <module>
+    report = train_models(
+        prepared,
+        policy,
+        batch_id
+    )
+  File "/tmp/proyecto3-training.e8mjJw/src/training.py", line 163, in train_models
+    mlflow.log_params(config)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/airflow/.local/lib/python3.13/site-packages/mlflow/tracking/fluent.py", line 1208, in log_params
+    return MlflowClient().log_batch(
+           ~~~~~~~~~~~~~~~~~~~~~~~~^
+        run_id=run_id, metrics=[], params=params_arr, tags=[], synchronous=synchronous
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/airflow/.local/lib/python3.13/site-packages/mlflow/tracking/client.py", line 2463, in log_batch
+    return self._tracking_client.log_batch(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        run_id, metrics, params, tags, synchronous=synchronous
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/airflow/.local/lib/python3.13/site-packages/mlflow/telemetry/track.py", line 30, in wrapper
+    result = func(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.13/site-packages/mlflow/tracking/_tracking_service/client.py", line 566, in log_batch
+    self.store.log_batch(
+    ~~~~~~~~~~~~~~~~~~~~^
+        run_id=run_id, metrics=metrics_batch, params=params_batch, tags=tags_batch
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/airflow/.local/lib/python3.13/site-packages/mlflow/store/tracking/rest_store.py", line 844, in log_batch
+    self._call_endpoint(LogBatch, req_body)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.13/site-packages/mlflow/store/tracking/rest_store.py", line 201, in _call_endpoint
+    return call_endpoint(
+        self.get_host_creds(),
+    ...<4 lines>...
+        retry_timeout_seconds=retry_timeout_seconds,
+    )
+  File "/home/airflow/.local/lib/python3.13/site-packages/mlflow/utils/rest_utils.py", line 592, in call_endpoint
+    response = verify_rest_response(response, endpoint)
+  File "/home/airflow/.local/lib/python3.13/site-packages/mlflow/utils/rest_utils.py", line 311, in verify_rest_response
+    raise RestException(json.loads(response.text))
+mlflow.exceptions.RestException: INVALID_PARAMETER_VALUE: Changing param values is not allowed. Params were already logged='[{'key': 'algorithm', 'old_value': 'random_forest', 'new_value': 'RandomForestRegressor'}]' for run ID='54020a76599947c8bb6d155ac364462b'.
+command terminated with exit code 1

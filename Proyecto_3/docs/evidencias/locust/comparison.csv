@@ -1,0 +1,4 @@
+scenario,users,requests,failures,success_rate_percent,requests_per_second,average_latency_ms,p50_ms,p95_ms,p99_ms,maximum_latency_ms,fastapi_cpu_max_millicores,fastapi_memory_max_mib,locust_cpu_max_millicores,locust_memory_max_mib,postgres_cpu_max_millicores,database_requests_delta,prometheus_requests_delta,audit_errors_delta,fastapi_unchanged,accepted
+smoke-20261129T134006Z,1,15,0,100.0,0.5452864400644974,155.12396367266774,150.0,260.0,260.0,261.875047814101,,,,,,15,15.0,0.0,True,True
+users-10-20261129T135559Z,10,708,0,100.0,3.9980489532003185,512.5856191369752,420.0,1200.0,1700.0,2270.0748560018837,472.3097111111106,304.52734375,70.23644444444444,102.90625,41.45488888898398,714,714.0,0.0,True,False
+users-50-20261129T140112Z,50,906,155,82.89183222958057,4.986027994212483,7690.096771902719,8100.0,9700.0,11000.0,13495.308544952422,,,,,,759,914.0,155.0,True,False

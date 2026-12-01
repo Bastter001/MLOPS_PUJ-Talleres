@@ -1,0 +1,18 @@
+{
+  "name": "prometheus",
+  "image": "bastter/mlops-prometheus@sha256:de931756ef5287db8762e11357c085e0b63c6389d6972838c2ad276b107f5377",
+  "resources": {
+    "limits": {
+      "cpu": "500m",
+      "ephemeral-storage": "512Mi",
+      "memory": "1Gi"
+    },
+    "requests": {
+      "cpu": "100m",
+      "ephemeral-storage": "128Mi",
+      "memory": "256Mi"
+    }
+  },
+  "replicas": 1,
+  "ready_replicas": 1
+}

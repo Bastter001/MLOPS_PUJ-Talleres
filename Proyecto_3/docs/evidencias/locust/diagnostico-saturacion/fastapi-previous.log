@@ -1,0 +1,358 @@
+2026-11-29T09:06:41.982942688-05:00 INFO:     Started server process [1]
+2026-11-29T09:06:41.983633119-05:00 INFO:     Waiting for application startup.
+2026-11-29T09:06:41.984771047-05:00 INFO:     Application startup complete.
+2026-11-29T09:06:41.989042016-05:00 INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2026-11-29T09:06:42.047634675-05:00 INFO:src.model_manager:Downloading model version 2
+2026-11-29T09:06:43.164142524-05:00 INFO:     10.42.0.1:45126 - "GET /health HTTP/1.1" 200 OK
+2026-11-29T09:06:43.189836300-05:00 INFO:     10.42.0.1:45140 - "GET /ready HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:06:52.945655892-05:00 INFO:     10.42.0.1:55912 - "GET /health HTTP/1.1" 200 OK
+2026-11-29T09:06:53.179603951-05:00 INFO:     10.42.0.1:55922 - "GET /ready HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:03.181580372-05:00 INFO:     10.42.0.1:35018 - "GET /ready HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:07.951568559-05:00 INFO:     10.42.0.1:42316 - "GET /health HTTP/1.1" 200 OK
+2026-11-29T09:07:13.177426930-05:00 INFO:     10.42.0.1:42332 - "GET /ready HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:22.945266707-05:00 INFO:     10.42.0.1:58764 - "GET /health HTTP/1.1" 200 OK
+2026-11-29T09:07:23.182171279-05:00 INFO:     10.42.0.1:58780 - "GET /ready HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:28.536038204-05:00 INFO:src.model_manager:MODEL_ACTIVATED: 2
+2026-11-29T09:07:33.263777048-05:00 INFO:     10.42.0.1:56550 - "GET /ready HTTP/1.1" 200 OK
+2026-11-29T09:07:34.379525769-05:00 INFO:     10.42.0.187:45258 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:36.826430340-05:00 INFO:     10.42.0.187:45260 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:36.831405296-05:00 INFO:     10.42.0.187:45276 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:36.832065082-05:00 INFO:     10.42.0.187:45264 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:38.276171112-05:00 INFO:     10.42.0.183:58040 - "GET /metrics HTTP/1.1" 200 OK
+2026-11-29T09:07:38.364005774-05:00 INFO:     10.42.0.187:45280 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:39.033092744-05:00 INFO:     10.42.0.187:45336 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:39.951063051-05:00 INFO:     10.42.0.187:45300 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:40.034406604-05:00 INFO:     10.42.0.187:45294 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:40.764630808-05:00 INFO:     10.42.0.187:45310 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:41.326911473-05:00 INFO:     10.42.0.1:43610 - "GET /health HTTP/1.1" 200 OK
+2026-11-29T09:07:43.742616899-05:00 INFO:     10.42.0.187:45324 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:43.995987398-05:00 INFO:     10.42.0.187:45384 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:44.023598580-05:00 INFO:     10.42.0.187:45354 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:44.024234851-05:00 INFO:     10.42.0.187:45402 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:44.249727611-05:00 INFO:     10.42.0.187:45410 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:45.475904804-05:00 INFO:     10.42.0.187:45370 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:45.479569253-05:00 INFO:     10.42.0.187:45468 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:45.498584663-05:00 INFO:     10.42.0.187:45392 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:45.498710980-05:00 INFO:     10.42.0.187:45426 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:45.618306693-05:00 INFO:     10.42.0.187:45442 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:46.155104048-05:00 INFO:     10.42.0.187:45546 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:46.460757603-05:00 INFO:     10.42.0.187:45480 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:46.462080074-05:00 INFO:     10.42.0.187:45348 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:46.464595417-05:00 INFO:     10.42.0.187:45520 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:48.887069910-05:00 INFO:     10.42.0.187:45494 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:49.131140563-05:00 INFO:     10.42.0.187:45512 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:49.200120848-05:00 INFO:     10.42.0.187:45458 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:49.302130181-05:00 INFO:     10.42.0.187:45554 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:49.305502548-05:00 INFO:     10.42.0.187:45550 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:49.462565559-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:07:49.462597669-05:00 Traceback (most recent call last):
+2026-11-29T09:07:49.462602107-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:07:49.462605677-05:00     inference_id = save_inference(
+2026-11-29T09:07:49.462609746-05:00         input_data=data,
+2026-11-29T09:07:49.462613481-05:00     ...<5 lines>...
+2026-11-29T09:07:49.462616961-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:07:49.462620170-05:00     )
+2026-11-29T09:07:49.462624107-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:07:49.462628220-05:00     with connection() as conn:
+2026-11-29T09:07:49.462635037-05:00          ~~~~~~~~~~^^
+2026-11-29T09:07:49.462639330-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:07:49.462642619-05:00     return next(self.gen)
+2026-11-29T09:07:49.462645843-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:07:49.462648960-05:00     conn = pool.getconn()
+2026-11-29T09:07:49.462652936-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:07:49.462657412-05:00     return self._getconn(key)
+2026-11-29T09:07:49.462660940-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:07:49.462664180-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:07:49.462667506-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:07:49.462670786-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:07:49.464774046-05:00 INFO:     10.42.0.187:45498 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:49.638785487-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:07:49.638812467-05:00 Traceback (most recent call last):
+2026-11-29T09:07:49.638816424-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:07:49.638819823-05:00     inference_id = save_inference(
+2026-11-29T09:07:49.638823478-05:00         input_data=data,
+2026-11-29T09:07:49.638826609-05:00     ...<5 lines>...
+2026-11-29T09:07:49.638829931-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:07:49.638833046-05:00     )
+2026-11-29T09:07:49.638836245-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:07:49.638839543-05:00     with connection() as conn:
+2026-11-29T09:07:49.638842705-05:00          ~~~~~~~~~~^^
+2026-11-29T09:07:49.638846585-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:07:49.638849711-05:00     return next(self.gen)
+2026-11-29T09:07:49.638853144-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:07:49.638856468-05:00     conn = pool.getconn()
+2026-11-29T09:07:49.638860035-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:07:49.638863190-05:00     return self._getconn(key)
+2026-11-29T09:07:49.638866556-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:07:49.638878830-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:07:49.638882607-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:07:49.638885752-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:07:49.657256066-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:07:49.657292072-05:00 Traceback (most recent call last):
+2026-11-29T09:07:49.657304944-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:07:49.657317097-05:00     inference_id = save_inference(
+2026-11-29T09:07:49.657326544-05:00         input_data=data,
+2026-11-29T09:07:49.657337320-05:00     ...<5 lines>...
+2026-11-29T09:07:49.657347589-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:07:49.657352482-05:00     )
+2026-11-29T09:07:49.657362527-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:07:49.657375182-05:00     with connection() as conn:
+2026-11-29T09:07:49.657404729-05:00          ~~~~~~~~~~^^
+2026-11-29T09:07:49.657413388-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:07:49.657417083-05:00     return next(self.gen)
+2026-11-29T09:07:49.657420352-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:07:49.657423571-05:00     conn = pool.getconn()
+2026-11-29T09:07:49.657427209-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:07:49.657430446-05:00     return self._getconn(key)
+2026-11-29T09:07:49.657433642-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:07:49.657436920-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:07:49.657440199-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:07:49.657443577-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:07:49.720495685-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:07:49.720550762-05:00 Traceback (most recent call last):
+2026-11-29T09:07:49.720555327-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:07:49.720558554-05:00     inference_id = save_inference(
+2026-11-29T09:07:49.720562832-05:00         input_data=data,
+2026-11-29T09:07:49.720566106-05:00     ...<5 lines>...
+2026-11-29T09:07:49.720569213-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:07:49.720572472-05:00     )
+2026-11-29T09:07:49.720576173-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:07:49.720579912-05:00     with connection() as conn:
+2026-11-29T09:07:49.720583135-05:00          ~~~~~~~~~~^^
+2026-11-29T09:07:49.720586718-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:07:49.720589847-05:00     return next(self.gen)
+2026-11-29T09:07:49.720593095-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:07:49.720596207-05:00     conn = pool.getconn()
+2026-11-29T09:07:49.720599818-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:07:49.720602965-05:00     return self._getconn(key)
+2026-11-29T09:07:49.720606085-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:07:49.720609510-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:07:49.720612778-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:07:49.720616385-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:07:49.762983317-05:00 INFO:     10.42.0.187:37108 - "POST /predict HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:49.790692692-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:07:49.790755329-05:00 Traceback (most recent call last):
+2026-11-29T09:07:49.790760106-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:07:49.790763448-05:00     inference_id = save_inference(
+2026-11-29T09:07:49.790767415-05:00         input_data=data,
+2026-11-29T09:07:49.790770580-05:00     ...<5 lines>...
+2026-11-29T09:07:49.790773847-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:07:49.790777197-05:00     )
+2026-11-29T09:07:49.790780979-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:07:49.790785175-05:00     with connection() as conn:
+2026-11-29T09:07:49.790788327-05:00          ~~~~~~~~~~^^
+2026-11-29T09:07:49.790792467-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:07:49.790795896-05:00     return next(self.gen)
+2026-11-29T09:07:49.790799055-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:07:49.790802311-05:00     conn = pool.getconn()
+2026-11-29T09:07:49.790805866-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:07:49.790808951-05:00     return self._getconn(key)
+2026-11-29T09:07:49.790812154-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:07:49.790815374-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:07:49.790818430-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:07:49.790821710-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:07:49.841528251-05:00 INFO:     10.42.0.187:45434 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:49.841565184-05:00 INFO:     10.42.0.187:37070 - "POST /predict HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:49.841569542-05:00 INFO:     10.42.0.187:37086 - "POST /predict HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:49.841572997-05:00 INFO:     10.42.0.187:37096 - "POST /predict HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:49.897067609-05:00 INFO:     10.42.0.187:36860 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:50.177425181-05:00 INFO:     10.42.0.187:37042 - "POST /predict HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:07:50.366278343-05:00 INFO:     10.42.0.187:45536 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:50.380286739-05:00 INFO:     10.42.0.187:45534 - "POST /predict HTTP/1.1" 200 OK
+2026-11-29T09:07:59.854447364-05:00 INFO:     10.42.0.1:55112 - "GET /ready HTTP/1.1" 200 OK
+2026-11-29T09:08:05.351781395-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:05.351879149-05:00 Traceback (most recent call last):
+2026-11-29T09:08:05.351886191-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:05.351889451-05:00     inference_id = save_inference(
+2026-11-29T09:08:05.351893105-05:00         input_data=data,
+2026-11-29T09:08:05.351896328-05:00     ...<5 lines>...
+2026-11-29T09:08:05.351899535-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:05.351902693-05:00     )
+2026-11-29T09:08:05.351908210-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:05.351912291-05:00     with connection() as conn:
+2026-11-29T09:08:05.351915567-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:05.351919362-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:05.351922559-05:00     return next(self.gen)
+2026-11-29T09:08:05.351925864-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:05.351929090-05:00     conn = pool.getconn()
+2026-11-29T09:08:05.351934520-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:05.351950274-05:00     return self._getconn(key)
+2026-11-29T09:08:05.351953933-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:05.351957278-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:05.351960464-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:05.351963654-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:05.540464500-05:00 INFO:     10.42.0.187:57934 - "POST /predict HTTP/1.1" 503 Service Unavailable
+2026-11-29T09:08:29.086688783-05:00 INFO:     Shutting down
+2026-11-29T09:08:29.903308640-05:00 INFO:     Waiting for connections to close. (CTRL+C to force quit)
+2026-11-29T09:08:33.173460698-05:00 INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+2026-11-29T09:08:34.059006922-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:34.059047110-05:00 Traceback (most recent call last):
+2026-11-29T09:08:34.059051869-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:34.059055899-05:00     inference_id = save_inference(
+2026-11-29T09:08:34.059059873-05:00         input_data=data,
+2026-11-29T09:08:34.059063138-05:00     ...<5 lines>...
+2026-11-29T09:08:34.059066451-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:34.059070042-05:00     )
+2026-11-29T09:08:34.059074346-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:34.059078261-05:00     with connection() as conn:
+2026-11-29T09:08:34.059081484-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:34.059085202-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:34.059088397-05:00     return next(self.gen)
+2026-11-29T09:08:34.059091647-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:34.059094961-05:00     conn = pool.getconn()
+2026-11-29T09:08:34.059098943-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:34.059102099-05:00     return self._getconn(key)
+2026-11-29T09:08:34.059105409-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:34.059108632-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:34.059111793-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:34.059115048-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:34.059118267-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:34.059121381-05:00 Traceback (most recent call last):
+2026-11-29T09:08:34.059124478-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:34.059127596-05:00     inference_id = save_inference(
+2026-11-29T09:08:34.059130847-05:00         input_data=data,
+2026-11-29T09:08:34.059133964-05:00     ...<5 lines>...
+2026-11-29T09:08:34.059137087-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:34.059140321-05:00     )
+2026-11-29T09:08:34.059143510-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:34.059147087-05:00     with connection() as conn:
+2026-11-29T09:08:34.059150259-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:34.059159396-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:34.059162840-05:00     return next(self.gen)
+2026-11-29T09:08:34.059166043-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:34.059169156-05:00     conn = pool.getconn()
+2026-11-29T09:08:34.059172541-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:34.059187634-05:00     return self._getconn(key)
+2026-11-29T09:08:34.059191553-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:34.059194685-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:34.059198058-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:34.059201498-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:34.060267946-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:34.060287450-05:00 Traceback (most recent call last):
+2026-11-29T09:08:34.060291540-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:34.060294624-05:00     inference_id = save_inference(
+2026-11-29T09:08:34.060298009-05:00         input_data=data,
+2026-11-29T09:08:34.060301182-05:00     ...<5 lines>...
+2026-11-29T09:08:34.060304304-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:34.060307667-05:00     )
+2026-11-29T09:08:34.060311187-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:34.060314608-05:00     with connection() as conn:
+2026-11-29T09:08:34.060317873-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:34.060321271-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:34.060349660-05:00     return next(self.gen)
+2026-11-29T09:08:34.060354674-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:34.060357829-05:00     conn = pool.getconn()
+2026-11-29T09:08:34.060361324-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:34.060364525-05:00     return self._getconn(key)
+2026-11-29T09:08:34.060367610-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:34.060370835-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:34.060374115-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:34.060377311-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:34.062531572-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:34.062553121-05:00 Traceback (most recent call last):
+2026-11-29T09:08:34.062557224-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:34.062560461-05:00     inference_id = save_inference(
+2026-11-29T09:08:34.062563915-05:00         input_data=data,
+2026-11-29T09:08:34.062567196-05:00     ...<5 lines>...
+2026-11-29T09:08:34.062570436-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:34.062573763-05:00     )
+2026-11-29T09:08:34.062577452-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:34.062580692-05:00     with connection() as conn:
+2026-11-29T09:08:34.062583877-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:34.062587277-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:34.062590451-05:00     return next(self.gen)
+2026-11-29T09:08:34.062593681-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:34.062596724-05:00     conn = pool.getconn()
+2026-11-29T09:08:34.062600119-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:34.062603447-05:00     return self._getconn(key)
+2026-11-29T09:08:34.062606541-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:34.062609825-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:34.062612923-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:34.062616146-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:34.071427554-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:34.071460633-05:00 Traceback (most recent call last):
+2026-11-29T09:08:34.071464892-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:34.071468329-05:00     inference_id = save_inference(
+2026-11-29T09:08:34.071472112-05:00         input_data=data,
+2026-11-29T09:08:34.071475360-05:00     ...<5 lines>...
+2026-11-29T09:08:34.071478939-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:34.071482175-05:00     )
+2026-11-29T09:08:34.071486097-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:34.071489857-05:00     with connection() as conn:
+2026-11-29T09:08:34.071493001-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:34.071497100-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:34.071500280-05:00     return next(self.gen)
+2026-11-29T09:08:34.071503459-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:34.071506736-05:00     conn = pool.getconn()
+2026-11-29T09:08:34.071510640-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:34.071513852-05:00     return self._getconn(key)
+2026-11-29T09:08:34.071517193-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:34.071520437-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:34.071523975-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:34.071527238-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:34.081635064-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:34.081689582-05:00 Traceback (most recent call last):
+2026-11-29T09:08:34.081694773-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:34.081698029-05:00     inference_id = save_inference(
+2026-11-29T09:08:34.081702218-05:00         input_data=data,
+2026-11-29T09:08:34.081705361-05:00     ...<5 lines>...
+2026-11-29T09:08:34.081708649-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:34.081711897-05:00     )
+2026-11-29T09:08:34.081715681-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:34.081719727-05:00     with connection() as conn:
+2026-11-29T09:08:34.081722827-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:34.081726551-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:34.081730222-05:00     return next(self.gen)
+2026-11-29T09:08:34.081733439-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:34.081736610-05:00     conn = pool.getconn()
+2026-11-29T09:08:34.081740301-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:34.081743726-05:00     return self._getconn(key)
+2026-11-29T09:08:34.081746707-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:34.081749789-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:34.081752969-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:34.081756043-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:34.081769145-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:34.081772694-05:00 Traceback (most recent call last):
+2026-11-29T09:08:34.081775820-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:34.081779145-05:00     inference_id = save_inference(
+2026-11-29T09:08:34.081782589-05:00         input_data=data,
+2026-11-29T09:08:34.081796921-05:00     ...<5 lines>...
+2026-11-29T09:08:34.081800648-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:34.081803801-05:00     )
+2026-11-29T09:08:34.081807086-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:34.081810225-05:00     with connection() as conn:
+2026-11-29T09:08:34.081813318-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:34.081816608-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:34.081819808-05:00     return next(self.gen)
+2026-11-29T09:08:34.081823412-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:34.081827268-05:00     conn = pool.getconn()
+2026-11-29T09:08:34.081832301-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:34.081837732-05:00     return self._getconn(key)
+2026-11-29T09:08:34.081843810-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:34.081848805-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:34.081854229-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:34.081859377-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:34.081865388-05:00 ERROR:src.app:Inference audit failed
+2026-11-29T09:08:34.081870368-05:00 Traceback (most recent call last):
+2026-11-29T09:08:34.081875060-05:00   File "/app/src/app.py", line 387, in predict
+2026-11-29T09:08:34.081880227-05:00     inference_id = save_inference(
+2026-11-29T09:08:34.081885271-05:00         input_data=data,
+2026-11-29T09:08:34.081890296-05:00     ...<5 lines>...
+2026-11-29T09:08:34.081895545-05:00         mlflow_run_id=snapshot.run_id
+2026-11-29T09:08:34.081900008-05:00     )
+2026-11-29T09:08:34.081906213-05:00   File "/app/src/database.py", line 90, in save_inference
+2026-11-29T09:08:34.081911679-05:00     with connection() as conn:
+2026-11-29T09:08:34.081916919-05:00          ~~~~~~~~~~^^
+2026-11-29T09:08:34.081920660-05:00   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+2026-11-29T09:08:34.081923776-05:00     return next(self.gen)
+2026-11-29T09:08:34.081926849-05:00   File "/app/src/database.py", line 44, in connection
+2026-11-29T09:08:34.081930290-05:00     conn = pool.getconn()
+2026-11-29T09:08:34.081933461-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 169, in getconn
+2026-11-29T09:08:34.081936505-05:00     return self._getconn(key)
+2026-11-29T09:08:34.081939654-05:00            ~~~~~~~~~~~~~^^^^^
+2026-11-29T09:08:34.081942743-05:00   File "/usr/local/lib/python3.13/site-packages/psycopg2/pool.py", line 92, in _getconn
+2026-11-29T09:08:34.081945909-05:00     raise PoolError("connection pool exhausted")
+2026-11-29T09:08:34.081948998-05:00 psycopg2.pool.PoolError: connection pool exhausted
+2026-11-29T09:08:34.185577292-05:00 INFO:     Waiting for application shutdown.
+2026-11-29T09:08:34.197554024-05:00 INFO:     Application shutdown complete.
+2026-11-29T09:08:34.197595367-05:00 INFO:     Finished server process [1]

@@ -1,0 +1,71 @@
+;
+; Archive created at 2026-12-01 01:14:01 UTC
+;     dbname: proyecto3_validation
+;     TOC Entries: 61
+;     Compression: gzip
+;     Dump Version: 1.15-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 16.15 (Debian 16.15-1.pgdg13+2)
+;     Dumped by pg_dump version: 16.15 (Debian 16.15-1.pgdg13+2)
+;
+;
+; Selected TOC Entries:
+;
+8; 2615 16391 SCHEMA - audit proyecto3_owner
+3493; 0 0 ACL - SCHEMA audit proyecto3_owner
+6; 2615 16390 SCHEMA - clean_data proyecto3_owner
+3494; 0 0 ACL - SCHEMA clean_data proyecto3_owner
+7; 2615 16389 SCHEMA - raw_data proyecto3_owner
+3495; 0 0 ACL - SCHEMA raw_data proyecto3_owner
+225; 1259 16468 TABLE audit model_datasets proyecto3_owner
+3496; 0 0 ACL audit TABLE model_datasets proyecto3_owner
+222; 1259 16434 TABLE audit training_history proyecto3_owner
+3497; 0 0 ACL audit TABLE training_history proyecto3_owner
+224; 1259 16448 TABLE audit validation_reports proyecto3_owner
+3498; 0 0 ACL audit TABLE validation_reports proyecto3_owner
+223; 1259 16447 SEQUENCE audit validation_reports_report_id_seq proyecto3_owner
+3499; 0 0 ACL audit SEQUENCE validation_reports_report_id_seq proyecto3_owner
+221; 1259 16417 TABLE clean_data properties proyecto3_owner
+3500; 0 0 ACL clean_data TABLE properties proyecto3_owner
+220; 1259 16416 SEQUENCE clean_data properties_property_id_seq proyecto3_owner
+3501; 0 0 ACL clean_data SEQUENCE properties_property_id_seq proyecto3_owner
+218; 1259 16392 TABLE raw_data batches proyecto3_owner
+3502; 0 0 ACL raw_data TABLE batches proyecto3_owner
+3503; 0 0 ACL raw_data COLUMN batches.source_batch_date proyecto3_owner
+3504; 0 0 ACL raw_data COLUMN batches.record_count proyecto3_owner
+3505; 0 0 ACL raw_data COLUMN batches.schema_received proyecto3_owner
+3506; 0 0 ACL raw_data COLUMN batches.ingestion_status proyecto3_owner
+3507; 0 0 ACL raw_data COLUMN batches.processed_at proyecto3_owner
+219; 1259 16407 TABLE raw_data inference_events proyecto3_owner
+3508; 0 0 ACL raw_data TABLE inference_events proyecto3_owner
+3485; 0 16468 TABLE DATA audit model_datasets proyecto3_owner
+3482; 0 16434 TABLE DATA audit training_history proyecto3_owner
+3484; 0 16448 TABLE DATA audit validation_reports proyecto3_owner
+3481; 0 16417 TABLE DATA clean_data properties proyecto3_owner
+3478; 0 16392 TABLE DATA raw_data batches proyecto3_owner
+3479; 0 16407 TABLE DATA raw_data inference_events proyecto3_owner
+3509; 0 0 SEQUENCE SET audit validation_reports_report_id_seq proyecto3_owner
+3510; 0 0 SEQUENCE SET clean_data properties_property_id_seq proyecto3_owner
+3329; 2606 16476 CONSTRAINT audit model_datasets model_datasets_pkey proyecto3_owner
+3322; 2606 16441 CONSTRAINT audit training_history training_history_pkey proyecto3_owner
+3325; 2606 16457 CONSTRAINT audit validation_reports validation_reports_dag_run_id_batch_id_validation_type_key proyecto3_owner
+3327; 2606 16455 CONSTRAINT audit validation_reports validation_reports_pkey proyecto3_owner
+3317; 2606 16426 CONSTRAINT clean_data properties properties_pkey proyecto3_owner
+3319; 2606 16428 CONSTRAINT clean_data properties properties_row_hash_key proyecto3_owner
+3305; 2606 16404 CONSTRAINT raw_data batches batches_dag_run_id_key proyecto3_owner
+3307; 2606 16406 CONSTRAINT raw_data batches batches_payload_sha256_key proyecto3_owner
+3309; 2606 16402 CONSTRAINT raw_data batches batches_pkey proyecto3_owner
+3313; 2606 16415 CONSTRAINT raw_data inference_events inference_events_pkey proyecto3_owner
+3320; 1259 16484 INDEX audit idx_training_execution proyecto3_owner
+3323; 1259 16487 INDEX audit idx_validation_run proyecto3_owner
+3314; 1259 16482 INDEX clean_data idx_clean_properties_batch proyecto3_owner
+3315; 1259 16483 INDEX clean_data idx_clean_properties_location proyecto3_owner
+3310; 1259 16485 INDEX raw_data idx_inference_created proyecto3_owner
+3311; 1259 16486 INDEX raw_data idx_inference_model_version proyecto3_owner
+3334; 2606 16477 FK CONSTRAINT audit model_datasets model_datasets_batch_id_fkey proyecto3_owner
+3331; 2606 16442 FK CONSTRAINT audit training_history training_history_batch_id_fkey proyecto3_owner
+3332; 2606 16463 FK CONSTRAINT audit validation_reports validation_reports_batch_id_fkey proyecto3_owner
+3333; 2606 16458 FK CONSTRAINT audit validation_reports validation_reports_dag_run_id_fkey proyecto3_owner
+3330; 2606 16429 FK CONSTRAINT clean_data properties properties_batch_id_fkey proyecto3_owner

@@ -1,0 +1,18 @@
+NAME                                  READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/validation-mlflow     1/1     1            1           6m48s
+deployment.apps/validation-postgres   1/1     1            1           6m48s
+
+NAME                          TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/validation-mlflow     ClusterIP   10.43.103.122   <none>        5000/TCP   6m48s
+service/validation-postgres   ClusterIP   10.43.176.40    <none>        5432/TCP   6m48s
+
+NAME                                          READY   STATUS      RESTARTS   AGE
+pod/proyecto3-validation-isolation-v1-phx6t   0/1     Completed   0          6m4s
+pod/validation-mlflow-dc79f496c-lc8x6         1/1     Running     0          6m48s
+pod/validation-postgres-6b9559b7fd-thm9s      1/1     Running     0          6m48s
+
+NAME                                          STATUS     COMPLETIONS   DURATION   AGE
+job.batch/proyecto3-validation-isolation-v1   Complete   1/1           17s        6m4s
+
+NAME                                                   POD-SELECTOR   AGE
+networkpolicy.networking.k8s.io/validation-isolation   <none>         6m52s

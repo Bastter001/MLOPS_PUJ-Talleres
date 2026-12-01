@@ -1,0 +1,73 @@
+PROMQL: 
+        1000 *
+        sum(
+            rate(
+                container_cpu_usage_seconds_total{
+                    job="kubernetes-cadvisor",
+                    namespace="mlops",
+                    cpu="total",
+                    container="fastapi"
+                }[1m]
+            )
+        )
+    
+SERIES: 1
+STATUS: OK
+
+PROMQL: 
+        sum(
+            container_memory_working_set_bytes{
+                job="kubernetes-cadvisor",
+                namespace="mlops",
+                container="fastapi"
+            }
+        )
+    
+SERIES: 1
+STATUS: OK
+
+PROMQL: 
+sum by (status) (
+    rate(inference_requests_total{job="fastapi"}[1m])
+)
+
+SERIES: 2
+STATUS: OK
+
+PROMQL: 1000 * histogram_quantile(0.95, sum by(le)(rate(inference_admission_wait_seconds_bucket{job="fastapi"}[1m])))
+SERIES: 1
+STATUS: OK
+
+PROMQL: changes(process_start_time_seconds{job="fastapi"}[5m])
+SERIES: 1
+STATUS: OK
+
+PROMQL: inference_active{job="fastapi"}
+SERIES: 1
+STATUS: OK
+
+PROMQL: inference_audit_errors_total{job="fastapi"}
+SERIES: 1
+STATUS: OK
+
+PROMQL: inference_overload_total{job="fastapi"}
+SERIES: 1
+STATUS: OK
+
+PROMQL: model_ready{job="fastapi"}
+SERIES: 1
+STATUS: OK
+
+PROMQL: rate(inference_overload_total{job="fastapi"}[1m])
+SERIES: 1
+STATUS: OK
+
+PROMQL: up{job="fastapi"}
+SERIES: 1
+STATUS: OK
+
+PROMQL: vector(4)
+SERIES: 1
+STATUS: OK
+
+CONCURRENCY_PROMQL_VALIDATION: SUCCESS

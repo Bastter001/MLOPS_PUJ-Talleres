@@ -1,0 +1,1113 @@
+build-prometheus	Set up job	﻿2026-11-29T02:42:45.4921289Z Current runner version: '2.338.2'
+build-prometheus	Set up job	2026-11-29T02:42:45.4946576Z ##[group]Runner Image Provisioner
+build-prometheus	Set up job	2026-11-29T02:42:45.4947480Z Hosted Compute Agent
+build-prometheus	Set up job	2026-11-29T02:42:45.4948242Z Version: 20261111.635
+build-prometheus	Set up job	2026-11-29T02:42:45.4948940Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build-prometheus	Set up job	2026-11-29T02:42:45.4950099Z Build Date: 2026-11-11T01:49:01Z
+build-prometheus	Set up job	2026-11-29T02:42:45.4950954Z Worker ID: {a679c32e-6f84-4114-8c4f-d26195267105}
+build-prometheus	Set up job	2026-11-29T02:42:45.4951775Z Region: eastus
+build-prometheus	Set up job	2026-11-29T02:42:45.4952499Z Cloud: Azure
+build-prometheus	Set up job	2026-11-29T02:42:45.4953116Z ##[endgroup]
+build-prometheus	Set up job	2026-11-29T02:42:45.4954792Z ##[group]Operating System
+build-prometheus	Set up job	2026-11-29T02:42:45.4955539Z Ubuntu
+build-prometheus	Set up job	2026-11-29T02:42:45.4956169Z 26.04.1
+build-prometheus	Set up job	2026-11-29T02:42:45.4956823Z LTS
+build-prometheus	Set up job	2026-11-29T02:42:45.4957424Z ##[endgroup]
+build-prometheus	Set up job	2026-11-29T02:42:45.4958511Z ##[group]Runner Image
+build-prometheus	Set up job	2026-11-29T02:42:45.4959231Z Image: ubuntu-26.04
+build-prometheus	Set up job	2026-11-29T02:42:45.4960281Z Version: 20261122.9.1
+build-prometheus	Set up job	2026-11-29T02:42:45.4961500Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build-prometheus	Set up job	2026-11-29T02:42:45.4963469Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build-prometheus	Set up job	2026-11-29T02:42:45.4964502Z ##[endgroup]
+build-prometheus	Set up job	2026-11-29T02:42:45.4965791Z ##[group]GITHUB_TOKEN Permissions
+build-prometheus	Set up job	2026-11-29T02:42:45.4968260Z Contents: read
+build-prometheus	Set up job	2026-11-29T02:42:45.4969146Z Metadata: read
+build-prometheus	Set up job	2026-11-29T02:42:45.4970075Z ##[endgroup]
+build-prometheus	Set up job	2026-11-29T02:42:45.4972235Z Secret source: Actions
+build-prometheus	Set up job	2026-11-29T02:42:45.4973427Z Cache mode: write
+build-prometheus	Set up job	2026-11-29T02:42:45.4974264Z Prepare workflow directory
+build-prometheus	Set up job	2026-11-29T02:42:45.5337745Z Prepare all required actions
+build-prometheus	Set up job	2026-11-29T02:42:45.5413291Z Getting action download info
+build-prometheus	Set up job	2026-11-29T02:42:45.7293821Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build-prometheus	Set up job	2026-11-29T02:42:45.8209218Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+build-prometheus	Set up job	2026-11-29T02:42:45.9739680Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+build-prometheus	Set up job	2026-11-29T02:42:46.1321687Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+build-prometheus	Set up job	2026-11-29T02:42:46.3866224Z Complete job name: build-prometheus
+build-prometheus	Checkout repository	﻿2026-11-29T02:42:46.4817128Z ##[group]Run actions/checkout@v4
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4818623Z with:
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4819654Z   repository: Bastter001/MLOPS_PUJ-Talleres
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4823582Z   token: ***
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4824180Z   ssh-strict: true
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4824890Z   ssh-user: git
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4825475Z   persist-credentials: true
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4826131Z   clean: true
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4826758Z   sparse-checkout-cone-mode: true
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4827432Z   fetch-depth: 1
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4828100Z   fetch-tags: false
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4828680Z   show-progress: true
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4829292Z   lfs: false
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4830189Z   submodules: false
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4830800Z   set-safe-directory: true
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4831570Z   allow-unsafe-pr-checkout: false
+build-prometheus	Checkout repository	2026-11-29T02:42:46.4832658Z ##[endgroup]
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7548569Z Syncing repository: Bastter001/MLOPS_PUJ-Talleres
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7551723Z ##[group]Getting Git version info
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7552659Z Working directory is '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7554844Z [command]/usr/bin/git version
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7560317Z git version 2.56.1
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7588441Z ##[endgroup]
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7606650Z Temporarily overriding HOME='/home/runner/work/_temp/8ca9fef5-dac2-46fa-bf93-8c7c5d206134' before making global git config changes
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7609633Z Adding repository directory to the temporary git global config as a safe directory
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7613628Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7682842Z Deleting the contents of '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7690743Z ##[group]Initializing the repository
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7692447Z [command]/usr/bin/git init /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7807124Z hint: Using 'master' as the name for the initial branch. This default branch name
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7808875Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7810511Z hint: to use in all of your new repositories, which will suppress this warning,
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7811499Z hint: call:
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7812094Z hint:
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7812808Z hint: 	git config --global init.defaultBranch <name>
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7813634Z hint:
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7814422Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7815574Z hint: 'development'. The just-created branch can be renamed via this command:
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7816546Z hint:
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7817282Z hint: 	git branch -m <name>
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7818437Z hint:
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7819765Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7822303Z Initialized empty Git repository in /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres/.git/
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7833492Z [command]/usr/bin/git remote add origin https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7889714Z ##[endgroup]
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7891351Z ##[group]Disabling automatic garbage collection
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7893919Z [command]/usr/bin/git config --local gc.auto 0
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7944935Z ##[endgroup]
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7946639Z ##[group]Setting up auth
+build-prometheus	Checkout repository	2026-11-29T02:42:46.7952908Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-prometheus	Checkout repository	2026-11-29T02:42:46.8020766Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-prometheus	Checkout repository	2026-11-29T02:42:46.8612609Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-prometheus	Checkout repository	2026-11-29T02:42:46.8648437Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-prometheus	Checkout repository	2026-11-29T02:42:46.8922792Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-prometheus	Checkout repository	2026-11-29T02:42:46.8960710Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-prometheus	Checkout repository	2026-11-29T02:42:46.9258314Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build-prometheus	Checkout repository	2026-11-29T02:42:46.9278694Z ##[endgroup]
+build-prometheus	Checkout repository	2026-11-29T02:42:46.9279975Z ##[group]Fetching the repository
+build-prometheus	Checkout repository	2026-11-29T02:42:46.9288233Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +811c3cbacd2147174d7695bf14a2a082371c1219:refs/remotes/origin/main
+build-prometheus	Checkout repository	2026-11-29T02:42:52.0940089Z From https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-prometheus	Checkout repository	2026-11-29T02:42:52.0942276Z  * [new ref]         811c3cbacd2147174d7695bf14a2a082371c1219 -> origin/main
+build-prometheus	Checkout repository	2026-11-29T02:42:52.0949835Z ##[endgroup]
+build-prometheus	Checkout repository	2026-11-29T02:42:52.0951985Z ##[group]Determining the checkout info
+build-prometheus	Checkout repository	2026-11-29T02:42:52.0954319Z ##[endgroup]
+build-prometheus	Checkout repository	2026-11-29T02:42:52.0957237Z [command]/usr/bin/git sparse-checkout disable
+build-prometheus	Checkout repository	2026-11-29T02:42:52.1020302Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build-prometheus	Checkout repository	2026-11-29T02:42:52.1055166Z ##[group]Checking out the ref
+build-prometheus	Checkout repository	2026-11-29T02:42:52.1060953Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build-prometheus	Checkout repository	2026-11-29T02:42:53.1552405Z Updating files:  31% (323/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:53.2684099Z Updating files:  32% (327/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:53.3732798Z Updating files:  33% (337/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:53.4899167Z Updating files:  34% (347/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:53.5661702Z Updating files:  35% (357/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:53.6870740Z Updating files:  36% (368/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:53.8000835Z Updating files:  37% (378/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:53.9103520Z Updating files:  38% (388/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.0205593Z Updating files:  39% (398/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.0910053Z Updating files:  40% (408/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.1340120Z Updating files:  41% (419/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.2015712Z Updating files:  41% (421/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.2913659Z Updating files:  42% (429/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.3806854Z Updating files:  43% (439/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.4781248Z Updating files:  44% (449/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.5665441Z Updating files:  45% (459/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.6878152Z Updating files:  46% (470/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.8028853Z Updating files:  47% (480/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.8760148Z Updating files:  48% (490/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:54.9431395Z Updating files:  49% (500/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.0105294Z Updating files:  50% (510/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.1151006Z Updating files:  51% (521/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.2438031Z Updating files:  52% (531/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.3359882Z Updating files:  53% (541/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.4343815Z Updating files:  54% (551/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.5409250Z Updating files:  55% (561/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.6437951Z Updating files:  56% (572/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.7594523Z Updating files:  57% (582/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.8667732Z Updating files:  58% (592/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:55.9594281Z Updating files:  59% (602/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.0622142Z Updating files:  60% (612/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.1170616Z Updating files:  61% (623/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.1372440Z Updating files:  61% (632/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.1810996Z Updating files:  62% (633/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.2379617Z Updating files:  63% (643/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.2806281Z Updating files:  64% (653/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3240268Z Updating files:  65% (663/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3719130Z Updating files:  66% (674/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3724233Z Updating files:  67% (684/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3730827Z Updating files:  68% (694/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3736378Z Updating files:  69% (704/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3743515Z Updating files:  70% (714/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3748881Z Updating files:  71% (725/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3754842Z Updating files:  72% (735/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3760113Z Updating files:  73% (745/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3765714Z Updating files:  74% (755/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3771593Z Updating files:  75% (765/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3776747Z Updating files:  76% (776/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3782575Z Updating files:  77% (786/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3787744Z Updating files:  78% (796/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3793667Z Updating files:  79% (806/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3805580Z Updating files:  80% (816/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3817178Z Updating files:  81% (827/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3824184Z Updating files:  82% (837/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3829763Z Updating files:  83% (847/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3858417Z Updating files:  84% (857/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3868795Z Updating files:  85% (867/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.3878002Z Updating files:  86% (878/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.5070564Z Updating files:  87% (888/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.6599251Z Updating files:  88% (898/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.7604693Z Updating files:  89% (908/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.8460862Z Updating files:  90% (918/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:56.9264934Z Updating files:  91% (929/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.0200399Z Updating files:  92% (939/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.1154912Z Updating files:  93% (949/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.1217392Z Updating files:  93% (958/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.2158920Z Updating files:  94% (959/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.2963290Z Updating files:  95% (969/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3637453Z Updating files:  96% (980/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3660267Z Updating files:  97% (990/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3675082Z Updating files:  98% (1000/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3680002Z Updating files:  99% (1010/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3680493Z Updating files: 100% (1020/1020)
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3681196Z Updating files: 100% (1020/1020), done.
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3711305Z Switched to a new branch 'main'
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3717099Z branch 'main' set up to track 'origin/main'.
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3828298Z ##[endgroup]
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3878651Z [command]/usr/bin/git log -1 --format=%H
+build-prometheus	Checkout repository	2026-11-29T02:42:57.3912153Z 811c3cbacd2147174d7695bf14a2a082371c1219
+build-prometheus	Set up Docker Buildx	﻿2026-11-29T02:42:57.4173115Z ##[group]Run docker/setup-buildx-action@v3
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.4173553Z with:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.4173968Z   driver: docker-container
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.4174341Z   use: true
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.4174616Z   keep-state: false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.4174988Z   cache-binary: true
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.4175288Z   cleanup: true
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.4175686Z   install: false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.4175976Z ##[endgroup]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.6829209Z (node:2548) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.6830751Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.6915528Z ##[group]Docker info
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.6983296Z [command]/usr/bin/docker version
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8129603Z Client: Docker Engine - Community
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8130572Z  Version:           29.4.2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8131158Z  API version:       1.54
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8131683Z  Go version:        go1.26.2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8132617Z  Git commit:        055a478
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8133390Z  Built:             Fri May  1 10:24:04 2026
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8134123Z  OS/Arch:           linux/amd64
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8134658Z  Context:           default
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8134932Z 
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8135076Z Server: Docker Engine - Community
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8135331Z  Engine:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8135524Z   Version:          29.4.2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8135786Z   API version:      1.54 (minimum version 1.40)
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8136083Z   Go version:       go1.26.2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8136320Z   Git commit:       d329809
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8136576Z   Built:            Fri May  1 10:24:04 2026
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8136846Z   OS/Arch:          linux/amd64
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8137094Z   Experimental:     false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8137357Z  containerd:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8137550Z   Version:          v2.4.2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8137833Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8138158Z  runc:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8138348Z   Version:          1.5.3
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8138574Z   GitCommit:        v1.5.3-0-g46365c62
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8138835Z  docker-init:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8139030Z   Version:          0.19.0
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8139256Z   GitCommit:        de40ad0
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:57.8177044Z [command]/usr/bin/docker info
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0286350Z Client: Docker Engine - Community
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0287171Z  Version:    29.4.2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0287782Z  Context:    default
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0288223Z  Debug Mode: false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0288570Z  Plugins:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0288960Z   buildx: Docker Buildx (Docker Inc.)
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0289580Z     Version:  v0.39.1
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0290071Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0290661Z   compose: Docker Compose (Docker Inc.)
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0291119Z     Version:  v5.1.3
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0291580Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0292015Z 
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0292145Z Server:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0292373Z  Containers: 0
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0292565Z   Running: 0
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0292774Z   Paused: 0
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0292959Z   Stopped: 0
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0293138Z  Images: 6
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0293330Z  Server Version: 29.4.2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0293557Z  Storage Driver: overlayfs
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0293821Z   driver-type: io.containerd.snapshotter.v1
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0294125Z  Logging Driver: json-file
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0294357Z  Cgroup Driver: systemd
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0294577Z  Cgroup Version: 2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0295074Z  Plugins:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0295261Z   Volume: local
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0295499Z   Network: bridge host ipvlan macvlan null overlay
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0295907Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0296278Z  CDI spec directories:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0296597Z   /etc/cdi
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0296830Z   /var/run/cdi
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0297230Z  Swarm: inactive
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0297451Z  Runtimes: runc io.containerd.runc.v2
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0297711Z  Default Runtime: runc
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0297924Z  Init Binary: docker-init
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0298215Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0298550Z  runc version: v1.5.3-0-g46365c62
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0298803Z  init version: de40ad0
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0299009Z  Security Options:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0299203Z   apparmor
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0299564Z   seccomp
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0299806Z    Profile: builtin
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0300005Z   cgroupns
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0300199Z  Kernel Version: 7.0.0-1020-azure
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0300453Z  Operating System: Ubuntu 26.04.1 LTS
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0300747Z  OSType: linux
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0300954Z  Architecture: x86_64
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0301159Z  CPUs: 4
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0301340Z  Total Memory: 15.61GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0301551Z  Name: runnervm3lb7s
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0301775Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0302074Z  Docker Root Dir: /var/lib/docker
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0302312Z  Debug Mode: false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0302522Z  Username: githubactions
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0302746Z  Experimental: false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0302955Z  Insecure Registries:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0306311Z   ::1/128
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0306679Z   127.0.0.0/8
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0307049Z  Live Restore Enabled: false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0307330Z  Firewall Backend: iptables
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0307496Z 
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.0314295Z ##[endgroup]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.1105582Z ##[group]Buildx version
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.1134038Z [command]/usr/bin/docker buildx version
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.1768498Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.1815276Z ##[endgroup]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2000680Z ##[group]Inspecting default docker context
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2180445Z [
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2180925Z   {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2181244Z     "Name": "default",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2181666Z     "Metadata": {},
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2182074Z     "Endpoints": {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2182460Z       "docker": {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2182839Z         "Host": "unix:///var/run/docker.sock",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2183367Z         "SkipTLSVerify": false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2183762Z       }
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2184049Z     },
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2184384Z     "TLSMaterial": {},
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2184650Z     "Storage": {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2184872Z       "MetadataPath": "<IN MEMORY>",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2185130Z       "TLSPath": "<IN MEMORY>"
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2185369Z     }
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2185784Z   }
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2186065Z ]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2186803Z ##[endgroup]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.2187487Z ##[group]Creating a new builder instance
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.3631777Z [command]/usr/bin/docker buildx create --name builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47 --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.4347270Z builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.4397410Z ##[endgroup]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.4398343Z ##[group]Booting builder
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.4442455Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.5104004Z #1 [internal] booting buildkit
+build-prometheus	Set up Docker Buildx	2026-11-29T02:42:58.6608946Z #1 pulling image moby/buildkit:buildx-stable-1
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:00.4443669Z #1 pulling image moby/buildkit:buildx-stable-1 1.9s done
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:01.0204384Z #1 creating container buildx_buildkit_builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f470
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.5774655Z #1 creating container buildx_buildkit_builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f470 3.6s done
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6111602Z #1 DONE 6.1s
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6480510Z Name:          builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6480939Z Driver:        docker-container
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6481211Z Last Activity: 2026-11-29 02:42:58 +0000 UTC
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6481815Z 
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6481901Z Nodes:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6482317Z Name:                  builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f470
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6490344Z Endpoint:              unix:///var/run/docker.sock
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6490786Z Status:                running
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6491337Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6491946Z BuildKit version:      v0.35.1
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6492299Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/386
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6492720Z Labels:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6492987Z  org.mobyproject.buildkit.worker.executor:         oci
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6493563Z  org.mobyproject.buildkit.worker.hostname:         5ffe6b9e21cc
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6494042Z  org.mobyproject.buildkit.worker.network:          host
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6494505Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6495000Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6495805Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6496837Z GC Policy rule#0:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6497284Z  All:            false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6497907Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6498564Z  Keep Duration:  48h0m0s
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6498927Z  Max Used Space: 488.3MiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6499285Z GC Policy rule#1:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6499811Z  All:            false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6500166Z  Keep Duration:  1440h0m0s
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6500521Z  Reserved Space: 9.313GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6500899Z  Max Used Space: 93.13GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6501191Z  Min Free Space: 27.01GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6501432Z GC Policy rule#2:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6501628Z  All:            false
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6501833Z  Reserved Space: 9.313GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6502044Z  Max Used Space: 93.13GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6502271Z  Min Free Space: 27.01GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6502478Z GC Policy rule#3:
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6502669Z  All:            true
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6502876Z  Reserved Space: 9.313GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6503087Z  Max Used Space: 93.13GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6503305Z  Min Free Space: 27.01GiB
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.6551593Z ##[endgroup]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7702927Z ##[group]Inspect builder
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7749115Z {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7749691Z   "nodes": [
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7750016Z     {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7750389Z       "name": "builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f470",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7751148Z       "endpoint": "unix:///var/run/docker.sock",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7751580Z       "status": "running",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7752120Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7752797Z       "buildkit": "v0.35.1",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7753320Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/386",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7753701Z       "features": {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7754214Z         "Automatically load images to the Docker Engine image store": true,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7754595Z         "Cache export": true,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7754836Z         "Direct push": true,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7755071Z         "Docker exporter": true,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7755351Z         "Multi-platform build": true,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7755740Z         "OCI exporter": true
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7756127Z       },
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7756433Z       "labels": {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7756901Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7757660Z         "org.mobyproject.buildkit.worker.hostname": "5ffe6b9e21cc",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7758077Z         "org.mobyproject.buildkit.worker.network": "host",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7758518Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7758987Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7759902Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7760278Z       },
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7760462Z       "gcPolicy": [
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7760675Z         {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7760865Z           "all": false,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7761072Z           "filter": [
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7761391Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7761757Z           ],
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7761958Z           "keepDuration": "48h0m0s",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7762248Z           "maxUsedSpace": "488.3MiB"
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7762511Z         },
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7762702Z         {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7762888Z           "all": false,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7763115Z           "keepDuration": "1440h0m0s",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7763370Z           "reservedSpace": "9.313GiB",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7763622Z           "maxUsedSpace": "93.13GiB",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7763870Z           "minFreeSpace": "27.01GiB"
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7764104Z         },
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7764301Z         {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7764481Z           "all": false,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7764719Z           "reservedSpace": "9.313GiB",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7764991Z           "maxUsedSpace": "93.13GiB",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7765255Z           "minFreeSpace": "27.01GiB"
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7765495Z         },
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7765683Z         {
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7765875Z           "all": true,
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7766116Z           "reservedSpace": "9.313GiB",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7766391Z           "maxUsedSpace": "93.13GiB",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7766645Z           "minFreeSpace": "27.01GiB"
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7766900Z         }
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7767091Z       ]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7767263Z     }
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7767453Z   ],
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7767715Z   "name": "builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7768076Z   "driver": "docker-container",
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7768360Z   "lastActivity": "2026-11-29T02:42:58.000Z"
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7768668Z }
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7769184Z ##[endgroup]
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7769766Z ##[group]BuildKit version
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7770068Z builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f470: v0.35.1
+build-prometheus	Set up Docker Buildx	2026-11-29T02:43:04.7770606Z ##[endgroup]
+build-prometheus	Validate Prometheus configuration	﻿2026-11-29T02:43:04.7923674Z ##[group]Run docker run --rm \
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:04.7924042Z ^[[36;1mdocker run --rm \^[[0m
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:04.7924323Z ^[[36;1m  --entrypoint /bin/promtool \^[[0m
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:04.7924907Z ^[[36;1m  -v "$GITHUB_WORKSPACE/Proyecto_3/gitops/manifests/prometheus/prometheus.yml:/tmp/prometheus.yml:ro" \^[[0m
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:04.7925463Z ^[[36;1m  prom/prometheus:v3.5.0 \^[[0m
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:04.7925798Z ^[[36;1m  check config --syntax-only /tmp/prometheus.yml^[[0m
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:04.7962972Z shell: /usr/bin/bash -e {0}
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:04.7963261Z ##[endgroup]
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:04.8178574Z Unable to find image 'prom/prometheus:v3.5.0' locally
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.0057795Z v3.5.0: Pulling from prom/prometheus
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1210443Z 1617e25568b2: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1212966Z 208063e2dcbb: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1213656Z 097a69c6efe6: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1214450Z 5e4c02bc6754: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1215052Z 2ee6cb77bebd: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1215998Z a4e782810d03: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1216566Z 76619c1908eb: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1217112Z 2dfc70ad9941: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1240215Z fd1d3a5a5f79: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.1240728Z 9fa9226be034: Pulling fs layer
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2223648Z a4e782810d03: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2241224Z 76619c1908eb: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2241969Z 2dfc70ad9941: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2295591Z fd1d3a5a5f79: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2330360Z 9fa9226be034: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2378487Z 1617e25568b2: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2404379Z 5e4c02bc6754: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2435448Z 208063e2dcbb: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.2561722Z 9fa9226be034: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.6214084Z 097a69c6efe6: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.6219287Z 2ee6cb77bebd: Download complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:05.6280091Z 1617e25568b2: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.1303780Z 097a69c6efe6: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6219726Z a4e782810d03: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6240158Z 76619c1908eb: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6249961Z 2dfc70ad9941: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6261252Z fd1d3a5a5f79: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6279826Z 5e4c02bc6754: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6306986Z 208063e2dcbb: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6317938Z 2ee6cb77bebd: Pull complete
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6365606Z Digest: sha256:63805ebb8d2b3920190daf1cb14a60871b16fd38bed42b857a3182bc621f4996
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:06.6366494Z Status: Downloaded newer image for prom/prometheus:v3.5.0
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:07.3265145Z Checking /tmp/prometheus.yml
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:07.3292565Z  SUCCESS: /tmp/prometheus.yml is valid prometheus config file syntax
+build-prometheus	Validate Prometheus configuration	2026-11-29T02:43:07.3293146Z 
+build-prometheus	Login to DockerHub	﻿2026-11-29T02:43:07.4205269Z ##[group]Run docker/login-action@v3
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.4205568Z with:
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.4205952Z   username: ***
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.4206230Z   password: ***
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.4206443Z   logout: true
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.4206642Z ##[endgroup]
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.7417993Z Logging into docker.io...
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.7442183Z (node:3178) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.7443855Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-prometheus	Login to DockerHub	2026-11-29T02:43:07.8696745Z Login Succeeded!
+build-prometheus	Build and publish Prometheus	﻿2026-11-29T02:43:07.8905264Z ##[group]Run docker/build-push-action@v6
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8905588Z with:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8905827Z   context: ./Proyecto_3/monitoring/prometheus
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8906126Z   platforms: linux/amd64
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8906353Z   push: true
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8906696Z   tags: ***/mlops-prometheus:811c3cbacd2147174d7695bf14a2a082371c1219
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8907132Z   build-args: GIT_SHA=811c3cbacd2147174d7695bf14a2a082371c1219
+build-prometheus	Build and publish Prometheus	
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8907472Z   cache-from: type=gha
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8907706Z   cache-to: type=gha,mode=max
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8907943Z   load: false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8908141Z   no-cache: false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8908337Z   pull: false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8910945Z   github-token: ***
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:07.8911180Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1343656Z (node:3199) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1344636Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1364717Z ##[group]GitHub Actions runtime token ACs
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1373190Z refs/heads/main: read/write
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1374476Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1375164Z ##[group]Docker info
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1444717Z [command]/usr/bin/docker version
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1665946Z Client: Docker Engine - Community
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1669668Z  Version:           29.4.2
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1670249Z  API version:       1.54
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1670670Z  Go version:        go1.26.2
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1671079Z  Git commit:        055a478
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1671493Z  Built:             Fri May  1 10:24:04 2026
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1671961Z  OS/Arch:           linux/amd64
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1672366Z  Context:           default
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1672612Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1672788Z Server: Docker Engine - Community
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1673726Z  Engine:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1674041Z   Version:          29.4.2
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1674467Z   API version:      1.54 (minimum version 1.40)
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1674967Z   Go version:       go1.26.2
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1675357Z   Git commit:       d329809
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1675777Z   Built:            Fri May  1 10:24:04 2026
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1676253Z   OS/Arch:          linux/amd64
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1676624Z   Experimental:     false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1676868Z  containerd:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1677063Z   Version:          v2.4.2
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1677372Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1677682Z  runc:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1677873Z   Version:          1.5.3
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1678112Z   GitCommit:        v1.5.3-0-g46365c62
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1678372Z  docker-init:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1678567Z   Version:          0.19.0
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1678788Z   GitCommit:        de40ad0
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.1725552Z [command]/usr/bin/docker info
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2258066Z Client: Docker Engine - Community
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2258766Z  Version:    29.4.2
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2259126Z  Context:    default
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2259704Z  Debug Mode: false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2260056Z  Plugins:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2260412Z   buildx: Docker Buildx (Docker Inc.)
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2260856Z     Version:  v0.39.1
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2261263Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2261618Z   compose: Docker Compose (Docker Inc.)
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2261893Z     Version:  v5.1.3
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2262189Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2262434Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2262512Z Server:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2262692Z  Containers: 1
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2262889Z   Running: 1
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2263078Z   Paused: 0
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2263259Z   Stopped: 0
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2263435Z  Images: 8
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2263617Z  Server Version: 29.4.2
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2263876Z  Storage Driver: overlayfs
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2264147Z   driver-type: io.containerd.snapshotter.v1
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2264437Z  Logging Driver: json-file
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2265048Z  Cgroup Driver: systemd
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2265270Z  Cgroup Version: 2
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2265468Z  Plugins:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2265655Z   Volume: local
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2265890Z   Network: bridge host ipvlan macvlan null overlay
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2266293Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2266672Z  CDI spec directories:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2266876Z   /etc/cdi
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2267050Z   /var/run/cdi
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2267235Z  Swarm: inactive
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2267456Z  Runtimes: io.containerd.runc.v2 runc
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2267729Z  Default Runtime: runc
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2267949Z  Init Binary: docker-init
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2268244Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2268581Z  runc version: v1.5.3-0-g46365c62
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2268846Z  init version: de40ad0
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2269055Z  Security Options:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2269250Z   apparmor
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2269901Z   seccomp
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2270220Z    Profile: builtin
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2270555Z   cgroupns
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2270860Z  Kernel Version: 7.0.0-1020-azure
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2271296Z  Operating System: Ubuntu 26.04.1 LTS
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2271717Z  OSType: linux
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2272049Z  Architecture: x86_64
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2272400Z  CPUs: 4
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2272709Z  Total Memory: 15.61GiB
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2273066Z  Name: runnervm3lb7s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2273458Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2273939Z  Docker Root Dir: /var/lib/docker
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2274347Z  Debug Mode: false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2274839Z  Username: ***
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2275173Z  Experimental: false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2275537Z  Insecure Registries:
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2275904Z   ::1/128
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2276522Z   127.0.0.0/8
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2276953Z  Live Restore Enabled: false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2277497Z  Firewall Backend: iptables
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2277827Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2293679Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2294584Z ##[group]Proxy configuration
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2306167Z No proxy configuration found
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.2307050Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.3071577Z ##[group]Buildx version
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.3103608Z [command]/usr/bin/docker buildx version
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.3796768Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.3839178Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.3840155Z ##[group]Builder info
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5132807Z {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5133587Z   "nodes": [
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5134259Z     {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5135087Z       "name": "builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f470",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5136075Z       "endpoint": "unix:///var/run/docker.sock",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5138201Z       "status": "running",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5140161Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5141462Z       "buildkit": "v0.35.1",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5142322Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/386",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5143288Z       "features": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5144069Z         "Automatically load images to the Docker Engine image store": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5144958Z         "Cache export": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5145660Z         "Direct push": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5146337Z         "Docker exporter": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5147000Z         "Multi-platform build": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5147728Z         "OCI exporter": true
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5148334Z       },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5149273Z       "labels": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5150119Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5151084Z         "org.mobyproject.buildkit.worker.hostname": "5ffe6b9e21cc",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5152137Z         "org.mobyproject.buildkit.worker.network": "host",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5153310Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5154917Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5156032Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5156981Z       },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5157550Z       "gcPolicy": [
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5158181Z         {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5158720Z           "all": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5159836Z           "filter": [
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5160639Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5161568Z           ],
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5162184Z           "keepDuration": "48h0m0s",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5162888Z           "maxUsedSpace": "488.3MiB"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5163596Z         },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5164137Z         {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5164705Z           "all": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5165403Z           "keepDuration": "1440h0m0s",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5166143Z           "reservedSpace": "9.313GiB",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5166874Z           "maxUsedSpace": "93.13GiB",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5167648Z           "minFreeSpace": "27.01GiB"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5168277Z         },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5168813Z         {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5169581Z           "all": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5170309Z           "reservedSpace": "9.313GiB",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5171139Z           "maxUsedSpace": "93.13GiB",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5171921Z           "minFreeSpace": "27.01GiB"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5172634Z         },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5173166Z         {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5173670Z           "all": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5174252Z           "reservedSpace": "9.313GiB",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5174997Z           "maxUsedSpace": "93.13GiB",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5175753Z           "minFreeSpace": "27.01GiB"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5176405Z         }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5176999Z       ]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5177885Z     }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5178418Z   ],
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5179160Z   "name": "builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5180255Z   "driver": "docker-container",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5181029Z   "lastActivity": "2026-11-29T02:42:58.000Z"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5181746Z }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.5182672Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:08.7041170Z [command]/usr/bin/docker buildx build --build-arg GIT_SHA=811c3cbacd2147174d7695bf14a2a082371c1219 --cache-from type=gha --cache-to type=gha,mode=max --iidfile /home/runner/work/_temp/docker-actions-toolkit-a8fG0M/build-iidfile-7c359d500e.txt --platform linux/amd64 --attest type=provenance,mode=max,builder-id=https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46217063921/attempts/1 --tag ***/mlops-prometheus:811c3cbacd2147174d7695bf14a2a082371c1219 --metadata-file /home/runner/work/_temp/docker-actions-toolkit-a8fG0M/build-metadata-d4a12c9c88.json --push ./Proyecto_3/monitoring/prometheus
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0098109Z #0 building with "builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47" instance using docker-container driver
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0098884Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0099128Z #1 [internal] load build definition from Dockerfile
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0099925Z #1 transferring dockerfile: 327B done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0100222Z #1 DONE 0.0s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0100357Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0100539Z #2 [auth] prom/prometheus:pull token for registry-1.docker.io
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0100925Z #2 DONE 0.0s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0101048Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.0101246Z #3 [internal] load metadata for docker.io/prom/prometheus:v3.5.0
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.1789894Z #3 DONE 0.3s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2897943Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2899526Z #4 [internal] load .dockerignore
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2900493Z #4 transferring context: 2B done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2901114Z #4 DONE 0.0s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2901532Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2901905Z #5 importing cache manifest from gha:8854264929289665452
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2902634Z #5 DONE 0.1s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2902961Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2903743Z #6 [1/2] FROM docker.io/prom/prometheus:v3.5.0@sha256:63805ebb8d2b3920190daf1cb14a60871b16fd38bed42b857a3182bc621f4996
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2906023Z #6 resolve docker.io/prom/prometheus:v3.5.0@sha256:63805ebb8d2b3920190daf1cb14a60871b16fd38bed42b857a3182bc621f4996 done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.2906836Z #6 DONE 0.0s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4336223Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4338289Z #6 [1/2] FROM docker.io/prom/prometheus:v3.5.0@sha256:63805ebb8d2b3920190daf1cb14a60871b16fd38bed42b857a3182bc621f4996
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4340373Z #6 sha256:208063e2dcbbecb23ce6ab292cf69caa71eb41764874088b2c1a03e521de9cbb 693B / 693B 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4341568Z #6 sha256:5e4c02bc6754dd767c75d5b48b22fe07e44f7f934ab6816e8067509d6836e1ec 100B / 100B 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4343157Z #6 sha256:fd1d3a5a5f79d28485ecad9b19839feea76819e36b265e827952ea844eacad72 60.68kB / 60.68kB 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4349503Z #6 sha256:2dfc70ad9941cbbe14615d81aad2420b979bf72592af89551226935c67c22c8b 1.44kB / 1.44kB 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4350863Z #6 sha256:a4e782810d03fb7ed7f3bea58a39fe939bfbd95db5fe75be7c2deebc7ea42fa6 638B / 638B 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4352241Z #6 sha256:76619c1908eb3f503a75ba4bd3a788c74a4d582c7e861e2003d9c67de7e09b16 4.02kB / 4.02kB 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4353513Z #6 sha256:1617e25568b2231fdd0d5caff63b06f6f7738d8d961f031c80e47d35aaec9733 480.92kB / 480.92kB 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4354274Z #6 sha256:9fa9226be034e47923c0457d916aa68474cdfb23af8d4525e9baeebc4760977a 783.03kB / 783.03kB 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.4355111Z #6 extracting sha256:9fa9226be034e47923c0457d916aa68474cdfb23af8d4525e9baeebc4760977a 0.1s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.5418656Z #6 extracting sha256:1617e25568b2231fdd0d5caff63b06f6f7738d8d961f031c80e47d35aaec9733
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.5424053Z #6 sha256:2ee6cb77bebd944746da2d20b62a931dab5c55e1a67ddcfe16dbf64b1361d15d 32.51MB / 58.42MB 0.2s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.5425044Z #6 sha256:097a69c6efe61a630f29d2a86b647c4e05f6155a34c028551c18a44ccccc1500 64.04MB / 64.04MB 0.2s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.7849930Z #6 extracting sha256:1617e25568b2231fdd0d5caff63b06f6f7738d8d961f031c80e47d35aaec9733 0.2s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.7868077Z #6 sha256:2ee6cb77bebd944746da2d20b62a931dab5c55e1a67ddcfe16dbf64b1361d15d 58.42MB / 58.42MB 0.3s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:09.7880155Z #6 extracting sha256:097a69c6efe61a630f29d2a86b647c4e05f6155a34c028551c18a44ccccc1500
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.1579042Z #6 extracting sha256:097a69c6efe61a630f29d2a86b647c4e05f6155a34c028551c18a44ccccc1500 0.5s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.1580480Z #6 DONE 0.9s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.3082845Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.3084419Z #6 [1/2] FROM docker.io/prom/prometheus:v3.5.0@sha256:63805ebb8d2b3920190daf1cb14a60871b16fd38bed42b857a3182bc621f4996
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.3086378Z #6 extracting sha256:2ee6cb77bebd944746da2d20b62a931dab5c55e1a67ddcfe16dbf64b1361d15d
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.6494639Z #6 extracting sha256:2ee6cb77bebd944746da2d20b62a931dab5c55e1a67ddcfe16dbf64b1361d15d 0.5s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.6495548Z #6 DONE 1.4s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7594132Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7595443Z #6 [1/2] FROM docker.io/prom/prometheus:v3.5.0@sha256:63805ebb8d2b3920190daf1cb14a60871b16fd38bed42b857a3182bc621f4996
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7596522Z #6 extracting sha256:a4e782810d03fb7ed7f3bea58a39fe939bfbd95db5fe75be7c2deebc7ea42fa6 done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7597344Z #6 extracting sha256:76619c1908eb3f503a75ba4bd3a788c74a4d582c7e861e2003d9c67de7e09b16 done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7598176Z #6 extracting sha256:2dfc70ad9941cbbe14615d81aad2420b979bf72592af89551226935c67c22c8b done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7598980Z #6 extracting sha256:fd1d3a5a5f79d28485ecad9b19839feea76819e36b265e827952ea844eacad72 done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7599949Z #6 extracting sha256:5e4c02bc6754dd767c75d5b48b22fe07e44f7f934ab6816e8067509d6836e1ec done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7600734Z #6 extracting sha256:208063e2dcbbecb23ce6ab292cf69caa71eb41764874088b2c1a03e521de9cbb done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7601328Z #6 DONE 1.4s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7601567Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7601845Z #7 [2/2] RUN /bin/prometheus --version     && /bin/promtool --version
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7602447Z #7 0.086 prometheus, version 3.5.0 (branch: HEAD, revision: 8be3a9560fbdd18a94dedec4b747c35178177202)
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7603295Z #7 0.086   build user:       root@4451b64cb451
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7603595Z #7 0.086   build date:       20250714-16:15:23
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7603871Z #7 0.086   go version:       go1.24.5
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7604142Z #7 0.086   platform:         linux/amd64
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.7604440Z #7 0.086   tags:             netgo,builtinassets
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.9416182Z #7 0.117 promtool, version 3.5.0 (branch: HEAD, revision: 8be3a9560fbdd18a94dedec4b747c35178177202)
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.9416878Z #7 0.117   build user:       root@4451b64cb451
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.9417248Z #7 0.117   build date:       20250714-16:15:23
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.9417590Z #7 0.117   go version:       go1.24.5
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.9417911Z #7 0.117   platform:         linux/amd64
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:10.9418260Z #7 0.117   tags:             netgo,builtinassets
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.2931730Z #7 DONE 0.6s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5062567Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5063628Z #8 [auth] ***/mlops-prometheus:pull,push token for registry-1.docker.io
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5064157Z #8 DONE 0.0s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5064293Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5064404Z #9 exporting to image
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5064701Z #9 exporting layers 0.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5065262Z #9 exporting manifest sha256:c5da016e916055a7ba4757ed81e3a9aec7bfba806cf1037f6e884a3f437a8047 done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5066105Z #9 exporting config sha256:757b25d5fd248a11cc4ce68b407354b1d25979431ebf32df2f892191a2640232 done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5066993Z #9 exporting attestation manifest sha256:aa14cad4dfd6e686b58e6cf16b6a5e088d7c126baed5f249dfee430c2200eee4 done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5067904Z #9 exporting manifest list sha256:de931756ef5287db8762e11357c085e0b63c6389d6972838c2ad276b107f5377 done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:11.5068499Z #9 pushing layers
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:13.9236275Z #9 pushing layers 2.5s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:13.9237872Z #9 pushing manifest for docker.io/***/mlops-prometheus:811c3cbacd2147174d7695bf14a2a082371c1219@sha256:de931756ef5287db8762e11357c085e0b63c6389d6972838c2ad276b107f5377
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8288439Z #9 pushing manifest for docker.io/***/mlops-prometheus:811c3cbacd2147174d7695bf14a2a082371c1219@sha256:de931756ef5287db8762e11357c085e0b63c6389d6972838c2ad276b107f5377 2.0s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8290056Z #9 DONE 4.5s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8290202Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8290424Z #10 exporting to GitHub Actions Cache
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8290853Z #10 preparing build cache for export done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8291194Z #10 sending cache export
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8291730Z #10 writing layer sha256:097a69c6efe61a630f29d2a86b647c4e05f6155a34c028551c18a44ccccc1500 2.4s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8292551Z #10 writing layer sha256:1617e25568b2231fdd0d5caff63b06f6f7738d8d961f031c80e47d35aaec9733 0.2s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8293377Z #10 writing layer sha256:208063e2dcbbecb23ce6ab292cf69caa71eb41764874088b2c1a03e521de9cbb 0.1s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8294226Z #10 writing layer sha256:2dfc70ad9941cbbe14615d81aad2420b979bf72592af89551226935c67c22c8b 0.1s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:15.8295026Z #10 writing layer sha256:2ee6cb77bebd944746da2d20b62a931dab5c55e1a67ddcfe16dbf64b1361d15d
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:16.5545318Z #10 writing layer sha256:2ee6cb77bebd944746da2d20b62a931dab5c55e1a67ddcfe16dbf64b1361d15d 2.3s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:16.7165603Z #10 writing layer sha256:5e4c02bc6754dd767c75d5b48b22fe07e44f7f934ab6816e8067509d6836e1ec 0.1s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:16.8842161Z #10 writing layer sha256:76619c1908eb3f503a75ba4bd3a788c74a4d582c7e861e2003d9c67de7e09b16
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:16.9507444Z #10 writing layer sha256:76619c1908eb3f503a75ba4bd3a788c74a4d582c7e861e2003d9c67de7e09b16 0.2s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.1214554Z #10 writing layer sha256:9fa9226be034e47923c0457d916aa68474cdfb23af8d4525e9baeebc4760977a
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.1427798Z #10 writing layer sha256:9fa9226be034e47923c0457d916aa68474cdfb23af8d4525e9baeebc4760977a 0.2s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.2774006Z #10 writing layer sha256:a4e782810d03fb7ed7f3bea58a39fe939bfbd95db5fe75be7c2deebc7ea42fa6 0.1s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.4287803Z #10 writing layer sha256:fd1d3a5a5f79d28485ecad9b19839feea76819e36b265e827952ea844eacad72 0.1s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.5777982Z #10 sending cache export 6.2s done
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.5779007Z #10 DONE 6.2s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6000968Z 
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6001682Z #11 resolving provenance for metadata file
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6002271Z #11 DONE 0.0s
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6093092Z ##[group]ImageID
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6093624Z sha256:de931756ef5287db8762e11357c085e0b63c6389d6972838c2ad276b107f5377
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6094724Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6095341Z ##[group]Digest
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6095885Z sha256:de931756ef5287db8762e11357c085e0b63c6389d6972838c2ad276b107f5377
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6096877Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6097440Z ##[group]Metadata
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6098186Z {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6098964Z   "buildx.build.provenance": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6100836Z     "builder": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6101799Z       "id": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46217063921/attempts/1"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6102383Z     },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6102875Z     "buildType": "https://mobyproject.org/buildkit@v1",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6103411Z     "materials": [
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6103739Z       {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6104259Z         "uri": "pkg:docker/prom/prometheus@v3.5.0?platform=linux%2Famd64",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6104628Z         "digest": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6105215Z           "sha256": "63805ebb8d2b3920190daf1cb14a60871b16fd38bed42b857a3182bc621f4996"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6105931Z         }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6106160Z       }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6106332Z     ],
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6106533Z     "invocation": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6106757Z       "configSource": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6106995Z         "entryPoint": "Dockerfile"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6107252Z       },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6107436Z       "parameters": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6107978Z         "frontend": "dockerfile.v0",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6108233Z         "args": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6108525Z           "build-arg:GIT_SHA": "811c3cbacd2147174d7695bf14a2a082371c1219"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6108889Z         },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6109073Z         "locals": [
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6109277Z           {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6109708Z             "name": "context"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6110051Z           },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6110396Z           {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6110724Z             "name": "dockerfile"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6111146Z           }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6111445Z         ],
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6111746Z         "root": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6112089Z           "configSource": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6112544Z             "path": "Dockerfile"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6112994Z           },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6113312Z           "request": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6113672Z             "args": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6114177Z               "build-arg:GIT_SHA": "811c3cbacd2147174d7695bf14a2a082371c1219",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6114717Z               "vcs:localdir:context": "Proyecto_3/monitoring/prometheus",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6115148Z               "vcs:localdir:dockerfile": "Proyecto_3/monitoring/prometheus",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6115595Z               "vcs:revision": "811c3cbacd2147174d7695bf14a2a082371c1219",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6116019Z               "vcs:source": "https://github.com/Bastter001/MLOPS_PUJ-Talleres"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6116391Z             }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6116576Z           }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6116755Z         },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6116976Z         "compatibilityVersion": 30
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6117220Z       },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6117400Z       "environment": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6117625Z         "dockerfileVersion": "1.29.0",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6117899Z         "github_actor": "Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6118164Z         "github_actor_id": "163361931",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6118452Z         "github_event_name": "push",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6118725Z         "github_event_payload": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6119056Z           "after": "811c3cbacd2147174d7695bf14a2a082371c1219",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6119575Z           "base_ref": null,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6120235Z           "before": "e7d44b6612c5e056076537e9502265ccac0ca90d",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6120781Z           "commits": [
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6121158Z             {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6121522Z               "author": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6121994Z                 "email": "daniel.arguellor@outlook.com",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6123051Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6123732Z                 "username": "Bastter001"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6124191Z               },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6124429Z               "committer": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6124725Z                 "email": "daniel.arguellor@outlook.com",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6125209Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6125581Z                 "username": "Bastter001"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6125870Z               },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6126089Z               "distinct": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6126388Z               "id": "811c3cbacd2147174d7695bf14a2a082371c1219",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6126816Z               "message": "Imagen Prometheus y configuracion de monitoreo grupo 8",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6127224Z               "timestamp": "2026-11-28T21:43:56-05:00",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6127562Z               "tree_id": "98b3e2b803a6f63342ea15baa9c783241f569907",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6128141Z               "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/811c3cbacd2147174d7695bf14a2a082371c1219"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6128640Z             }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6128832Z           ],
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6129222Z           "compare": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/compare/e7d44b6612c5...811c3cbacd21",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6129987Z           "created": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6130233Z           "deleted": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6130451Z           "forced": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6130915Z           "head_commit": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6131192Z             "author": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6131492Z               "email": "daniel.arguellor@outlook.com",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6132032Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6132468Z               "username": "Bastter001"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6132751Z             },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6132959Z             "committer": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6133229Z               "email": "daniel.arguellor@outlook.com",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6133677Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6134158Z               "username": "Bastter001"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6134419Z             },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6134617Z             "distinct": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6134911Z             "id": "811c3cbacd2147174d7695bf14a2a082371c1219",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6135355Z             "message": "Imagen Prometheus y configuracion de monitoreo grupo 8",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6135802Z             "timestamp": "2026-11-28T21:43:56-05:00",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6136162Z             "tree_id": "98b3e2b803a6f63342ea15baa9c783241f569907",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6136774Z             "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/811c3cbacd2147174d7695bf14a2a082371c1219"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6137296Z           },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6137507Z           "pusher": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6137805Z             "email": "163361931+Bastter001@users.noreply.github.com",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6138178Z             "name": "Bastter001"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6138431Z           },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6138671Z           "ref": "refs/heads/main",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6138944Z           "repository": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6139212Z             "allow_forking": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6139913Z             "archive_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/{archive_format}{/ref}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6140426Z             "archived": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6140883Z             "assignees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/assignees{/user}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6141712Z             "blobs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/blobs{/sha}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6142383Z             "branches_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/branches{/branch}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6142974Z             "clone_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6143647Z             "collaborators_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/collaborators{/collaborator}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6144404Z             "comments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/comments{/number}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6145068Z             "commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/commits{/sha}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6145765Z             "compare_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/compare/{base}...{head}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6146472Z             "contents_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contents/{+path}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6147154Z             "contributors_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contributors",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6147638Z             "created_at": 1787151375,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6147944Z             "default_branch": "main",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6148404Z             "deployments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/deployments",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6149536Z             "description": "Repositorio creado para  el desarrollo y ejecución de las soluciones de talleres de la asignatura MLOPS",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6150258Z             "disabled": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6150730Z             "downloads_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/downloads",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6151352Z             "events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/events",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6151978Z             "fork": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6152204Z             "forks": 0,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6152454Z             "forks_count": 0,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6152846Z             "forks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/forks",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6153326Z             "full_name": "Bastter001/MLOPS_PUJ-Talleres",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6153892Z             "git_commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/commits{/sha}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6154603Z             "git_refs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/refs{/sha}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6155266Z             "git_tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/tags{/sha}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6155835Z             "git_url": "git://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6156239Z             "has_discussions": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6156531Z             "has_downloads": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6156797Z             "has_issues": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6157048Z             "has_pages": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6157301Z             "has_projects": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6157575Z             "has_pull_requests": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6157845Z             "has_wiki": true,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6158095Z             "homepage": null,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6158510Z             "hooks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/hooks",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6159047Z             "html_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6159647Z             "id": 1339706369,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6159920Z             "is_template": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6160460Z             "issue_comment_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/comments{/number}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6161318Z             "issue_events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/events{/number}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6162037Z             "issues_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues{/number}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6162860Z             "keys_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/keys{/key_id}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6163546Z             "labels_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/labels{/name}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6164048Z             "language": "Python",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6164507Z             "languages_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/languages",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6164939Z             "license": null,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6165171Z             "master_branch": "main",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6165565Z             "merges_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/merges",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6166211Z             "milestones_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/milestones{/number}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6166717Z             "mirror_url": null,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6166967Z             "name": "MLOPS_PUJ-Talleres",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6167244Z             "node_id": "R_kgDOT9pMAQ",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6167833Z             "notifications_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/notifications{?since,all,participating}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6168546Z             "open_issues": 0,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6168960Z             "open_issues_count": 0,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6169247Z             "owner": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6170027Z               "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6170641Z               "email": "163361931+Bastter001@users.noreply.github.com",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6171164Z               "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6171844Z               "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6172377Z               "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6173071Z               "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6173464Z               "gravatar_id": "",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6173745Z               "html_url": "https://github.com/Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6174055Z               "id": 163361931,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6174288Z               "login": "Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6174540Z               "name": "Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6174794Z               "node_id": "U_kgDOCby0iw",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6175162Z               "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6175689Z               "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6176185Z               "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6176532Z               "site_admin": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6176916Z               "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6177467Z               "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6177882Z               "type": "User",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6178166Z               "url": "https://api.github.com/users/Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6178488Z               "user_view_type": "public"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6178740Z             },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6178936Z             "private": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6179197Z             "pull_request_creation_policy": "all",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6179926Z             "pulls_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/pulls{/number}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6180382Z             "pushed_at": 1795920160,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6180812Z             "releases_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/releases{/id}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6181256Z             "size": 199905,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6181565Z             "ssh_url": "git@github.com:Bastter001/MLOPS_PUJ-Talleres.git",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6181909Z             "stargazers": 0,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6182347Z             "stargazers_count": 0,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6182768Z             "stargazers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/stargazers",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6183386Z             "statuses_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/statuses/{sha}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6184014Z             "subscribers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscribers",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6184664Z             "subscription_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscription",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6185204Z             "svn_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6185681Z             "tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/tags",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6186228Z             "teams_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/teams",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6186662Z             "topics": [],
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6187060Z             "trees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/trees{/sha}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6187518Z             "updated_at": "2026-11-11T01:27:39Z",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6187898Z             "url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6188527Z             "visibility": "public",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6188996Z             "watchers": 0,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6189591Z             "watchers_count": 0,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6190045Z             "web_commit_signoff_required": false
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6190520Z           },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6190830Z           "sender": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6191405Z             "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6192288Z             "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6193362Z             "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6194285Z             "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6195212Z             "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6195875Z             "gravatar_id": "",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6196356Z             "html_url": "https://github.com/Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6196863Z             "id": 163361931,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6197251Z             "login": "Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6197679Z             "node_id": "U_kgDOCby0iw",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6198316Z             "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6199244Z             "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6200271Z             "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6200884Z             "site_admin": false,
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6201546Z             "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6202525Z             "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6203244Z             "type": "User",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6203721Z             "url": "https://api.github.com/users/Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6204277Z             "user_view_type": "public"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6204781Z           }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6205087Z         },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6205430Z         "github_job": "build-prometheus",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6205912Z         "github_ref": "refs/heads/main",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6206351Z         "github_ref_name": "main",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6206796Z         "github_ref_protected": "false",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6207303Z         "github_ref_type": "branch",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6207854Z         "github_repository": "Bastter001/MLOPS_PUJ-Talleres",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6208459Z         "github_repository_id": "1339706369",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6208982Z         "github_repository_owner": "Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6209813Z         "github_repository_owner_id": "163361931",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6210319Z         "github_run_attempt": "1",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6210761Z         "github_run_id": "46217063921",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6211209Z         "github_run_number": "1",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6211646Z         "github_runner_arch": "X64",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6212146Z         "github_runner_environment": "github-hosted",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6212685Z         "github_runner_image_os": "ubuntu26",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6213214Z         "github_runner_image_version": "20261122.9.1",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6213790Z         "github_runner_name": "GitHub Actions 1000000012",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6214318Z         "github_runner_os": "Linux",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6214961Z         "github_runner_tracking_id": "github_b51c3242-751b-42a6-9c3a-e8bdec7ad945",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6215698Z         "github_server_url": "https://github.com",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6216254Z         "github_triggering_actor": "Bastter001",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6216828Z         "github_workflow": "Proyecto 3 - Build Prometheus",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6217879Z         "github_workflow_ref": "Bastter001/MLOPS_PUJ-Talleres/.github/workflows/proyecto3-prometheus.yml@refs/heads/main",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6218993Z         "github_workflow_sha": "811c3cbacd2147174d7695bf14a2a082371c1219",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6219774Z         "platform": "linux/amd64"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6220183Z       }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6220468Z     }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6220758Z   },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6221762Z   "buildx.build.ref": "builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47/builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f470/457exeu1f6e3wyobnx2l0xg40",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6222984Z   "containerimage.descriptor": {
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6223544Z     "mediaType": "application/vnd.oci.image.index.v1+json",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6224381Z     "digest": "sha256:de931756ef5287db8762e11357c085e0b63c6389d6972838c2ad276b107f5377",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6225274Z     "size": 856
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6225601Z   },
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6226297Z   "containerimage.digest": "sha256:de931756ef5287db8762e11357c085e0b63c6389d6972838c2ad276b107f5377",
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6227568Z   "image.name": "***/mlops-prometheus:811c3cbacd2147174d7695bf14a2a082371c1219"
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6228224Z }
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6228811Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6229529Z ##[group]Reference
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6230433Z builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47/builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f470/457exeu1f6e3wyobnx2l0xg40
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6231726Z ##[endgroup]
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6232339Z ##[group]Check build summary support
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6233321Z Build summary supported!
+build-prometheus	Build and publish Prometheus	2026-11-29T02:43:17.6233979Z ##[endgroup]
+build-prometheus	Post Build and publish Prometheus	﻿2026-11-29T02:43:17.6338848Z Post job cleanup.
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:17.8733504Z ##[group]Generating build summary
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:17.8738751Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-XZkpG1/export
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:17.8752235Z (node:3571) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:17.8752958Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.0829149Z [command]/usr/bin/docker buildx history export --builder builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47 --output /home/runner/work/_temp/docker-actions-toolkit-XZkpG1/export/Bastter001~MLOPS_PUJ-Talleres~457EXE.dockerbuild 457exeu1f6e3wyobnx2l0xg40 --finalize
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.2698445Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-XZkpG1/export/Bastter001~MLOPS_PUJ-Talleres~457EXE.dockerbuild (55.98 KB)
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.2721448Z Uploading Bastter001~MLOPS_PUJ-Talleres~457EXE.dockerbuild to blob storage
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.4807966Z Beginning upload of artifact content to blob storage
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.4899744Z (node:3571) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.4909714Z Uploaded bytes 57327
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.5323092Z Finished uploading artifact content to blob storage!
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.5328249Z SHA256 hash of uploaded artifact is c8f2b9c68a32b9daba99c8cdf627bba4522ec190c3696afed06cfa9ab92e4846
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.5329912Z Finalizing artifact upload
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8508250Z Artifact successfully finalized (15292211280)
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8510303Z Artifact download URL: https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46217063921/artifacts/15292211280
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8537284Z Writing summary
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8550829Z ##[endgroup]
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8551714Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-a8fG0M
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8555018Z ##[endgroup]
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8555648Z ##[group]Post cache
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8556780Z State not set
+build-prometheus	Post Build and publish Prometheus	2026-11-29T02:43:18.8557479Z ##[endgroup]
+build-prometheus	Post Login to DockerHub	﻿2026-11-29T02:43:18.8721097Z Post job cleanup.
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.1825250Z ##[group]Logout from docker.io
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.1848269Z (node:3710) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.1849144Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.1898678Z [command]/usr/bin/docker logout docker.io
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.2074213Z Removing login credentials for docker.io
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.2117760Z ##[endgroup]
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.2118398Z ##[group]Post cache
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.2119937Z State not set
+build-prometheus	Post Login to DockerHub	2026-11-29T02:43:19.2120700Z ##[endgroup]
+build-prometheus	Post Set up Docker Buildx	﻿2026-11-29T02:43:19.2361158Z Post job cleanup.
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.4977780Z ##[group]Removing builder
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.4984720Z (node:3731) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.4985978Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.6326193Z [command]/usr/bin/docker buildx rm builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.9301170Z builder-bdfb0e41-9aef-4e75-88fa-7b73eadf2f47 removed
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.9364360Z ##[endgroup]
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.9365091Z ##[group]Cleaning up certificates
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.9367449Z ##[endgroup]
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.9368286Z ##[group]Post cache
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.9371947Z State not set
+build-prometheus	Post Set up Docker Buildx	2026-11-29T02:43:19.9372627Z ##[endgroup]
+build-prometheus	Post Checkout repository	﻿2026-11-29T02:43:19.9623178Z Post job cleanup.
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.0560125Z [command]/usr/bin/git version
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.0620158Z git version 2.56.1
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.0666676Z Temporarily overriding HOME='/home/runner/work/_temp/c74e41bd-a205-4c1f-b07d-2d303b0ba1c5' before making global git config changes
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.0668379Z Adding repository directory to the temporary git global config as a safe directory
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.0673732Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.0729805Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.0782992Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.1141381Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.1176269Z http.https://github.com/.extraheader
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.1186515Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.1237318Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.1570431Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-prometheus	Post Checkout repository	2026-11-29T02:43:20.1609750Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-prometheus	Complete job	﻿2026-11-29T02:43:20.2050844Z Cleaning up orphan processes
+build-prometheus	Complete job	2026-11-29T02:43:20.2510164Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, docker/build-push-action@v6, docker/login-action@v3, docker/setup-buildx-action@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

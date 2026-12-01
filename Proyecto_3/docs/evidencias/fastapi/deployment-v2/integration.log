@@ -1,0 +1,16 @@
+/health {'status': 'ok', 'service': 'real-estate-inference', 'group': 8, 'git_commit': '8fb2a287bb3862cd39d68fc615e73ef8ae890ef9'}
+/ready {'status': 'ready', 'model_version': '2'}
+/model-info {'model_name': 'proyecto3-real-estate-price', 'alias': 'champion', 'version': '2', 'mlflow_run_id': 'd97353de7b0345b9a3c1a5dc43344afa', 'refresh_interval_seconds': 30, 'git_commit': '8fb2a287bb3862cd39d68fc615e73ef8ae890ef9'}
+OPERATIONAL_ENDPOINTS: SUCCESS
+PRODUCTION_IMAGE_IDENTITY: SUCCESS
+CHAMPION_V2: SUCCESS
+SOFTWARE_VERSION: 2.0.0
+PREDICTION: {'inference_id': 'faaacf46-d3fc-4fba-a7b6-8e930ae40cef', 'prediction': 266277.5400425054, 'model_name': 'proyecto3-real-estate-price', 'model_version': '2', 'mlflow_run_id': 'd97353de7b0345b9a3c1a5dc43344afa', 'latency_ms': 116.023, 'status': 'SUCCESS'}
+PRODUCTION_PREDICTION: SUCCESS
+INVALID_INPUT: SUCCESS
+METRIC: inference_active OK
+METRIC: inference_overload_total OK
+METRIC: inference_admission_wait_seconds OK
+METRIC: inference_audit_errors_total OK
+PRODUCTION_METRICS: SUCCESS
+FASTAPI_V2_PRODUCTION: SUCCESS

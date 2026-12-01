@@ -1,0 +1,377 @@
+===== UNIT TESTS =====
+test_ingestion_retries (test_dag.DAGTests.test_ingestion_retries) ... ok
+test_max_active_runs (test_dag.DAGTests.test_max_active_runs) ... ok
+test_promotion_branch (test_dag.DAGTests.test_promotion_branch) ... ok
+test_task_count (test_dag.DAGTests.test_task_count) ... ok
+test_terminal_join (test_dag.DAGTests.test_terminal_join) ... ok
+test_training_branch (test_dag.DAGTests.test_training_branch) ... ok
+test_data_drift (test_decision.DecisionTests.test_data_drift) ... ok
+test_data_growth (test_decision.DecisionTests.test_data_growth) ... ok
+test_initial_training (test_decision.DecisionTests.test_initial_training) ... ok
+test_insufficient_data (test_decision.DecisionTests.test_insufficient_data) ... ok
+test_insufficient_recent_records (test_decision.DecisionTests.test_insufficient_recent_records) ... ok
+test_invalid_quality_ratio (test_decision.DecisionTests.test_invalid_quality_ratio) ... ok
+test_mae_degradation (test_decision.DecisionTests.test_mae_degradation) ... ok
+test_new_categories (test_decision.DecisionTests.test_new_categories) ... ok
+test_no_trigger (test_decision.DecisionTests.test_no_trigger) ... ok
+test_quality_failure (test_decision.DecisionTests.test_quality_failure) ... ok
+test_categorical_identical (test_drift.DriftTests.test_categorical_identical) ... ok
+test_categorical_shift (test_drift.DriftTests.test_categorical_shift) ... ok
+test_categories_not_double_counted (test_drift.DriftTests.test_categories_not_double_counted) ... ok
+test_constant_distribution_shift (test_drift.DriftTests.test_constant_distribution_shift) ... ok
+test_identical_distributions (test_drift.DriftTests.test_identical_distributions) ... ok
+test_missing_numeric_values (test_drift.DriftTests.test_missing_numeric_values) ... ok
+test_new_categories (test_drift.DriftTests.test_new_categories) ... ok
+test_shifted_distribution (test_drift.DriftTests.test_shifted_distribution) ... ok
+test_fresh_test_records (test_incremental.IncrementalTests.test_fresh_test_records) ... ok
+test_historical_duplicates_excluded (test_incremental.IncrementalTests.test_historical_duplicates_excluded) ... ok
+test_incremental_sizes (test_incremental.IncrementalTests.test_incremental_sizes) ... ok
+test_insufficient_recent_data (test_incremental.IncrementalTests.test_insufficient_recent_data) ... ok
+test_no_historical_test_leakage (test_incremental.IncrementalTests.test_no_historical_test_leakage) ... ok
+test_no_novel_records (test_incremental.IncrementalTests.test_no_novel_records) ... ok
+test_duplicate_record (test_quality.QualityTests.test_duplicate_record) ... ok
+test_identifier (test_quality.QualityTests.test_identifier) ... ok
+test_infinite_number (test_quality.QualityTests.test_infinite_number) ... ok
+test_invalid_date (test_quality.QualityTests.test_invalid_date) ... ok
+test_invalid_identifier (test_quality.QualityTests.test_invalid_identifier) ... ok
+test_invalid_price (test_quality.QualityTests.test_invalid_price) ... ok
+test_missing_predictor (test_quality.QualityTests.test_missing_predictor) ... ok
+test_negative_number (test_quality.QualityTests.test_negative_number) ... ok
+test_normalized_duplicates (test_quality.QualityTests.test_normalized_duplicates) ... ok
+test_schema_error (test_quality.QualityTests.test_schema_error) ... ok
+test_valid_record (test_quality.QualityTests.test_valid_record) ... ok
+test_approved_candidate (test_registry.PromotionTests.test_approved_candidate) ... ok
+test_insufficient_mae_improvement (test_registry.PromotionTests.test_insufficient_mae_improvement) ... ok
+test_invalid_reference (test_registry.PromotionTests.test_invalid_reference) ... ok
+test_nonfinite_metric (test_registry.PromotionTests.test_nonfinite_metric) ... ok
+test_real_group8_candidate (test_registry.PromotionTests.test_real_group8_candidate) ... ok
+test_rmse_degradation (test_registry.PromotionTests.test_rmse_degradation) ... ok
+test_threshold_boundary (test_registry.PromotionTests.test_threshold_boundary) ... ok
+test_dummy (test_training.TrainingTests.test_dummy) ... ok
+test_metrics (test_training.TrainingTests.test_metrics) ... ok
+test_partitions (test_training.TrainingTests.test_partitions) ... ok
+test_random_forest (test_training.TrainingTests.test_random_forest) ... ok
+test_reproducibility (test_training.TrainingTests.test_reproducibility) ... ok
+test_unknown_categories (test_training.TrainingTests.test_unknown_categories) ... ok
+test_empty_batch (test_validation.SchemaTests.test_empty_batch) ... ok
+test_invalid_json (test_validation.SchemaTests.test_invalid_json) ... ok
+test_json_list (test_validation.SchemaTests.test_json_list) ... ok
+test_json_wrapper (test_validation.SchemaTests.test_json_wrapper) ... ok
+test_missing_price (test_validation.SchemaTests.test_missing_price) ... ok
+
+----------------------------------------------------------------------
+Ran 59 tests in 3.495s
+
+OK
+===== INCREMENTAL VALIDATION =====
+IMAGE_METADATA: OK
+DATABASE_BEFORE: {"raw_batches": 1, "clean_records": 73784, "training_history": 2, "validation_reports": 2, "dataset_lineage": 9}
+DAG_IMPORT: SUCCESS
+TASK_COUNT: 19
+DAG_BRANCHES: OK
+PRODUCTION_REFERENCE: {
+  "model_name": "proyecto3-real-estate-price",
+  "version": "1",
+  "run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+  "model_uri": "models:/proyecto3-real-estate-price/1",
+  "batch_ids": [
+    "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9"
+  ],
+  "dataset_hash": "892849a0600b072d3da95e8a8263d339bfc1715d438d45ab68576ea41b306977",
+  "dataset_records": 73784,
+  "accumulated_clean_records_at_training": 73784,
+  "partition_counts": {
+    "train": 51648,
+    "validation": 11068,
+    "test": 11068
+  },
+  "train_dataset_hash": "a909fea2336f1c5f04aea74e1790a6f22bb4928b584ffb51811c1be3015279bb",
+  "validation_dataset_hash": "d094cfed466c0d7dabea6cf4818eb3bfb925b7faa1b846a7be2f936f88e9ee9b",
+  "test_dataset_hash": "98d763bb6990e2ea05ae61832c9117cacd2119304ff72f5a7ca9a96efa689fe5",
+  "features": [
+    "bed",
+    "bath",
+    "acre_lot",
+    "house_size",
+    "state",
+    "city",
+    "zip_code"
+  ],
+  "historical_test_metrics": {
+    "mae": 44033.090681151916,
+    "rmse": 55320.30944973866,
+    "r2": 0.2614519237452637
+  }
+}
+Downloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]Downloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 7839.82it/s]Downloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 2584.29it/s]
+PARTITION_VERIFIED: TRAIN 51648 a909fea2336f1c5f04aea74e1790a6f22bb4928b584ffb51811c1be3015279bb
+PARTITION_VERIFIED: VALIDATION 11068 d094cfed466c0d7dabea6cf4818eb3bfb925b7faa1b846a7be2f936f88e9ee9b
+PARTITION_VERIFIED: TEST 11068 98d763bb6990e2ea05ae61832c9117cacd2119304ff72f5a7ca9a96efa689fe5
+PRODUCTION_PARTITIONS: SUCCESS
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00,  8.04it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00,  8.04it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00,  8.04it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00,  8.04it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 14.09it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 14.09it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 14.09it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 14.09it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:18<00:00, 14.09it/s]Downloading artifacts: 100%|██████████| 7/7 [00:22<00:00,  3.98s/it]Downloading artifacts: 100%|██████████| 7/7 [00:22<00:00,  3.98s/it]Downloading artifacts: 100%|██████████| 7/7 [00:22<00:00,  3.20s/it]
+PRODUCTION_METRICS: {
+  "production_version": "1",
+  "production_run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+  "records_evaluated": 11068,
+  "evaluation_dataset_hash": "98d763bb6990e2ea05ae61832c9117cacd2119304ff72f5a7ca9a96efa689fe5",
+  "historical_metrics": {
+    "mae": 44033.090681151916,
+    "rmse": 55320.30944973866,
+    "r2": 0.2614519237452637
+  },
+  "current_metrics": {
+    "mae": 44033.090681151916,
+    "rmse": 55320.30944973866,
+    "r2": 0.2614519237452637,
+    "mape": 68.5717670775336
+  },
+  "mae_degradation": 0.0
+}
+PRODUCTION_METRICS_REPRODUCED: SUCCESS
+STABLE_DISTRIBUTION: {
+  "reference_records": 51648,
+  "current_records": 51648,
+  "psi_threshold": 0.25,
+  "numeric": {
+    "bed": {
+      "psi": 0.0,
+      "significant_drift": false
+    },
+    "bath": {
+      "psi": 0.0,
+      "significant_drift": false
+    },
+    "acre_lot": {
+      "psi": 0.0,
+      "significant_drift": false
+    },
+    "house_size": {
+      "psi": 0.0,
+      "significant_drift": false
+    },
+    "price": {
+      "psi": 0.0,
+      "significant_drift": false
+    }
+  },
+  "categorical": {
+    "state": {
+      "jensen_shannon_distance": 0.0
+    },
+    "city": {
+      "jensen_shannon_distance": 0.0
+    },
+    "zip_code": {
+      "jensen_shannon_distance": 0.0
+    }
+  },
+  "significant_drift_columns": [],
+  "unavailable_numeric_columns": [],
+  "drift_detected": false
+}
+SHIFTED_DISTRIBUTION: {
+  "reference_records": 51648,
+  "current_records": 51648,
+  "psi_threshold": 0.25,
+  "numeric": {
+    "bed": {
+      "psi": 0.0,
+      "significant_drift": false
+    },
+    "bath": {
+      "psi": 0.0,
+      "significant_drift": false
+    },
+    "acre_lot": {
+      "psi": 0.0,
+      "significant_drift": false
+    },
+    "house_size": {
+      "psi": 22.197579445638603,
+      "significant_drift": true
+    },
+    "price": {
+      "psi": 0.0,
+      "significant_drift": false
+    }
+  },
+  "categorical": {
+    "state": {
+      "jensen_shannon_distance": 0.0
+    },
+    "city": {
+      "jensen_shannon_distance": 1.0
+    },
+    "zip_code": {
+      "jensen_shannon_distance": 0.0
+    }
+  },
+  "significant_drift_columns": [
+    "house_size"
+  ],
+  "unavailable_numeric_columns": [],
+  "drift_detected": true
+}
+NEW_CATEGORIES: {
+  "current_records": 51648,
+  "affected_records": 51648,
+  "new_category_ratio": 1.0,
+  "columns": {
+    "state": {
+      "reference_categories": 50,
+      "current_categories": 50,
+      "new_categories_count": 0,
+      "new_categories_sample": [],
+      "affected_records": 0,
+      "affected_ratio": 0.0
+    },
+    "city": {
+      "reference_categories": 6851,
+      "current_categories": 1,
+      "new_categories_count": 1,
+      "new_categories_sample": [
+        "SyntheticUnknownCity"
+      ],
+      "affected_records": 51648,
+      "affected_ratio": 1.0
+    },
+    "zip_code": {
+      "reference_categories": 11353,
+      "current_categories": 11353,
+      "new_categories_count": 0,
+      "new_categories_sample": [],
+      "affected_records": 0,
+      "affected_ratio": 0.0
+    }
+  }
+}
+DRIFT_INTEGRATION: SUCCESS
+SKIP_SCENARIO: {
+  "decision": "SKIP_TRAINING",
+  "reasons": [
+    {
+      "code": "NO_RETRAINING_TRIGGER"
+    }
+  ],
+  "policy_version": "1.0",
+  "accumulated_records": 75000,
+  "new_records": 1216,
+  "valid_ratio": 1.0
+}
+TRAIN_SCENARIO: {
+  "decision": "TRAIN",
+  "reasons": [
+    {
+      "code": "DATA_DRIFT",
+      "columns": [
+        "house_size"
+      ],
+      "threshold": 0.25
+    },
+    {
+      "code": "NEW_CATEGORIES",
+      "observed": 1.0,
+      "threshold": 0.05
+    },
+    {
+      "code": "MODEL_PERFORMANCE_DEGRADATION",
+      "observed": 0.2,
+      "threshold": 0.1
+    }
+  ],
+  "policy_version": "1.0",
+  "accumulated_records": 75000,
+  "new_records": 1216,
+  "valid_ratio": 1.0
+}
+QUALITY_FAILURE_SCENARIO: {
+  "decision": "SKIP_TRAINING",
+  "reasons": [
+    {
+      "code": "QUALITY_GATE_FAILED",
+      "observed": 0.6,
+      "threshold": 0.8
+    }
+  ],
+  "policy_version": "1.0",
+  "accumulated_records": 75000,
+  "new_records": 1216,
+  "valid_ratio": 0.6
+}
+TRAINING_DECISION_INTEGRATION: SUCCESS
+INCREMENTAL_PARTITIONS: {
+  "historical_train_records": 51648,
+  "historical_records": 73784,
+  "received_current_records": 1000,
+  "novel_records": 1000,
+  "excluded_historical_duplicates": 0,
+  "recent_partitions": {
+    "TRAIN": {
+      "records": 700,
+      "dataset_hash": "8c800ee59c778b3b6c965fbd97f19d9dc209ff12ea93a14f52f25988909575c6",
+      "batch_ids": [
+        "synthetic-validation"
+      ]
+    },
+    "VALIDATION": {
+      "records": 150,
+      "dataset_hash": "188a64c9b053d275a89581d1613ac00223aee0ed08ea6bfeda7fdafebc2c3c05",
+      "batch_ids": [
+        "synthetic-validation"
+      ]
+    },
+    "TEST": {
+      "records": 150,
+      "dataset_hash": "5fcc4b00aeff33f3bb3d65858588aadfb91ca4ca85ff0fe751016736fede2aa0",
+      "batch_ids": [
+        "synthetic-validation"
+      ]
+    }
+  },
+  "candidate_partitions": {
+    "TRAIN": {
+      "records": 52348,
+      "dataset_hash": "b86bd465888f99c39d769a002f0d26671acad29f1334c6f0b339a39c5202e940",
+      "batch_ids": [
+        "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9",
+        "synthetic-validation"
+      ]
+    },
+    "VALIDATION": {
+      "records": 150,
+      "dataset_hash": "188a64c9b053d275a89581d1613ac00223aee0ed08ea6bfeda7fdafebc2c3c05",
+      "batch_ids": [
+        "synthetic-validation"
+      ]
+    },
+    "TEST": {
+      "records": 150,
+      "dataset_hash": "5fcc4b00aeff33f3bb3d65858588aadfb91ca4ca85ff0fe751016736fede2aa0",
+      "batch_ids": [
+        "synthetic-validation"
+      ]
+    }
+  }
+}
+INCREMENTAL_PARTITIONS: SUCCESS
+PROMOTION_SCENARIO: {
+  "mae_improvement": 0.1,
+  "rmse_degradation": -0.06153846153846154,
+  "mae_pass": true,
+  "rmse_pass": true,
+  "approved": true,
+  "decision": "PROMOTE"
+}
+REJECTION_SCENARIO: {
+  "mae_improvement": 0.01,
+  "rmse_degradation": -0.015384615384615385,
+  "mae_pass": false,
+  "rmse_pass": true,
+  "approved": false,
+  "decision": "REJECT"
+}
+PROMOTION_POLICY_INTEGRATION: SUCCESS
+DATABASE_AFTER: {"raw_batches": 1, "clean_records": 73784, "training_history": 2, "validation_reports": 2, "dataset_lineage": 9}
+DATABASE_UNCHANGED: OK
+PRODUCTION_MODEL_UNCHANGED: OK
+INCREMENTAL_PIPELINE_VALIDATION: SUCCESS

@@ -1,0 +1,125 @@
+                               List of relations
+       Schema       |           Name           |    Type     |      Owner      
+--------------------+--------------------------+-------------+-----------------
+ audit              | model_datasets           | table       | proyecto3_owner
+ audit              | training_history         | table       | proyecto3_owner
+ audit              | validation_reports       | table       | proyecto3_owner
+ clean_data         | properties               | table       | proyecto3_owner
+ information_schema | sql_features             | table       | mlops
+ information_schema | sql_implementation_info  | table       | mlops
+ information_schema | sql_parts                | table       | mlops
+ information_schema | sql_sizing               | table       | mlops
+ pg_catalog         | pg_aggregate             | table       | mlops
+ pg_catalog         | pg_am                    | table       | mlops
+ pg_catalog         | pg_amop                  | table       | mlops
+ pg_catalog         | pg_amproc                | table       | mlops
+ pg_catalog         | pg_attrdef               | table       | mlops
+ pg_catalog         | pg_attribute             | table       | mlops
+ pg_catalog         | pg_auth_members          | table       | mlops
+ pg_catalog         | pg_authid                | table       | mlops
+ pg_catalog         | pg_cast                  | table       | mlops
+ pg_catalog         | pg_class                 | table       | mlops
+ pg_catalog         | pg_collation             | table       | mlops
+ pg_catalog         | pg_constraint            | table       | mlops
+ pg_catalog         | pg_conversion            | table       | mlops
+ pg_catalog         | pg_database              | table       | mlops
+ pg_catalog         | pg_db_role_setting       | table       | mlops
+ pg_catalog         | pg_default_acl           | table       | mlops
+ pg_catalog         | pg_depend                | table       | mlops
+ pg_catalog         | pg_description           | table       | mlops
+ pg_catalog         | pg_enum                  | table       | mlops
+ pg_catalog         | pg_event_trigger         | table       | mlops
+ pg_catalog         | pg_extension             | table       | mlops
+ pg_catalog         | pg_foreign_data_wrapper  | table       | mlops
+ pg_catalog         | pg_foreign_server        | table       | mlops
+ pg_catalog         | pg_foreign_table         | table       | mlops
+ pg_catalog         | pg_index                 | table       | mlops
+ pg_catalog         | pg_inherits              | table       | mlops
+ pg_catalog         | pg_init_privs            | table       | mlops
+ pg_catalog         | pg_language              | table       | mlops
+ pg_catalog         | pg_largeobject           | table       | mlops
+ pg_catalog         | pg_largeobject_metadata  | table       | mlops
+ pg_catalog         | pg_namespace             | table       | mlops
+ pg_catalog         | pg_opclass               | table       | mlops
+ pg_catalog         | pg_operator              | table       | mlops
+ pg_catalog         | pg_opfamily              | table       | mlops
+ pg_catalog         | pg_parameter_acl         | table       | mlops
+ pg_catalog         | pg_partitioned_table     | table       | mlops
+ pg_catalog         | pg_policy                | table       | mlops
+ pg_catalog         | pg_proc                  | table       | mlops
+ pg_catalog         | pg_publication           | table       | mlops
+ pg_catalog         | pg_publication_namespace | table       | mlops
+ pg_catalog         | pg_publication_rel       | table       | mlops
+ pg_catalog         | pg_range                 | table       | mlops
+ pg_catalog         | pg_replication_origin    | table       | mlops
+ pg_catalog         | pg_rewrite               | table       | mlops
+ pg_catalog         | pg_seclabel              | table       | mlops
+ pg_catalog         | pg_sequence              | table       | mlops
+ pg_catalog         | pg_shdepend              | table       | mlops
+ pg_catalog         | pg_shdescription         | table       | mlops
+ pg_catalog         | pg_shseclabel            | table       | mlops
+ pg_catalog         | pg_statistic             | table       | mlops
+ pg_catalog         | pg_statistic_ext         | table       | mlops
+ pg_catalog         | pg_statistic_ext_data    | table       | mlops
+ pg_catalog         | pg_subscription          | table       | mlops
+ pg_catalog         | pg_subscription_rel      | table       | mlops
+ pg_catalog         | pg_tablespace            | table       | mlops
+ pg_catalog         | pg_transform             | table       | mlops
+ pg_catalog         | pg_trigger               | table       | mlops
+ pg_catalog         | pg_ts_config             | table       | mlops
+ pg_catalog         | pg_ts_config_map         | table       | mlops
+ pg_catalog         | pg_ts_dict               | table       | mlops
+ pg_catalog         | pg_ts_parser             | table       | mlops
+ pg_catalog         | pg_ts_template           | table       | mlops
+ pg_catalog         | pg_type                  | table       | mlops
+ pg_catalog         | pg_user_mapping          | table       | mlops
+ pg_toast           | pg_toast_1213            | TOAST table | mlops
+ pg_toast           | pg_toast_1247            | TOAST table | mlops
+ pg_toast           | pg_toast_1255            | TOAST table | mlops
+ pg_toast           | pg_toast_1260            | TOAST table | mlops
+ pg_toast           | pg_toast_1262            | TOAST table | mlops
+ pg_toast           | pg_toast_13460           | TOAST table | mlops
+ pg_toast           | pg_toast_13465           | TOAST table | mlops
+ pg_toast           | pg_toast_13470           | TOAST table | mlops
+ pg_toast           | pg_toast_13475           | TOAST table | mlops
+ pg_toast           | pg_toast_1417            | TOAST table | mlops
+ pg_toast           | pg_toast_1418            | TOAST table | mlops
+ pg_toast           | pg_toast_2328            | TOAST table | mlops
+ pg_toast           | pg_toast_2396            | TOAST table | mlops
+ pg_toast           | pg_toast_24628           | TOAST table | proyecto3_owner
+ pg_toast           | pg_toast_24643           | TOAST table | proyecto3_owner
+ pg_toast           | pg_toast_24653           | TOAST table | proyecto3_owner
+ pg_toast           | pg_toast_24670           | TOAST table | proyecto3_owner
+ pg_toast           | pg_toast_24684           | TOAST table | proyecto3_owner
+ pg_toast           | pg_toast_24704           | TOAST table | proyecto3_owner
+ pg_toast           | pg_toast_2600            | TOAST table | mlops
+ pg_toast           | pg_toast_2604            | TOAST table | mlops
+ pg_toast           | pg_toast_2606            | TOAST table | mlops
+ pg_toast           | pg_toast_2609            | TOAST table | mlops
+ pg_toast           | pg_toast_2612            | TOAST table | mlops
+ pg_toast           | pg_toast_2615            | TOAST table | mlops
+ pg_toast           | pg_toast_2618            | TOAST table | mlops
+ pg_toast           | pg_toast_2619            | TOAST table | mlops
+ pg_toast           | pg_toast_2620            | TOAST table | mlops
+ pg_toast           | pg_toast_2964            | TOAST table | mlops
+ pg_toast           | pg_toast_3079            | TOAST table | mlops
+ pg_toast           | pg_toast_3118            | TOAST table | mlops
+ pg_toast           | pg_toast_3256            | TOAST table | mlops
+ pg_toast           | pg_toast_3350            | TOAST table | mlops
+ pg_toast           | pg_toast_3381            | TOAST table | mlops
+ pg_toast           | pg_toast_3394            | TOAST table | mlops
+ pg_toast           | pg_toast_3429            | TOAST table | mlops
+ pg_toast           | pg_toast_3456            | TOAST table | mlops
+ pg_toast           | pg_toast_3466            | TOAST table | mlops
+ pg_toast           | pg_toast_3592            | TOAST table | mlops
+ pg_toast           | pg_toast_3596            | TOAST table | mlops
+ pg_toast           | pg_toast_3600            | TOAST table | mlops
+ pg_toast           | pg_toast_6000            | TOAST table | mlops
+ pg_toast           | pg_toast_6100            | TOAST table | mlops
+ pg_toast           | pg_toast_6106            | TOAST table | mlops
+ pg_toast           | pg_toast_6243            | TOAST table | mlops
+ pg_toast           | pg_toast_826             | TOAST table | mlops
+ raw_data           | batches                  | table       | proyecto3_owner
+ raw_data           | inference_events         | table       | proyecto3_owner
+(120 rows)
+

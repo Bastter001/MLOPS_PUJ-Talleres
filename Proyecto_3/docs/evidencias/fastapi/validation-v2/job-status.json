@@ -1,0 +1,197 @@
+{
+    "apiVersion": "batch/v1",
+    "kind": "Job",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"batch/v1\",\"kind\":\"Job\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"fastapi-validation\",\"group\":\"8\",\"project\":\"proyecto3\"},\"name\":\"proyecto3-fastapi-validation-v2\",\"namespace\":\"mlops\"},\"spec\":{\"activeDeadlineSeconds\":600,\"backoffLimit\":0,\"template\":{\"metadata\":{\"labels\":{\"app\":\"fastapi-validation\",\"group\":\"8\",\"project\":\"proyecto3\"}},\"spec\":{\"automountServiceAccountToken\":false,\"containers\":[{\"command\":[\"python\",\"/validation/validate_v2.py\"],\"env\":[{\"name\":\"MLFLOW_TRACKING_URI\",\"value\":\"http://mlflow:5000\"},{\"name\":\"REGISTERED_MODEL_NAME\",\"value\":\"proyecto3-real-estate-price\"},{\"name\":\"MODEL_ALIAS\",\"value\":\"champion\"},{\"name\":\"PROYECTO3_DB_HOST\",\"value\":\"postgres\"},{\"name\":\"PROYECTO3_DB_NAME\",\"value\":\"proyecto3_data\"},{\"name\":\"PROYECTO3_DB_USER\",\"value\":\"proyecto3_inference\"},{\"name\":\"PROYECTO3_DB_PASSWORD\",\"valueFrom\":{\"secretKeyRef\":{\"key\":\"INFERENCE_PASSWORD\",\"name\":\"proyecto3-db-credentials\"}}},{\"name\":\"MAX_CONCURRENT_INFERENCES\",\"value\":\"4\"},{\"name\":\"INFERENCE_QUEUE_TIMEOUT\",\"value\":\"1.0\"},{\"name\":\"DB_POOL_MIN\",\"value\":\"2\"},{\"name\":\"DB_POOL_MAX\",\"value\":\"10\"},{\"name\":\"DB_POOL_WAIT_SECONDS\",\"value\":\"2.0\"},{\"name\":\"MODEL_INFERENCE_N_JOBS\",\"value\":\"1\"}],\"image\":\"bastter/mlops-fastapi@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690\",\"imagePullPolicy\":\"IfNotPresent\",\"name\":\"validation\",\"resources\":{\"limits\":{\"cpu\":\"750m\",\"ephemeral-storage\":\"2Gi\",\"memory\":\"1Gi\"},\"requests\":{\"cpu\":\"100m\",\"ephemeral-storage\":\"256Mi\",\"memory\":\"256Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]}},\"volumeMounts\":[{\"mountPath\":\"/validation\",\"name\":\"validation-script\",\"readOnly\":true}]}],\"restartPolicy\":\"Never\",\"securityContext\":{\"runAsGroup\":10001,\"runAsNonRoot\":true,\"runAsUser\":10001,\"seccompProfile\":{\"type\":\"RuntimeDefault\"}},\"volumes\":[{\"configMap\":{\"name\":\"fastapi-validation-v2-script-4tdt8t76h4\"},\"name\":\"validation-script\"}]}}}}\n"
+        },
+        "creationTimestamp": "2026-11-29T15:27:34Z",
+        "generation": 1,
+        "labels": {
+            "app": "fastapi-validation",
+            "group": "8",
+            "project": "proyecto3"
+        },
+        "name": "proyecto3-fastapi-validation-v2",
+        "namespace": "mlops",
+        "resourceVersion": "3236992",
+        "uid": "2f7b633e-0627-423c-9d5e-c4084067ea38"
+    },
+    "spec": {
+        "activeDeadlineSeconds": 600,
+        "backoffLimit": 0,
+        "completionMode": "NonIndexed",
+        "completions": 1,
+        "manualSelector": false,
+        "parallelism": 1,
+        "podReplacementPolicy": "TerminatingOrFailed",
+        "selector": {
+            "matchLabels": {
+                "batch.kubernetes.io/controller-uid": "2f7b633e-0627-423c-9d5e-c4084067ea38"
+            }
+        },
+        "suspend": false,
+        "template": {
+            "metadata": {
+                "labels": {
+                    "app": "fastapi-validation",
+                    "batch.kubernetes.io/controller-uid": "2f7b633e-0627-423c-9d5e-c4084067ea38",
+                    "batch.kubernetes.io/job-name": "proyecto3-fastapi-validation-v2",
+                    "controller-uid": "2f7b633e-0627-423c-9d5e-c4084067ea38",
+                    "group": "8",
+                    "job-name": "proyecto3-fastapi-validation-v2",
+                    "project": "proyecto3"
+                }
+            },
+            "spec": {
+                "automountServiceAccountToken": false,
+                "containers": [
+                    {
+                        "command": [
+                            "python",
+                            "/validation/validate_v2.py"
+                        ],
+                        "env": [
+                            {
+                                "name": "MLFLOW_TRACKING_URI",
+                                "value": "http://mlflow:5000"
+                            },
+                            {
+                                "name": "REGISTERED_MODEL_NAME",
+                                "value": "proyecto3-real-estate-price"
+                            },
+                            {
+                                "name": "MODEL_ALIAS",
+                                "value": "champion"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_HOST",
+                                "value": "postgres"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_NAME",
+                                "value": "proyecto3_data"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_USER",
+                                "value": "proyecto3_inference"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_PASSWORD",
+                                "valueFrom": {
+                                    "secretKeyRef": {
+                                        "key": "INFERENCE_PASSWORD",
+                                        "name": "proyecto3-db-credentials"
+                                    }
+                                }
+                            },
+                            {
+                                "name": "MAX_CONCURRENT_INFERENCES",
+                                "value": "4"
+                            },
+                            {
+                                "name": "INFERENCE_QUEUE_TIMEOUT",
+                                "value": "1.0"
+                            },
+                            {
+                                "name": "DB_POOL_MIN",
+                                "value": "2"
+                            },
+                            {
+                                "name": "DB_POOL_MAX",
+                                "value": "10"
+                            },
+                            {
+                                "name": "DB_POOL_WAIT_SECONDS",
+                                "value": "2.0"
+                            },
+                            {
+                                "name": "MODEL_INFERENCE_N_JOBS",
+                                "value": "1"
+                            }
+                        ],
+                        "image": "bastter/mlops-fastapi@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "validation",
+                        "resources": {
+                            "limits": {
+                                "cpu": "750m",
+                                "ephemeral-storage": "2Gi",
+                                "memory": "1Gi"
+                            },
+                            "requests": {
+                                "cpu": "100m",
+                                "ephemeral-storage": "256Mi",
+                                "memory": "256Mi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/validation",
+                                "name": "validation-script",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {
+                    "runAsGroup": 10001,
+                    "runAsNonRoot": true,
+                    "runAsUser": 10001,
+                    "seccompProfile": {
+                        "type": "RuntimeDefault"
+                    }
+                },
+                "terminationGracePeriodSeconds": 30,
+                "volumes": [
+                    {
+                        "configMap": {
+                            "defaultMode": 420,
+                            "name": "fastapi-validation-v2-script-4tdt8t76h4"
+                        },
+                        "name": "validation-script"
+                    }
+                ]
+            }
+        }
+    },
+    "status": {
+        "completionTime": "2026-11-29T15:29:15Z",
+        "conditions": [
+            {
+                "lastProbeTime": "2026-11-29T15:29:15Z",
+                "lastTransitionTime": "2026-11-29T15:29:15Z",
+                "message": "Reached expected number of succeeded pods",
+                "reason": "CompletionsReached",
+                "status": "True",
+                "type": "SuccessCriteriaMet"
+            },
+            {
+                "lastProbeTime": "2026-11-29T15:29:15Z",
+                "lastTransitionTime": "2026-11-29T15:29:15Z",
+                "message": "Reached expected number of succeeded pods",
+                "reason": "CompletionsReached",
+                "status": "True",
+                "type": "Complete"
+            }
+        ],
+        "ready": 0,
+        "startTime": "2026-11-29T15:27:34Z",
+        "succeeded": 1,
+        "terminating": 0,
+        "uncountedTerminatedPods": {}
+    }
+}

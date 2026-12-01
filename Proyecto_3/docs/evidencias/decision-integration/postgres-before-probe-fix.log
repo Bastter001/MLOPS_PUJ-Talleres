@@ -1,0 +1,149 @@
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.utf8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /var/lib/postgresql/data ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting default time zone ... Etc/UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+syncing data to disk ... ok
+
+
+Success. You can now start the database server using:
+
+    pg_ctl -D /var/lib/postgresql/data -l logfile start
+
+waiting for server to start....2026-11-30 20:14:04.550 UTC [55] LOG:  starting PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-11-30 20:14:04.555 UTC [55] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-11-30 20:14:04.640 UTC [58] LOG:  database system was shut down at 2026-11-30 20:14:02 UTC
+2026-11-30 20:14:04.657 UTC [55] LOG:  database system is ready to accept connections
+ done
+server started
+CREATE DATABASE
+
+
+/usr/local/bin/docker-entrypoint.sh: sourcing /docker-entrypoint-initdb.d/01-roles.sh
+CREATE ROLE
+CREATE ROLE
+CREATE ROLE
+CREATE ROLE
+GRANT
+GRANT
+
+/usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/02-schema.sql
+BEGIN
+SET
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+GRANT
+RESET
+COMMIT
+
+
+/usr/local/bin/docker-entrypoint.sh: running /docker-entrypoint-initdb.d/03-group-8.sql
+BEGIN
+SET
+ALTER TABLE
+RESET
+COMMIT
+ column_name  | column_default 
+--------------+----------------
+ source_group | 8
+(1 row)
+
+
+
+2026-11-30 20:14:06.403 UTC [55] LOG:  received fast shutdown request
+waiting for server to shut down....2026-11-30 20:14:06.405 UTC [55] LOG:  aborting any active transactions
+2026-11-30 20:14:06.408 UTC [55] LOG:  background worker "logical replication launcher" (PID 61) exited with exit code 1
+2026-11-30 20:14:06.423 UTC [56] LOG:  shutting down
+2026-11-30 20:14:06.427 UTC [56] LOG:  checkpoint starting: shutdown immediate
+2026-11-30 20:14:06.637 UTC [56] LOG:  checkpoint complete: wrote 957 buffers (5.8%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.058 s, sync=0.094 s, total=0.214 s; sync files=344, longest=0.038 s, average=0.001 s; distance=4480 kB, estimate=4480 kB; lsn=0/1952B88, redo lsn=0/1952B88
+2026-11-30 20:14:06.665 UTC [55] LOG:  database system is shut down
+ done
+server stopped
+
+PostgreSQL init process complete; ready for start up.
+
+2026-11-30 20:14:06.858 UTC [1] LOG:  starting PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-11-30 20:14:06.863 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-11-30 20:14:06.863 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-11-30 20:14:06.886 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-11-30 20:14:06.933 UTC [84] LOG:  database system was shut down at 2026-11-30 20:14:06 UTC
+2026-11-30 20:14:06.983 UTC [1] LOG:  database system is ready to accept connections
+2026-11-30 20:14:15.477 UTC [107] FATAL:  role "root" does not exist
+2026-11-30 20:14:25.594 UTC [129] FATAL:  role "root" does not exist
+2026-11-30 20:14:35.654 UTC [157] FATAL:  role "root" does not exist
+2026-11-30 20:14:45.465 UTC [172] FATAL:  role "root" does not exist
+2026-11-30 20:14:55.474 UTC [197] FATAL:  role "root" does not exist
+2026-11-30 20:15:05.670 UTC [226] FATAL:  role "root" does not exist
+2026-11-30 20:15:15.470 UTC [243] FATAL:  role "root" does not exist
+2026-11-30 20:15:25.761 UTC [271] FATAL:  role "root" does not exist
+2026-11-30 20:15:35.815 UTC [292] FATAL:  role "root" does not exist
+2026-11-30 20:15:45.497 UTC [308] FATAL:  role "root" does not exist
+2026-11-30 20:15:55.473 UTC [330] FATAL:  role "root" does not exist
+2026-11-30 20:16:05.468 UTC [353] FATAL:  role "root" does not exist
+2026-11-30 20:16:15.464 UTC [375] FATAL:  role "root" does not exist
+2026-11-30 20:16:25.524 UTC [395] FATAL:  role "root" does not exist
+2026-11-30 20:16:35.481 UTC [414] FATAL:  role "root" does not exist
+2026-11-30 20:16:45.472 UTC [434] FATAL:  role "root" does not exist
+2026-11-30 20:16:55.467 UTC [457] FATAL:  role "root" does not exist
+2026-11-30 20:17:05.469 UTC [478] FATAL:  role "root" does not exist
+2026-11-30 20:17:15.474 UTC [500] FATAL:  role "root" does not exist
+2026-11-30 20:17:25.482 UTC [521] FATAL:  role "root" does not exist
+2026-11-30 20:17:35.533 UTC [544] FATAL:  role "root" does not exist
+2026-11-30 20:17:45.558 UTC [564] FATAL:  role "root" does not exist
+2026-11-30 20:17:55.510 UTC [586] FATAL:  role "root" does not exist
+2026-11-30 20:18:05.477 UTC [607] FATAL:  role "root" does not exist
+2026-11-30 20:18:15.468 UTC [630] FATAL:  role "root" does not exist
+2026-11-30 20:18:25.480 UTC [652] FATAL:  role "root" does not exist
+2026-11-30 20:18:35.728 UTC [682] FATAL:  role "root" does not exist
+2026-11-30 20:18:45.467 UTC [697] FATAL:  role "root" does not exist
+2026-11-30 20:18:55.468 UTC [720] FATAL:  role "root" does not exist
+2026-11-30 20:19:05.526 UTC [742] FATAL:  role "root" does not exist
+2026-11-30 20:19:07.033 UTC [82] LOG:  checkpoint starting: time
+2026-11-30 20:19:11.171 UTC [82] LOG:  checkpoint complete: wrote 44 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.121 s, sync=0.004 s, total=4.138 s; sync files=13, longest=0.003 s, average=0.001 s; distance=202 kB, estimate=202 kB; lsn=0/1985718, redo lsn=0/19856E0
+2026-11-30 20:19:15.471 UTC [764] FATAL:  role "root" does not exist
+2026-11-30 20:19:25.462 UTC [785] FATAL:  role "root" does not exist
+2026-11-30 20:19:35.627 UTC [812] FATAL:  role "root" does not exist
+2026-11-30 20:19:45.532 UTC [828] FATAL:  role "root" does not exist
+2026-11-30 20:19:55.475 UTC [850] FATAL:  role "root" does not exist
+2026-11-30 20:20:05.522 UTC [871] FATAL:  role "root" does not exist
+2026-11-30 20:20:15.477 UTC [894] FATAL:  role "root" does not exist
+2026-11-30 20:20:25.524 UTC [915] FATAL:  role "root" does not exist
+2026-11-30 20:20:35.541 UTC [944] FATAL:  role "root" does not exist

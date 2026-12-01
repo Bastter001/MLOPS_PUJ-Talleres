@@ -1,0 +1,360 @@
+===== USER =====
+uid=10001(mlflow) gid=10001(mlflow) groups=10001(mlflow)
+===== DEPENDENCIES =====
+No broken requirements found.
+===== REGRESSION TESTS =====
+test_boto3_version (test_dependencies.DependencyTests.test_boto3_version) ... ok
+test_botocore_version (test_dependencies.DependencyTests.test_botocore_version) ... ok
+test_mlflow_client (test_dependencies.DependencyTests.test_mlflow_client) ... ok
+test_mlflow_version (test_dependencies.DependencyTests.test_mlflow_version) ... ok
+test_postgres_connection_interface (test_dependencies.DependencyTests.test_postgres_connection_interface) ... ok
+test_postgres_driver (test_dependencies.DependencyTests.test_postgres_driver) ... ok
+test_python_version (test_dependencies.DependencyTests.test_python_version) ... ok
+test_sqlalchemy_version (test_dependencies.DependencyTests.test_sqlalchemy_version) ... ok
+test_champion_alias (test_registry.RegistryTests.test_champion_alias) ... 2026/12/01 15:03:00 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:00 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:00 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:00 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+2026-12-01 15:03:01 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+2026-12-01 15:03:01 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+2026-12-01 15:03:01 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+2026-12-01 15:03:01 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026/12/01 15:03:02 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:02 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+ok
+test_model_version (test_registry.RegistryTests.test_model_version) ... 2026/12/01 15:03:02 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:02 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+2026-12-01 15:03:02 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+2026-12-01 15:03:02 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+2026-12-01 15:03:02 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+2026-12-01 15:03:02 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026/12/01 15:03:03 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:03 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+ok
+test_registered_model (test_registry.RegistryTests.test_registered_model) ... 2026/12/01 15:03:03 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:03 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+2026-12-01 15:03:03 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+2026-12-01 15:03:03 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+2026-12-01 15:03:03 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+2026-12-01 15:03:03 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026/12/01 15:03:04 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:04 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+ok
+test_rejected_candidate_preserves_alias (test_registry.RegistryTests.test_rejected_candidate_preserves_alias) ... 2026/12/01 15:03:04 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:04 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+2026-12-01 15:03:04 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+2026-12-01 15:03:04 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+2026-12-01 15:03:04 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+2026-12-01 15:03:04 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026/12/01 15:03:05 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:05 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:05 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.270s
+
+OK
+===== SERVER INTEGRATION =====
+ENVIRONMENT_VALIDATION: SUCCESS
+2026/12/01 15:03:15 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:15 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade  -> 451aebb31d03, add metric step
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 451aebb31d03 -> 90e64c465722, migrate user column to tags
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 90e64c465722 -> 181f10493468, allow nulls for metric values
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 181f10493468 -> df50e92ffc5e, Add Experiment Tags Table
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade df50e92ffc5e -> 7ac759974ad8, Update run tags with larger limit
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 7ac759974ad8 -> 89d4b8295536, create latest metrics table
+2026-12-01 15:03:15 INFO  [89d4b8295536_create_latest_metrics_table_py] Migration complete!
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 89d4b8295536 -> 2b4d017a5e9b, add model registry tables to db
+2026-12-01 15:03:15 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Adding registered_models and model_versions tables to database.
+2026-12-01 15:03:15 INFO  [2b4d017a5e9b_add_model_registry_tables_to_db_py] Migration complete!
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 2b4d017a5e9b -> cfd24bdc0731, Update run status constraint with killed
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade cfd24bdc0731 -> 0a8213491aaa, drop_duplicate_killed_constraint
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 0a8213491aaa -> 728d730b5ebd, add registered model tags table
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 728d730b5ebd -> 27a6a02d2cf1, add model version tags table
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 27a6a02d2cf1 -> 84291f40a231, add run_link to model_version
+2026-12-01 15:03:15 INFO  [alembic.runtime.migration] Running upgrade 84291f40a231 -> a8c4a736bde6, allow nulls for run_id
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade a8c4a736bde6 -> 39d1c3be5f05, add_is_nan_constraint_for_metrics_tables_if_necessary
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 39d1c3be5f05 -> c48cb773bb87, reset_default_value_for_is_nan_in_metrics_table_for_mysql
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade c48cb773bb87 -> bd07f7e963c5, create index on run_uuid
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade bd07f7e963c5 -> 0c779009ac13, add deleted_time field to runs table
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 0c779009ac13 -> cc1f77228345, change param value length to 500
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade cc1f77228345 -> 97727af70f4d, Add creation_time and last_update_time to experiments table
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 97727af70f4d -> 3500859a5d39, Add Model Aliases table
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 3500859a5d39 -> 7f2a7d5fae7d, add datasets inputs input_tags tables
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 7f2a7d5fae7d -> 2d6e25af4d3e, increase max param val length from 500 to 8000
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 2d6e25af4d3e -> acf3f17fdcc7, add storage location field to model versions
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade acf3f17fdcc7 -> 867495a8f9d4, add trace tables
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 867495a8f9d4 -> 5b0e9adcef9c, add cascade deletion to trace tables foreign keys
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 5b0e9adcef9c -> 4465047574b1, increase max dataset schema size
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 4465047574b1 -> f5a4f2784254, increase run tag value limit to 8000
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade f5a4f2784254 -> 0584bdc529eb, add cascading deletion to datasets from experiments
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 0584bdc529eb -> 400f98739977, add logged model tables
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 400f98739977 -> 6953534de441, add step to inputs table
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 6953534de441 -> bda7b8c39065, increase_model_version_tag_value_limit
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade bda7b8c39065 -> cbc13b556ace, add V3 trace schema columns
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade cbc13b556ace -> 770bee3ae1dd, add assessments table
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 770bee3ae1dd -> a1b2c3d4e5f6, add spans table
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade a1b2c3d4e5f6 -> de4033877273, create entity_associations table
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade de4033877273 -> 1a0cddfcaa16, Add webhooks and webhook_events tables
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 1a0cddfcaa16 -> 534353b11cbc, add scorer tables
+2026-12-01 15:03:16 INFO  [alembic.runtime.migration] Running upgrade 534353b11cbc -> 71994744cf8e, add evaluation datasets
+2026-12-01 15:03:17 INFO  [alembic.runtime.migration] Running upgrade 71994744cf8e -> 3da73c924c2f, add outputs to dataset record
+2026-12-01 15:03:17 INFO  [alembic.runtime.migration] Running upgrade 3da73c924c2f -> bf29a5ff90ea, add jobs table
+2026-12-01 15:03:17 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:17 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026/12/01 15:03:17 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:17 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:17 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:17 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+[MLflow] Security middleware enabled. Allowed hosts: localhost, localhost:5000, 127.0.0.1, and 1 more.
+/usr/local/lib/python3.11/site-packages/fastapi/middleware/wsgi.py:1: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import (
+INFO:     Started server process [19]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:5000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:48832 - "GET /health HTTP/1.1" 200 OK
+2026/12/01 15:03:22 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:22 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:22 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:22 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+2026-12-01 15:03:22 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:22 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/experiments/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/runs/log-parameter HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/runs/log-metric HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/runs/get?run_uuid=2575dd19485f47808711d376a4878547&run_id=2575dd19485f47808711d376a4878547 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/runs/get?run_uuid=2575dd19485f47808711d376a4878547&run_id=2575dd19485f47808711d376a4878547 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/runs/get?run_uuid=2575dd19485f47808711d376a4878547&run_id=2575dd19485f47808711d376a4878547 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "PUT /api/2.0/mlflow-artifacts/artifacts/1/2575dd19485f47808711d376a4878547/artifacts/validation.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/runs/get?run_uuid=2575dd19485f47808711d376a4878547&run_id=2575dd19485f47808711d376a4878547 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow-artifacts/artifacts?path=1%2F2575dd19485f47808711d376a4878547%2Fartifacts%2Fvalidation.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow-artifacts/artifacts/1/2575dd19485f47808711d376a4878547/artifacts/validation.txt HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/runs/get?run_uuid=2575dd19485f47808711d376a4878547&run_id=2575dd19485f47808711d376a4878547 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/logged-models/search HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/runs/get?run_uuid=2575dd19485f47808711d376a4878547&run_id=2575dd19485f47808711d376a4878547 HTTP/1.1" 200 OK
+🏃 View run zealous-mink-66 at: http://127.0.0.1:5000/#/experiments/1/runs/2575dd19485f47808711d376a4878547
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/1
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/runs/get?run_uuid=2575dd19485f47808711d376a4878547&run_id=2575dd19485f47808711d376a4878547 HTTP/1.1" 200 OK
+2026/12/01 15:03:23 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:03:23 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:03:23 INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+2026-12-01 15:03:23 INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/registered-models/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/runs/get?run_uuid=2575dd19485f47808711d376a4878547&run_id=2575dd19485f47808711d376a4878547 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/model-versions/create HTTP/1.1" 200 OK
+2026/12/01 15:03:23 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: mlflow-image-validation-model, version 1
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/registered-models/get?name=mlflow-image-validation-model HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "POST /api/2.0/mlflow/registered-models/alias HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48836 - "GET /api/2.0/mlflow/registered-models/alias?name=mlflow-image-validation-model&alias=champion HTTP/1.1" 200 OK
+===== VALIDATION RESULTS =====
+{
+  "checks": {
+    "non_root_user": true,
+    "mlflow_version": true,
+    "git_commit": true,
+    "production_postgres_blocked": true,
+    "production_mlflow_blocked": true,
+    "production_minio_blocked": true,
+    "production_data_api_blocked": true,
+    "http_health": true,
+    "experiment_created": true,
+    "parameter_logged": true,
+    "metric_logged": true,
+    "artifact_integrity": true,
+    "run_finished": true,
+    "model_version_created": true,
+    "champion_alias": true
+  },
+  "checks_passed": 15,
+  "mlflow_version": "3.5.1",
+  "git_commit": "acafd2c92f8c91746d2eb0428099f5e74c41bf70",
+  "artifact_sha256": "52fcd7261ad7fd92fb4219bd2c2e9d993fd6bbc828bec218262b02a5741fdcea",
+  "run_id": "2575dd19485f47808711d376a4878547",
+  "environment": "ISOLATED_VALIDATION",
+  "integration_confirmed": true
+}
+MLFLOW_SERVER_INTEGRATION: SUCCESS

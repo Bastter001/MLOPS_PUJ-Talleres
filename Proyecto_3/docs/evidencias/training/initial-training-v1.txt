@@ -1,0 +1,316 @@
+===== UNIT TESTS =====
+test_duplicate_record (test_quality.QualityTests.test_duplicate_record) ... ok
+test_identifier (test_quality.QualityTests.test_identifier) ... ok
+test_infinite_number (test_quality.QualityTests.test_infinite_number) ... ok
+test_invalid_date (test_quality.QualityTests.test_invalid_date) ... ok
+test_invalid_identifier (test_quality.QualityTests.test_invalid_identifier) ... ok
+test_invalid_price (test_quality.QualityTests.test_invalid_price) ... ok
+test_missing_predictor (test_quality.QualityTests.test_missing_predictor) ... ok
+test_negative_number (test_quality.QualityTests.test_negative_number) ... ok
+test_normalized_duplicates (test_quality.QualityTests.test_normalized_duplicates) ... ok
+test_schema_error (test_quality.QualityTests.test_schema_error) ... ok
+test_valid_record (test_quality.QualityTests.test_valid_record) ... ok
+test_dummy (test_training.TrainingTests.test_dummy) ... ok
+test_metrics (test_training.TrainingTests.test_metrics) ... ok
+test_partitions (test_training.TrainingTests.test_partitions) ... ok
+test_random_forest (test_training.TrainingTests.test_random_forest) ... ok
+test_reproducibility (test_training.TrainingTests.test_reproducibility) ... ok
+test_unknown_categories (test_training.TrainingTests.test_unknown_categories) ... ok
+test_empty_batch (test_validation.SchemaTests.test_empty_batch) ... ok
+test_invalid_json (test_validation.SchemaTests.test_invalid_json) ... ok
+test_json_list (test_validation.SchemaTests.test_json_list) ... ok
+test_json_wrapper (test_validation.SchemaTests.test_json_wrapper) ... ok
+test_missing_price (test_validation.SchemaTests.test_missing_price) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.202s
+
+OK
+===== INITIAL TRAINING =====
+IMAGE_METADATA: OK
+POLICY_VERSION: 1.0
+CLEAN_RECORDS: 73784
+QUALITY_GATE: PASS
+INITIAL_MODEL_REQUIRED: TRUE
+TRAINING_DATASET_HASH: 892849a0600b072d3da95e8a8263d339bfc1715d438d45ab68576ea41b306977
+===== TRAINING START =====
+===== DATASET PARTITIONS =====
+{
+  "TRAIN": {
+    "records": 51648,
+    "dataset_hash": "a909fea2336f1c5f04aea74e1790a6f22bb4928b584ffb51811c1be3015279bb",
+    "batch_ids": [
+      "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9"
+    ]
+  },
+  "VALIDATION": {
+    "records": 11068,
+    "dataset_hash": "d094cfed466c0d7dabea6cf4818eb3bfb925b7faa1b846a7be2f936f88e9ee9b",
+    "batch_ids": [
+      "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9"
+    ]
+  },
+  "TEST": {
+    "records": 11068,
+    "dataset_hash": "98d763bb6990e2ea05ae61832c9117cacd2119304ff72f5a7ca9a96efa689fe5",
+    "batch_ids": [
+      "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9"
+    ]
+  }
+}
+2026/11/28 22:27:08 INFO mlflow.tracking.fluent: Experiment with name 'proyecto3-real-estate' does not exist. Creating a new experiment.
+TRAINING_MODEL: dummy
+{
+  "name": "dummy",
+  "run_id": "38a0b6cf773b4cd78a6c251968116094",
+  "model_uri": "models:/m-194603fcac92466293e7e5a9e50ad2fb",
+  "features": [
+    "bed",
+    "bath",
+    "acre_lot",
+    "house_size",
+    "state"
+  ],
+  "training_duration_seconds": 0.3114915592595935,
+  "metrics": {
+    "train": {
+      "mae": 52321.73696948575,
+      "rmse": 66884.09104428052,
+      "r2": -0.05767030365658732,
+      "mape": 111.74554700991459
+    },
+    "validation": {
+      "mae": 52404.241235995665,
+      "rmse": 66847.37503309417,
+      "r2": -0.05750530676210741,
+      "mape": 127.6348292566421
+    },
+    "test": {
+      "mae": 51686.64176002891,
+      "rmse": 66034.26620505084,
+      "r2": -0.052321108541510286,
+      "mape": 85.2078298343877
+    }
+  }
+}
+🏃 View run dummy at: http://mlflow:5000/#/experiments/5/runs/38a0b6cf773b4cd78a6c251968116094
+🧪 View experiment at: http://mlflow:5000/#/experiments/5
+MODEL_TRAINING_COMPLETE: dummy
+TRAINING_MODEL: random_forest_a
+{
+  "name": "random_forest_a",
+  "run_id": "46038efe78584e868610e0e7e130d3c2",
+  "model_uri": "models:/m-509552721ec84580a14cfecb319f698c",
+  "features": [
+    "bed",
+    "bath",
+    "acre_lot",
+    "house_size",
+    "state"
+  ],
+  "training_duration_seconds": 19.950387198943645,
+  "metrics": {
+    "train": {
+      "mae": 41161.262692405646,
+      "rmse": 51916.936803919954,
+      "r2": 0.3627310292718995,
+      "mape": 91.06659668035552
+    },
+    "validation": {
+      "mae": 44816.50726003971,
+      "rmse": 56478.33724410276,
+      "r2": 0.2451204782648383,
+      "mape": 114.99985147871193
+    },
+    "test": {
+      "mae": 44639.82147139176,
+      "rmse": 56001.83495448419,
+      "r2": 0.2431425602699404,
+      "mape": 71.21411137166662
+    }
+  }
+}
+🏃 View run random_forest_a at: http://mlflow:5000/#/experiments/5/runs/46038efe78584e868610e0e7e130d3c2
+🧪 View experiment at: http://mlflow:5000/#/experiments/5
+MODEL_TRAINING_COMPLETE: random_forest_a
+TRAINING_MODEL: random_forest_b
+{
+  "name": "random_forest_b",
+  "run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+  "model_uri": "models:/m-a437cbaa0a6e4bdbaaebb1255d1aed44",
+  "features": [
+    "bed",
+    "bath",
+    "acre_lot",
+    "house_size",
+    "state",
+    "city",
+    "zip_code"
+  ],
+  "training_duration_seconds": 80.30725995684043,
+  "metrics": {
+    "train": {
+      "mae": 40952.13804178331,
+      "rmse": 51708.14592913275,
+      "r2": 0.36784644643421505,
+      "mape": 91.04833869382823
+    },
+    "validation": {
+      "mae": 44163.69177579315,
+      "rmse": 55759.74027503247,
+      "r2": 0.26420755588739564,
+      "mape": 116.11320707917969
+    },
+    "test": {
+      "mae": 44033.090681151916,
+      "rmse": 55320.30944973866,
+      "r2": 0.2614519237452637,
+      "mape": 68.5717670775336
+    }
+  }
+}
+🏃 View run random_forest_b at: http://mlflow:5000/#/experiments/5/runs/b6c6ebb084ad45568ef24b4909b62a96
+🧪 View experiment at: http://mlflow:5000/#/experiments/5
+MODEL_TRAINING_COMPLETE: random_forest_b
+🏃 View run random_forest_b at: http://mlflow:5000/#/experiments/5/runs/b6c6ebb084ad45568ef24b4909b62a96
+🧪 View experiment at: http://mlflow:5000/#/experiments/5
+===== INITIAL TRAINING REPORT =====
+{
+  "source_group": 8,
+  "records": 73784,
+  "dataset_hash": "892849a0600b072d3da95e8a8263d339bfc1715d438d45ab68576ea41b306977",
+  "partitions": {
+    "TRAIN": {
+      "records": 51648,
+      "dataset_hash": "a909fea2336f1c5f04aea74e1790a6f22bb4928b584ffb51811c1be3015279bb",
+      "batch_ids": [
+        "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9"
+      ]
+    },
+    "VALIDATION": {
+      "records": 11068,
+      "dataset_hash": "d094cfed466c0d7dabea6cf4818eb3bfb925b7faa1b846a7be2f936f88e9ee9b",
+      "batch_ids": [
+        "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9"
+      ]
+    },
+    "TEST": {
+      "records": 11068,
+      "dataset_hash": "98d763bb6990e2ea05ae61832c9117cacd2119304ff72f5a7ca9a96efa689fe5",
+      "batch_ids": [
+        "g8-1b2085416295b2ea09906ced28f95b16bf1add6e9e3cdfe27ceaa895dd8658a9"
+      ]
+    }
+  },
+  "models": {
+    "dummy": {
+      "name": "dummy",
+      "run_id": "38a0b6cf773b4cd78a6c251968116094",
+      "model_uri": "models:/m-194603fcac92466293e7e5a9e50ad2fb",
+      "features": [
+        "bed",
+        "bath",
+        "acre_lot",
+        "house_size",
+        "state"
+      ],
+      "training_duration_seconds": 0.3114915592595935,
+      "metrics": {
+        "train": {
+          "mae": 52321.73696948575,
+          "rmse": 66884.09104428052,
+          "r2": -0.05767030365658732,
+          "mape": 111.74554700991459
+        },
+        "validation": {
+          "mae": 52404.241235995665,
+          "rmse": 66847.37503309417,
+          "r2": -0.05750530676210741,
+          "mape": 127.6348292566421
+        },
+        "test": {
+          "mae": 51686.64176002891,
+          "rmse": 66034.26620505084,
+          "r2": -0.052321108541510286,
+          "mape": 85.2078298343877
+        }
+      }
+    },
+    "random_forest_a": {
+      "name": "random_forest_a",
+      "run_id": "46038efe78584e868610e0e7e130d3c2",
+      "model_uri": "models:/m-509552721ec84580a14cfecb319f698c",
+      "features": [
+        "bed",
+        "bath",
+        "acre_lot",
+        "house_size",
+        "state"
+      ],
+      "training_duration_seconds": 19.950387198943645,
+      "metrics": {
+        "train": {
+          "mae": 41161.262692405646,
+          "rmse": 51916.936803919954,
+          "r2": 0.3627310292718995,
+          "mape": 91.06659668035552
+        },
+        "validation": {
+          "mae": 44816.50726003971,
+          "rmse": 56478.33724410276,
+          "r2": 0.2451204782648383,
+          "mape": 114.99985147871193
+        },
+        "test": {
+          "mae": 44639.82147139176,
+          "rmse": 56001.83495448419,
+          "r2": 0.2431425602699404,
+          "mape": 71.21411137166662
+        }
+      }
+    },
+    "random_forest_b": {
+      "name": "random_forest_b",
+      "run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+      "model_uri": "models:/m-a437cbaa0a6e4bdbaaebb1255d1aed44",
+      "features": [
+        "bed",
+        "bath",
+        "acre_lot",
+        "house_size",
+        "state",
+        "city",
+        "zip_code"
+      ],
+      "training_duration_seconds": 80.30725995684043,
+      "metrics": {
+        "train": {
+          "mae": 40952.13804178331,
+          "rmse": 51708.14592913275,
+          "r2": 0.36784644643421505,
+          "mape": 91.04833869382823
+        },
+        "validation": {
+          "mae": 44163.69177579315,
+          "rmse": 55759.74027503247,
+          "r2": 0.26420755588739564,
+          "mape": 116.11320707917969
+        },
+        "test": {
+          "mae": 44033.090681151916,
+          "rmse": 55320.30944973866,
+          "r2": 0.2614519237452637,
+          "mape": 68.5717670775336
+        }
+      }
+    }
+  },
+  "candidate": "random_forest_b",
+  "candidate_run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+  "candidate_model_uri": "models:/m-a437cbaa0a6e4bdbaaebb1255d1aed44",
+  "mae_improvement": 0.15724966655069528,
+  "rmse_degradation": -0.1658649236798384,
+  "eligible_for_promotion": true,
+  "promotion_executed": false
+}
+INITIAL_TRAINING: SUCCESS

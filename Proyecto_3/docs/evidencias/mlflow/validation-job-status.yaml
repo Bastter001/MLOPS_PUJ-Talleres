@@ -1,0 +1,111 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  annotations:
+    argocd.argoproj.io/tracking-id: proyecto3-mlflow-validation:batch/Job:mlops-validation/proyecto3-mlflow-validation-v3
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"batch/v1","kind":"Job","metadata":{"annotations":{"argocd.argoproj.io/tracking-id":"proyecto3-mlflow-validation:batch/Job:mlops-validation/proyecto3-mlflow-validation-v3"},"labels":{"environment":"validation","group":"8","project":"proyecto3"},"name":"proyecto3-mlflow-validation-v3","namespace":"mlops-validation"},"spec":{"activeDeadlineSeconds":600,"backoffLimit":0,"template":{"metadata":{"labels":{"app":"mlflow-image-validation"}},"spec":{"automountServiceAccountToken":false,"containers":[{"args":["echo \"===== USER =====\"\nid\n\necho \"===== DEPENDENCIES =====\"\npython -m pip check\n\necho \"===== REGRESSION TESTS =====\"\npython -m unittest discover \\\n  -s /app/tests \\\n  -p 'test_*.py' -v\n\necho \"===== SERVER INTEGRATION =====\"\npython -u /validation/validate_server.py\n"],"command":["bash","-ec"],"env":[{"name":"OMP_NUM_THREADS","value":"1"},{"name":"OPENBLAS_NUM_THREADS","value":"1"},{"name":"MKL_NUM_THREADS","value":"1"},{"name":"PYTHONUNBUFFERED","value":"1"}],"image":"bastter/mlops-mlflow@sha256:989fa0f998711864c3b686428d8a2d839528d65a4c9eb20e9447d6e641420b4c","imagePullPolicy":"IfNotPresent","name":"validation","resources":{"limits":{"cpu":"1","ephemeral-storage":"1Gi","memory":"1536Mi"},"requests":{"cpu":"200m","ephemeral-storage":"256Mi","memory":"512Mi"}},"securityContext":{"allowPrivilegeEscalation":false,"capabilities":{"drop":["ALL"]}},"volumeMounts":[{"mountPath":"/validation","name":"validation-script","readOnly":true}]}],"restartPolicy":"Never","securityContext":{"runAsGroup":10001,"runAsNonRoot":true,"runAsUser":10001,"seccompProfile":{"type":"RuntimeDefault"}},"volumes":[{"configMap":{"name":"mlflow-image-validation-script-4t8c74mm62"},"name":"validation-script"}]}}}}
+  creationTimestamp: "2026-12-01T14:24:55Z"
+  generation: 1
+  labels:
+    environment: validation
+    group: "8"
+    project: proyecto3
+  name: proyecto3-mlflow-validation-v3
+  namespace: mlops-validation
+  resourceVersion: "3424093"
+  uid: 8edd61db-1e7c-4bfd-8230-c7bc9bb92fc6
+spec:
+  activeDeadlineSeconds: 600
+  backoffLimit: 0
+  completionMode: NonIndexed
+  completions: 1
+  manualSelector: false
+  parallelism: 1
+  podReplacementPolicy: TerminatingOrFailed
+  selector:
+    matchLabels:
+      batch.kubernetes.io/controller-uid: 8edd61db-1e7c-4bfd-8230-c7bc9bb92fc6
+  suspend: false
+  template:
+    metadata:
+      labels:
+        app: mlflow-image-validation
+        batch.kubernetes.io/controller-uid: 8edd61db-1e7c-4bfd-8230-c7bc9bb92fc6
+        batch.kubernetes.io/job-name: proyecto3-mlflow-validation-v3
+        controller-uid: 8edd61db-1e7c-4bfd-8230-c7bc9bb92fc6
+        job-name: proyecto3-mlflow-validation-v3
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - |
+          echo "===== USER ====="
+          id
+
+          echo "===== DEPENDENCIES ====="
+          python -m pip check
+
+          echo "===== REGRESSION TESTS ====="
+          python -m unittest discover \
+            -s /app/tests \
+            -p 'test_*.py' -v
+
+          echo "===== SERVER INTEGRATION ====="
+          python -u /validation/validate_server.py
+        command:
+        - bash
+        - -ec
+        env:
+        - name: OMP_NUM_THREADS
+          value: "1"
+        - name: OPENBLAS_NUM_THREADS
+          value: "1"
+        - name: MKL_NUM_THREADS
+          value: "1"
+        - name: PYTHONUNBUFFERED
+          value: "1"
+        image: bastter/mlops-mlflow@sha256:989fa0f998711864c3b686428d8a2d839528d65a4c9eb20e9447d6e641420b4c
+        imagePullPolicy: IfNotPresent
+        name: validation
+        resources:
+          limits:
+            cpu: "1"
+            ephemeral-storage: 1Gi
+            memory: 1536Mi
+          requests:
+            cpu: 200m
+            ephemeral-storage: 256Mi
+            memory: 512Mi
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
+        terminationMessagePath: /dev/termination-log
+        terminationMessagePolicy: File
+        volumeMounts:
+        - mountPath: /validation
+          name: validation-script
+          readOnly: true
+      dnsPolicy: ClusterFirst
+      restartPolicy: Never
+      schedulerName: default-scheduler
+      securityContext:
+        runAsGroup: 10001
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      terminationGracePeriodSeconds: 30
+      volumes:
+      - configMap:
+          defaultMode: 420
+          name: mlflow-image-validation-script-4t8c74mm62
+        name: validation-script
+status:
+  active: 1
+  ready: 0
+  startTime: "2026-12-01T14:24:55Z"
+  terminating: 0
+  uncountedTerminatedPods: {}

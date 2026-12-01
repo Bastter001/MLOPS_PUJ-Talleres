@@ -1,0 +1,39 @@
+{
+  "model_before": {
+    "model_name": "proyecto3-real-estate-price",
+    "alias": "champion",
+    "version": "3",
+    "mlflow_run_id": "066ec6c47d56418aa443596c3a231cdc",
+    "refresh_interval_seconds": 30,
+    "git_commit": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9"
+  },
+  "model_after": {
+    "model_name": "proyecto3-real-estate-price",
+    "alias": "champion",
+    "version": "4",
+    "mlflow_run_id": "dd2c997827df46e8b8b2e2fea9012727",
+    "refresh_interval_seconds": 30,
+    "git_commit": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9"
+  },
+  "pod_before": {
+    "name": "inference-api-578596d8f4-254db",
+    "uid": "7e370e1a-33d2-43de-a3c7-7740dc6217d0",
+    "container_id": "containerd://6d59c0e5340a72ca8d185f8256a209ece36d7b3b0e055b8cbca50d813e13a04a",
+    "restart_count": 0
+  },
+  "pod_after": {
+    "name": "inference-api-578596d8f4-254db",
+    "uid": "7e370e1a-33d2-43de-a3c7-7740dc6217d0",
+    "container_id": "containerd://6d59c0e5340a72ca8d185f8256a209ece36d7b3b0e055b8cbca50d813e13a04a",
+    "restart_count": 0
+  },
+  "checks": {
+    "version_before": true,
+    "version_after": true,
+    "expected_production_version": true,
+    "expected_mlflow_run": true,
+    "software_unchanged": true,
+    "pod_unchanged": true
+  },
+  "hot_reload_confirmed": true
+}

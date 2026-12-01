@@ -1,0 +1,39 @@
+{
+  "champion_version": "4",
+  "scenarios": [
+    {
+      "users": 1,
+      "scenario": "champion-4-users-1-20261201T160846Z",
+      "requests": 13,
+      "successful": 13,
+      "failures": 0,
+      "success_rate_percent": 100.0,
+      "average_latency_ms": 135.61637413043243,
+      "p95_ms": 190.0,
+      "p99_ms": 190.0,
+      "rps": 0.49571388394206434,
+      "stability_checks_passed": 23,
+      "performance_checks_passed": 3,
+      "accepted": true
+    },
+    {
+      "users": 10,
+      "scenario": "champion-4-users-10-20261201T162306Z",
+      "requests": 735,
+      "successful": 735,
+      "failures": 0,
+      "success_rate_percent": 100.0,
+      "average_latency_ms": 399.669359566099,
+      "p95_ms": 910.0,
+      "p99_ms": 1100.0,
+      "rps": 4.118007990738728,
+      "stability_checks_passed": 23,
+      "performance_checks_passed": 3,
+      "accepted": true
+    }
+  ],
+  "total_requests": 748,
+  "total_successful": 748,
+  "total_failures": 0,
+  "all_scenarios_accepted": true
+}

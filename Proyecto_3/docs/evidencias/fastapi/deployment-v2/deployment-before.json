@@ -1,0 +1,218 @@
+{
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+        "annotations": {
+            "argocd.argoproj.io/tracking-id": "proyecto3-inference-api:apps/Deployment:mlops/inference-api",
+            "deployment.kubernetes.io/revision": "1",
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"apps/v1\",\"kind\":\"Deployment\",\"metadata\":{\"annotations\":{\"argocd.argoproj.io/tracking-id\":\"proyecto3-inference-api:apps/Deployment:mlops/inference-api\"},\"labels\":{\"app\":\"inference-api\",\"group\":\"8\",\"project\":\"proyecto3\"},\"name\":\"inference-api\",\"namespace\":\"mlops\"},\"spec\":{\"replicas\":1,\"revisionHistoryLimit\":2,\"selector\":{\"matchLabels\":{\"app\":\"inference-api\"}},\"strategy\":{\"type\":\"Recreate\"},\"template\":{\"metadata\":{\"labels\":{\"app\":\"inference-api\",\"group\":\"8\",\"project\":\"proyecto3\"}},\"spec\":{\"automountServiceAccountToken\":false,\"containers\":[{\"env\":[{\"name\":\"MLFLOW_TRACKING_URI\",\"value\":\"http://mlflow:5000\"},{\"name\":\"REGISTERED_MODEL_NAME\",\"value\":\"proyecto3-real-estate-price\"},{\"name\":\"MODEL_ALIAS\",\"value\":\"champion\"},{\"name\":\"MODEL_REFRESH_SECONDS\",\"value\":\"30\"},{\"name\":\"PROYECTO3_DB_HOST\",\"value\":\"postgres\"},{\"name\":\"PROYECTO3_DB_PORT\",\"value\":\"5432\"},{\"name\":\"PROYECTO3_DB_NAME\",\"value\":\"proyecto3_data\"},{\"name\":\"PROYECTO3_DB_USER\",\"value\":\"proyecto3_inference\"},{\"name\":\"PROYECTO3_DB_PASSWORD\",\"valueFrom\":{\"secretKeyRef\":{\"key\":\"INFERENCE_PASSWORD\",\"name\":\"proyecto3-db-credentials\"}}},{\"name\":\"MLFLOW_HTTP_REQUEST_TIMEOUT\",\"value\":\"60\"},{\"name\":\"MLFLOW_HTTP_REQUEST_MAX_RETRIES\",\"value\":\"2\"},{\"name\":\"OMP_NUM_THREADS\",\"value\":\"1\"},{\"name\":\"OPENBLAS_NUM_THREADS\",\"value\":\"1\"},{\"name\":\"MKL_NUM_THREADS\",\"value\":\"1\"}],\"image\":\"bastter/mlops-fastapi@sha256:c0d7cd0a91de57f6a4f40a94b40f0bcf3f425ea3473feb26a363cc16225d2c97\",\"imagePullPolicy\":\"IfNotPresent\",\"livenessProbe\":{\"failureThreshold\":3,\"httpGet\":{\"path\":\"/health\",\"port\":\"http\"},\"periodSeconds\":15,\"timeoutSeconds\":5},\"name\":\"fastapi\",\"ports\":[{\"containerPort\":8000,\"name\":\"http\",\"protocol\":\"TCP\"}],\"readinessProbe\":{\"failureThreshold\":3,\"httpGet\":{\"path\":\"/ready\",\"port\":\"http\"},\"periodSeconds\":10,\"timeoutSeconds\":7},\"resources\":{\"limits\":{\"cpu\":\"750m\",\"ephemeral-storage\":\"2Gi\",\"memory\":\"1Gi\"},\"requests\":{\"cpu\":\"100m\",\"ephemeral-storage\":\"256Mi\",\"memory\":\"256Mi\"}},\"securityContext\":{\"allowPrivilegeEscalation\":false,\"capabilities\":{\"drop\":[\"ALL\"]}},\"startupProbe\":{\"failureThreshold\":60,\"httpGet\":{\"path\":\"/health\",\"port\":\"http\"},\"periodSeconds\":5,\"timeoutSeconds\":3}}],\"securityContext\":{\"fsGroup\":10001,\"runAsGroup\":10001,\"runAsNonRoot\":true,\"runAsUser\":10001,\"seccompProfile\":{\"type\":\"RuntimeDefault\"}},\"terminationGracePeriodSeconds\":30}}}}\n"
+        },
+        "creationTimestamp": "2026-11-28T23:50:22Z",
+        "generation": 1,
+        "labels": {
+            "app": "inference-api",
+            "group": "8",
+            "project": "proyecto3"
+        },
+        "name": "inference-api",
+        "namespace": "mlops",
+        "resourceVersion": "3231679",
+        "uid": "b47e9bdc-7398-45b3-a43f-811ab77d7b50"
+    },
+    "spec": {
+        "progressDeadlineSeconds": 600,
+        "replicas": 1,
+        "revisionHistoryLimit": 2,
+        "selector": {
+            "matchLabels": {
+                "app": "inference-api"
+            }
+        },
+        "strategy": {
+            "type": "Recreate"
+        },
+        "template": {
+            "metadata": {
+                "labels": {
+                    "app": "inference-api",
+                    "group": "8",
+                    "project": "proyecto3"
+                }
+            },
+            "spec": {
+                "automountServiceAccountToken": false,
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "MLFLOW_TRACKING_URI",
+                                "value": "http://mlflow:5000"
+                            },
+                            {
+                                "name": "REGISTERED_MODEL_NAME",
+                                "value": "proyecto3-real-estate-price"
+                            },
+                            {
+                                "name": "MODEL_ALIAS",
+                                "value": "champion"
+                            },
+                            {
+                                "name": "MODEL_REFRESH_SECONDS",
+                                "value": "30"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_HOST",
+                                "value": "postgres"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_PORT",
+                                "value": "5432"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_NAME",
+                                "value": "proyecto3_data"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_USER",
+                                "value": "proyecto3_inference"
+                            },
+                            {
+                                "name": "PROYECTO3_DB_PASSWORD",
+                                "valueFrom": {
+                                    "secretKeyRef": {
+                                        "key": "INFERENCE_PASSWORD",
+                                        "name": "proyecto3-db-credentials"
+                                    }
+                                }
+                            },
+                            {
+                                "name": "MLFLOW_HTTP_REQUEST_TIMEOUT",
+                                "value": "60"
+                            },
+                            {
+                                "name": "MLFLOW_HTTP_REQUEST_MAX_RETRIES",
+                                "value": "2"
+                            },
+                            {
+                                "name": "OMP_NUM_THREADS",
+                                "value": "1"
+                            },
+                            {
+                                "name": "OPENBLAS_NUM_THREADS",
+                                "value": "1"
+                            },
+                            {
+                                "name": "MKL_NUM_THREADS",
+                                "value": "1"
+                            }
+                        ],
+                        "image": "bastter/mlops-fastapi@sha256:c0d7cd0a91de57f6a4f40a94b40f0bcf3f425ea3473feb26a363cc16225d2c97",
+                        "imagePullPolicy": "IfNotPresent",
+                        "livenessProbe": {
+                            "failureThreshold": 3,
+                            "httpGet": {
+                                "path": "/health",
+                                "port": "http",
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 15,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 5
+                        },
+                        "name": "fastapi",
+                        "ports": [
+                            {
+                                "containerPort": 8000,
+                                "name": "http",
+                                "protocol": "TCP"
+                            }
+                        ],
+                        "readinessProbe": {
+                            "failureThreshold": 3,
+                            "httpGet": {
+                                "path": "/ready",
+                                "port": "http",
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 10,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 7
+                        },
+                        "resources": {
+                            "limits": {
+                                "cpu": "750m",
+                                "ephemeral-storage": "2Gi",
+                                "memory": "1Gi"
+                            },
+                            "requests": {
+                                "cpu": "100m",
+                                "ephemeral-storage": "256Mi",
+                                "memory": "256Mi"
+                            }
+                        },
+                        "securityContext": {
+                            "allowPrivilegeEscalation": false,
+                            "capabilities": {
+                                "drop": [
+                                    "ALL"
+                                ]
+                            }
+                        },
+                        "startupProbe": {
+                            "failureThreshold": 60,
+                            "httpGet": {
+                                "path": "/health",
+                                "port": "http",
+                                "scheme": "HTTP"
+                            },
+                            "periodSeconds": 5,
+                            "successThreshold": 1,
+                            "timeoutSeconds": 3
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File"
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "restartPolicy": "Always",
+                "schedulerName": "default-scheduler",
+                "securityContext": {
+                    "fsGroup": 10001,
+                    "runAsGroup": 10001,
+                    "runAsNonRoot": true,
+                    "runAsUser": 10001,
+                    "seccompProfile": {
+                        "type": "RuntimeDefault"
+                    }
+                },
+                "terminationGracePeriodSeconds": 30
+            }
+        }
+    },
+    "status": {
+        "availableReplicas": 1,
+        "conditions": [
+            {
+                "lastTransitionTime": "2026-11-28T23:50:22Z",
+                "lastUpdateTime": "2026-11-28T23:50:53Z",
+                "message": "ReplicaSet \"inference-api-75c8595dd\" has successfully progressed.",
+                "reason": "NewReplicaSetAvailable",
+                "status": "True",
+                "type": "Progressing"
+            },
+            {
+                "lastTransitionTime": "2026-11-29T14:09:43Z",
+                "lastUpdateTime": "2026-11-29T14:09:43Z",
+                "message": "Deployment has minimum availability.",
+                "reason": "MinimumReplicasAvailable",
+                "status": "True",
+                "type": "Available"
+            }
+        ],
+        "observedGeneration": 1,
+        "readyReplicas": 1,
+        "replicas": 1,
+        "terminatingReplicas": 0,
+        "updatedReplicas": 1
+    }
+}

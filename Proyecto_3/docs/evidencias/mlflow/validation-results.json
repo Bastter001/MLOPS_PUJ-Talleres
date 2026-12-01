@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "non_root_user": true,
+    "mlflow_version": true,
+    "git_commit": true,
+    "production_postgres_blocked": true,
+    "production_mlflow_blocked": true,
+    "production_minio_blocked": true,
+    "production_data_api_blocked": true,
+    "http_health": true,
+    "experiment_created": true,
+    "parameter_logged": true,
+    "metric_logged": true,
+    "artifact_integrity": true,
+    "run_finished": true,
+    "model_version_created": true,
+    "champion_alias": true
+  },
+  "checks_passed": 15,
+  "mlflow_version": "3.5.1",
+  "git_commit": "acafd2c92f8c91746d2eb0428099f5e74c41bf70",
+  "artifact_sha256": "52fcd7261ad7fd92fb4219bd2c2e9d993fd6bbc828bec218262b02a5741fdcea",
+  "run_id": "2575dd19485f47808711d376a4878547",
+  "environment": "ISOLATED_VALIDATION",
+  "integration_confirmed": true
+}

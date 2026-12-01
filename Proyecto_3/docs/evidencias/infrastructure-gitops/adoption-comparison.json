@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "postgres_pod_unchanged": true,
+    "minio_pod_unchanged": true,
+    "mlflow_pod_unchanged": true,
+    "fastapi_pod_unchanged": true,
+    "pvc_unchanged": true,
+    "services_unchanged": true
+  },
+  "pods_before": {
+    "inference-api": {
+      "uid": "7e370e1a-33d2-43de-a3c7-7740dc6217d0",
+      "containers": {
+        "fastapi": {
+          "id": "containerd://6d59c0e5340a72ca8d185f8256a209ece36d7b3b0e055b8cbca50d813e13a04a",
+          "restarts": 0
+        }
+      }
+    },
+    "minio": {
+      "uid": "27d89536-f3bc-4240-89af-7b410c76e896",
+      "containers": {
+        "minio": {
+          "id": "containerd://7e10220b603df29d85b5bfff3239f00a45be6debadb3daa4c18e86cd1ecdbc66",
+          "restarts": 6
+        }
+      }
+    },
+    "mlflow": {
+      "uid": "b657285b-9e40-470a-995e-b83693130772",
+      "containers": {
+        "mlflow": {
+          "id": "containerd://0ed2ae708a96eb19e80bfa04deaf464f5403cede246bca95e79db1a957e37e2b",
+          "restarts": 0
+        }
+      }
+    },
+    "postgres": {
+      "uid": "8b88b434-1493-4f69-acc9-3f6de57a49b4",
+      "containers": {
+        "postgres": {
+          "id": "containerd://8fa9850281afb25f6a9d0f3fb75397b4ecf2026bddb73baf890b298c25d46216",
+          "restarts": 0
+        }
+      }
+    }
+  },
+  "pods_after": {
+    "inference-api": {
+      "uid": "7e370e1a-33d2-43de-a3c7-7740dc6217d0",
+      "containers": {
+        "fastapi": {
+          "id": "containerd://6d59c0e5340a72ca8d185f8256a209ece36d7b3b0e055b8cbca50d813e13a04a",
+          "restarts": 0
+        }
+      }
+    },
+    "minio": {
+      "uid": "27d89536-f3bc-4240-89af-7b410c76e896",
+      "containers": {
+        "minio": {
+          "id": "containerd://7e10220b603df29d85b5bfff3239f00a45be6debadb3daa4c18e86cd1ecdbc66",
+          "restarts": 6
+        }
+      }
+    },
+    "mlflow": {
+      "uid": "b657285b-9e40-470a-995e-b83693130772",
+      "containers": {
+        "mlflow": {
+          "id": "containerd://0ed2ae708a96eb19e80bfa04deaf464f5403cede246bca95e79db1a957e37e2b",
+          "restarts": 0
+        }
+      }
+    },
+    "postgres": {
+      "uid": "8b88b434-1493-4f69-acc9-3f6de57a49b4",
+      "containers": {
+        "postgres": {
+          "id": "containerd://8fa9850281afb25f6a9d0f3fb75397b4ecf2026bddb73baf890b298c25d46216",
+          "restarts": 0
+        }
+      }
+    }
+  },
+  "adoption_without_restarts": true
+}

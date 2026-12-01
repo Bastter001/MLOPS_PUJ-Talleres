@@ -1,0 +1,21 @@
+{
+  "scenario": "v2-users-10-20261129T171913Z",
+  "original_csv_requests": 776,
+  "locust_final_log_requests": 779,
+  "locust_final_log_failures": 0,
+  "prometheus_requests": 779.0,
+  "postgresql_requests": 779,
+  "postgresql_timeline_records": 779,
+  "fastapi_access_logs": 779,
+  "fastapi_http_200": 779,
+  "request_sources": [
+    "10.42.0.192"
+  ],
+  "csv_discrepancy": 3,
+  "p95_ms": 640.0,
+  "p99_ms": 970.0,
+  "original_accepted": false,
+  "aggregate_reconciliation_confirmed": true,
+  "diagnosis": "CSV statistics lagged behind final Locust statistics",
+  "limitations": "Aggregate reconciliation; no individual request correlation. Original CSV retained unchanged."
+}

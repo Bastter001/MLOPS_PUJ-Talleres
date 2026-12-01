@@ -1,0 +1,1238 @@
+build-locust	Set up job	﻿2026-12-01T16:13:39.2246779Z Current runner version: '2.338.2'
+build-locust	Set up job	2026-12-01T16:13:39.2271642Z ##[group]Runner Image Provisioner
+build-locust	Set up job	2026-12-01T16:13:39.2272807Z Hosted Compute Agent
+build-locust	Set up job	2026-12-01T16:13:39.2273578Z Version: 20261111.635
+build-locust	Set up job	2026-12-01T16:13:39.2274406Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build-locust	Set up job	2026-12-01T16:13:39.2275541Z Build Date: 2026-11-11T01:49:01Z
+build-locust	Set up job	2026-12-01T16:13:39.2276443Z Worker ID: {680fa126-ae15-4870-9ab3-0ad8e62c14e7}
+build-locust	Set up job	2026-12-01T16:13:39.2277350Z Region: centralus
+build-locust	Set up job	2026-12-01T16:13:39.2278040Z Cloud: Azure
+build-locust	Set up job	2026-12-01T16:13:39.2278705Z ##[endgroup]
+build-locust	Set up job	2026-12-01T16:13:39.2280315Z ##[group]Operating System
+build-locust	Set up job	2026-12-01T16:13:39.2280926Z Ubuntu
+build-locust	Set up job	2026-12-01T16:13:39.2281590Z 26.04.1
+build-locust	Set up job	2026-12-01T16:13:39.2282276Z LTS
+build-locust	Set up job	2026-12-01T16:13:39.2282779Z ##[endgroup]
+build-locust	Set up job	2026-12-01T16:13:39.2283365Z ##[group]Runner Image
+build-locust	Set up job	2026-12-01T16:13:39.2283915Z Image: ubuntu-26.04
+build-locust	Set up job	2026-12-01T16:13:39.2284457Z Version: 20261122.9.1
+build-locust	Set up job	2026-12-01T16:13:39.2285396Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build-locust	Set up job	2026-12-01T16:13:39.2287313Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build-locust	Set up job	2026-12-01T16:13:39.2288143Z ##[endgroup]
+build-locust	Set up job	2026-12-01T16:13:39.2289176Z ##[group]GITHUB_TOKEN Permissions
+build-locust	Set up job	2026-12-01T16:13:39.2291237Z Contents: read
+build-locust	Set up job	2026-12-01T16:13:39.2291858Z Metadata: read
+build-locust	Set up job	2026-12-01T16:13:39.2292364Z ##[endgroup]
+build-locust	Set up job	2026-12-01T16:13:39.2294248Z Secret source: Actions
+build-locust	Set up job	2026-12-01T16:13:39.2295126Z Cache mode: write
+build-locust	Set up job	2026-12-01T16:13:39.2295959Z Prepare workflow directory
+build-locust	Set up job	2026-12-01T16:13:39.2578819Z Prepare all required actions
+build-locust	Set up job	2026-12-01T16:13:39.2638634Z Getting action download info
+build-locust	Set up job	2026-12-01T16:13:39.6092254Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build-locust	Set up job	2026-12-01T16:13:39.6965118Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+build-locust	Set up job	2026-12-01T16:13:40.2855157Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+build-locust	Set up job	2026-12-01T16:13:40.8735996Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+build-locust	Set up job	2026-12-01T16:13:41.4473213Z Complete job name: build-locust
+build-locust	Checkout repository	﻿2026-12-01T16:13:41.5199916Z ##[group]Run actions/checkout@v4
+build-locust	Checkout repository	2026-12-01T16:13:41.5200867Z with:
+build-locust	Checkout repository	2026-12-01T16:13:41.5201245Z   repository: Bastter001/MLOPS_PUJ-Talleres
+build-locust	Checkout repository	2026-12-01T16:13:41.5203778Z   token: ***
+build-locust	Checkout repository	2026-12-01T16:13:41.5204143Z   ssh-strict: true
+build-locust	Checkout repository	2026-12-01T16:13:41.5204487Z   ssh-user: git
+build-locust	Checkout repository	2026-12-01T16:13:41.5204906Z   persist-credentials: true
+build-locust	Checkout repository	2026-12-01T16:13:41.5205270Z   clean: true
+build-locust	Checkout repository	2026-12-01T16:13:41.5205694Z   sparse-checkout-cone-mode: true
+build-locust	Checkout repository	2026-12-01T16:13:41.5206080Z   fetch-depth: 1
+build-locust	Checkout repository	2026-12-01T16:13:41.5206415Z   fetch-tags: false
+build-locust	Checkout repository	2026-12-01T16:13:41.5206795Z   show-progress: true
+build-locust	Checkout repository	2026-12-01T16:13:41.5207219Z   lfs: false
+build-locust	Checkout repository	2026-12-01T16:13:41.5207562Z   submodules: false
+build-locust	Checkout repository	2026-12-01T16:13:41.5207913Z   set-safe-directory: true
+build-locust	Checkout repository	2026-12-01T16:13:41.5208294Z   allow-unsafe-pr-checkout: false
+build-locust	Checkout repository	2026-12-01T16:13:41.5208952Z ##[endgroup]
+build-locust	Checkout repository	2026-12-01T16:13:42.1505928Z Syncing repository: Bastter001/MLOPS_PUJ-Talleres
+build-locust	Checkout repository	2026-12-01T16:13:42.1507433Z ##[group]Getting Git version info
+build-locust	Checkout repository	2026-12-01T16:13:42.1508007Z Working directory is '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-locust	Checkout repository	2026-12-01T16:13:42.1508860Z [command]/usr/bin/git version
+build-locust	Checkout repository	2026-12-01T16:13:42.1520038Z git version 2.56.1
+build-locust	Checkout repository	2026-12-01T16:13:42.1540941Z ##[endgroup]
+build-locust	Checkout repository	2026-12-01T16:13:42.1556862Z Temporarily overriding HOME='/home/runner/work/_temp/496ac3ea-5869-4d85-aa27-6c5b5a5a2964' before making global git config changes
+build-locust	Checkout repository	2026-12-01T16:13:42.1560010Z Adding repository directory to the temporary git global config as a safe directory
+build-locust	Checkout repository	2026-12-01T16:13:42.1561048Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-locust	Checkout repository	2026-12-01T16:13:42.1618098Z Deleting the contents of '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-locust	Checkout repository	2026-12-01T16:13:42.1624281Z ##[group]Initializing the repository
+build-locust	Checkout repository	2026-12-01T16:13:42.1629190Z [command]/usr/bin/git init /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-locust	Checkout repository	2026-12-01T16:13:42.1716413Z hint: Using 'master' as the name for the initial branch. This default branch name
+build-locust	Checkout repository	2026-12-01T16:13:42.1717351Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build-locust	Checkout repository	2026-12-01T16:13:42.1717903Z hint: to use in all of your new repositories, which will suppress this warning,
+build-locust	Checkout repository	2026-12-01T16:13:42.1718360Z hint: call:
+build-locust	Checkout repository	2026-12-01T16:13:42.1718646Z hint:
+build-locust	Checkout repository	2026-12-01T16:13:42.1719012Z hint: 	git config --global init.defaultBranch <name>
+build-locust	Checkout repository	2026-12-01T16:13:42.1719460Z hint:
+build-locust	Checkout repository	2026-12-01T16:13:42.1720128Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build-locust	Checkout repository	2026-12-01T16:13:42.1720700Z hint: 'development'. The just-created branch can be renamed via this command:
+build-locust	Checkout repository	2026-12-01T16:13:42.1721152Z hint:
+build-locust	Checkout repository	2026-12-01T16:13:42.1721492Z hint: 	git branch -m <name>
+build-locust	Checkout repository	2026-12-01T16:13:42.1721848Z hint:
+build-locust	Checkout repository	2026-12-01T16:13:42.1722374Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build-locust	Checkout repository	2026-12-01T16:13:42.1723669Z Initialized empty Git repository in /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres/.git/
+build-locust	Checkout repository	2026-12-01T16:13:42.1734827Z [command]/usr/bin/git remote add origin https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-locust	Checkout repository	2026-12-01T16:13:42.1783381Z ##[endgroup]
+build-locust	Checkout repository	2026-12-01T16:13:42.1784562Z ##[group]Disabling automatic garbage collection
+build-locust	Checkout repository	2026-12-01T16:13:42.1800608Z [command]/usr/bin/git config --local gc.auto 0
+build-locust	Checkout repository	2026-12-01T16:13:42.1841865Z ##[endgroup]
+build-locust	Checkout repository	2026-12-01T16:13:42.1843093Z ##[group]Setting up auth
+build-locust	Checkout repository	2026-12-01T16:13:42.1844071Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-locust	Checkout repository	2026-12-01T16:13:42.1883989Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-locust	Checkout repository	2026-12-01T16:13:42.2319863Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-locust	Checkout repository	2026-12-01T16:13:42.2362362Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-locust	Checkout repository	2026-12-01T16:13:42.2614318Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-locust	Checkout repository	2026-12-01T16:13:42.2647411Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-locust	Checkout repository	2026-12-01T16:13:42.2898270Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build-locust	Checkout repository	2026-12-01T16:13:42.2943743Z ##[endgroup]
+build-locust	Checkout repository	2026-12-01T16:13:42.2944755Z ##[group]Fetching the repository
+build-locust	Checkout repository	2026-12-01T16:13:42.2953958Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +876d90c44cf17348b976791df6be36f1ec238b4c:refs/remotes/origin/main
+build-locust	Checkout repository	2026-12-01T16:13:47.7916988Z From https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-locust	Checkout repository	2026-12-01T16:13:47.7917919Z  * [new ref]         876d90c44cf17348b976791df6be36f1ec238b4c -> origin/main
+build-locust	Checkout repository	2026-12-01T16:13:47.7920705Z ##[endgroup]
+build-locust	Checkout repository	2026-12-01T16:13:47.7958510Z ##[group]Determining the checkout info
+build-locust	Checkout repository	2026-12-01T16:13:47.7959179Z ##[endgroup]
+build-locust	Checkout repository	2026-12-01T16:13:47.7959535Z [command]/usr/bin/git sparse-checkout disable
+build-locust	Checkout repository	2026-12-01T16:13:47.7980311Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build-locust	Checkout repository	2026-12-01T16:13:47.8007499Z ##[group]Checking out the ref
+build-locust	Checkout repository	2026-12-01T16:13:47.8011847Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build-locust	Checkout repository	2026-12-01T16:13:48.8407968Z Updating files:  30% (343/1114)
+build-locust	Checkout repository	2026-12-01T16:13:48.9445625Z Updating files:  31% (346/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.0155592Z Updating files:  32% (357/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.1138081Z Updating files:  33% (368/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.2284782Z Updating files:  34% (379/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.3405225Z Updating files:  35% (390/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.4352605Z Updating files:  36% (402/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.5181030Z Updating files:  37% (413/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.5989539Z Updating files:  38% (424/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.6806362Z Updating files:  39% (435/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.7755991Z Updating files:  40% (446/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.8119497Z Updating files:  41% (457/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.8576749Z Updating files:  41% (461/1114)
+build-locust	Checkout repository	2026-12-01T16:13:49.9733905Z Updating files:  42% (468/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.0768238Z Updating files:  43% (480/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.1557809Z Updating files:  44% (491/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.2186521Z Updating files:  45% (502/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.2777974Z Updating files:  46% (513/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.3844392Z Updating files:  47% (524/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.4902820Z Updating files:  48% (535/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.5863672Z Updating files:  49% (546/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.6759567Z Updating files:  50% (557/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.7858092Z Updating files:  51% (569/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.8131783Z Updating files:  52% (580/1114)
+build-locust	Checkout repository	2026-12-01T16:13:50.8995914Z Updating files:  52% (583/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.0000892Z Updating files:  53% (591/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.0951380Z Updating files:  54% (602/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.1757749Z Updating files:  55% (613/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.2407868Z Updating files:  56% (624/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.3016565Z Updating files:  57% (635/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.3526681Z Updating files:  58% (647/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.3943821Z Updating files:  59% (658/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4735331Z Updating files:  60% (669/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4742042Z Updating files:  61% (680/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4746482Z Updating files:  62% (691/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4751784Z Updating files:  63% (702/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4757104Z Updating files:  64% (713/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4762335Z Updating files:  65% (725/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4766515Z Updating files:  66% (736/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4770717Z Updating files:  67% (747/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4775034Z Updating files:  68% (758/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4779770Z Updating files:  69% (769/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4782691Z Updating files:  70% (780/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4787190Z Updating files:  71% (791/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4791717Z Updating files:  72% (803/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4795961Z Updating files:  73% (814/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4800051Z Updating files:  74% (825/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4805434Z Updating files:  75% (836/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4809448Z Updating files:  76% (847/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4814320Z Updating files:  77% (858/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4818430Z Updating files:  78% (869/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4827445Z Updating files:  79% (881/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4832293Z Updating files:  80% (892/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4837868Z Updating files:  81% (903/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4842894Z Updating files:  82% (914/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4853228Z Updating files:  83% (925/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4857901Z Updating files:  84% (936/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4882637Z Updating files:  85% (947/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4890469Z Updating files:  86% (959/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.4897844Z Updating files:  87% (970/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.5893138Z Updating files:  88% (981/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.7014604Z Updating files:  89% (992/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.8041120Z Updating files:  90% (1003/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.8183556Z Updating files:  91% (1014/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.8762532Z Updating files:  91% (1015/1114)
+build-locust	Checkout repository	2026-12-01T16:13:51.9754087Z Updating files:  92% (1025/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.0688638Z Updating files:  93% (1037/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.1651769Z Updating files:  94% (1048/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.2375799Z Updating files:  95% (1059/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.3212864Z Updating files:  96% (1070/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.3228474Z Updating files:  97% (1081/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.3254260Z Updating files:  98% (1092/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.3258234Z Updating files:  99% (1103/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.3258917Z Updating files: 100% (1114/1114)
+build-locust	Checkout repository	2026-12-01T16:13:52.3259328Z Updating files: 100% (1114/1114), done.
+build-locust	Checkout repository	2026-12-01T16:13:52.3285521Z Switched to a new branch 'main'
+build-locust	Checkout repository	2026-12-01T16:13:52.3287837Z branch 'main' set up to track 'origin/main'.
+build-locust	Checkout repository	2026-12-01T16:13:52.3380661Z ##[endgroup]
+build-locust	Checkout repository	2026-12-01T16:13:52.3426401Z [command]/usr/bin/git log -1 --format=%H
+build-locust	Checkout repository	2026-12-01T16:13:52.3449949Z 876d90c44cf17348b976791df6be36f1ec238b4c
+build-locust	Set up Docker Buildx	﻿2026-12-01T16:13:52.3666241Z ##[group]Run docker/setup-buildx-action@v3
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.3666513Z with:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.3666705Z   driver: docker-container
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.3666914Z   use: true
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.3667094Z   keep-state: false
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.3667294Z   cache-binary: true
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.3667491Z   cleanup: true
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.3667673Z   install: false
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.3667856Z ##[endgroup]
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.7258153Z (node:2211) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.7258827Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.7320349Z ##[group]Docker info
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.7340060Z [command]/usr/bin/docker version
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8116025Z Client: Docker Engine - Community
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8116680Z  Version:           29.4.2
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8117348Z  API version:       1.54
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8117847Z  Go version:        go1.26.2
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8118459Z  Git commit:        055a478
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8119190Z  Built:             Fri May  1 10:24:04 2026
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8120086Z  OS/Arch:           linux/amd64
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8120716Z  Context:           default
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8121149Z 
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8121420Z Server: Docker Engine - Community
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8121854Z  Engine:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8122226Z   Version:          29.4.2
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8122634Z   API version:      1.54 (minimum version 1.40)
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8123012Z   Go version:       go1.26.2
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8123387Z   Git commit:       d329809
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8123737Z   Built:            Fri May  1 10:24:04 2026
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8124148Z   OS/Arch:          linux/amd64
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8124585Z   Experimental:     false
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8124978Z  containerd:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8125370Z   Version:          v2.4.2
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8125838Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8126307Z  runc:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8126691Z   Version:          1.5.3
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8127110Z   GitCommit:        v1.5.3-0-g46365c62
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8127562Z  docker-init:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8127937Z   Version:          0.19.0
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8128347Z   GitCommit:        de40ad0
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.8184540Z [command]/usr/bin/docker info
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9939505Z Client: Docker Engine - Community
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9940462Z  Version:    29.4.2
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9940767Z  Context:    default
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9941062Z  Debug Mode: false
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9941356Z  Plugins:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9941604Z   buildx: Docker Buildx (Docker Inc.)
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9941838Z     Version:  v0.39.1
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9942112Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9942410Z   compose: Docker Compose (Docker Inc.)
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9942645Z     Version:  v5.1.3
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9942884Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9943092Z 
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9943171Z Server:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9943335Z  Containers: 0
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9943518Z   Running: 0
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9943699Z   Paused: 0
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9943871Z   Stopped: 0
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9944037Z  Images: 6
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9944207Z  Server Version: 29.4.2
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9944413Z  Storage Driver: overlayfs
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9944644Z   driver-type: io.containerd.snapshotter.v1
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9944896Z  Logging Driver: json-file
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9945101Z  Cgroup Driver: systemd
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9945597Z  Cgroup Version: 2
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9945786Z  Plugins:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9945969Z   Volume: local
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9946189Z   Network: bridge host ipvlan macvlan null overlay
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9946537Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9946847Z  CDI spec directories:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9947041Z   /etc/cdi
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9947214Z   /var/run/cdi
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9947634Z  Swarm: inactive
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9947893Z  Runtimes: io.containerd.runc.v2 runc
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9948230Z  Default Runtime: runc
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9948476Z  Init Binary: docker-init
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9948772Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9949215Z  runc version: v1.5.3-0-g46365c62
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9949539Z  init version: de40ad0
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9950006Z  Security Options:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9950277Z   apparmor
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9950462Z   seccomp
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9950642Z    Profile: builtin
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9950820Z   cgroupns
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9950994Z  Kernel Version: 7.0.0-1020-azure
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9951229Z  Operating System: Ubuntu 26.04.1 LTS
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9951476Z  OSType: linux
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9951668Z  Architecture: x86_64
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9951854Z  CPUs: 4
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9952023Z  Total Memory: 15.61GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9952229Z  Name: runnervm3lb7s
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9952436Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9952686Z  Docker Root Dir: /var/lib/docker
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9952904Z  Debug Mode: false
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9953100Z  Username: githubactions
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9953314Z  Experimental: false
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9953502Z  Insecure Registries:
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9958178Z   ::1/128
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9958424Z   127.0.0.0/8
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9958629Z  Live Restore Enabled: false
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9958871Z  Firewall Backend: iptables
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9959005Z 
+build-locust	Set up Docker Buildx	2026-12-01T16:13:52.9960686Z ##[endgroup]
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.0717283Z ##[group]Buildx version
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.0738464Z [command]/usr/bin/docker buildx version
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1320426Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1359910Z ##[endgroup]
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1531856Z ##[group]Inspecting default docker context
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1686627Z [
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1687006Z   {
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1687186Z     "Name": "default",
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1687448Z     "Metadata": {},
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1687646Z     "Endpoints": {
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1687856Z       "docker": {
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1688076Z         "Host": "unix:///var/run/docker.sock",
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1688353Z         "SkipTLSVerify": false
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1688573Z       }
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1688743Z     },
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1689025Z     "TLSMaterial": {},
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1689249Z     "Storage": {
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1689436Z       "MetadataPath": "<IN MEMORY>",
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1689833Z       "TLSPath": "<IN MEMORY>"
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1690052Z     }
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1690323Z   }
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1690533Z ]
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1691671Z ##[endgroup]
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.1692169Z ##[group]Creating a new builder instance
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.3251717Z [command]/usr/bin/docker buildx create --name builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3 --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.3941953Z builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.3983115Z ##[endgroup]
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.3983592Z ##[group]Booting builder
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.4010393Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.4571502Z #1 [internal] booting buildkit
+build-locust	Set up Docker Buildx	2026-12-01T16:13:53.6075433Z #1 pulling image moby/buildkit:buildx-stable-1
+build-locust	Set up Docker Buildx	2026-12-01T16:13:58.7870115Z #1 pulling image moby/buildkit:buildx-stable-1 5.3s done
+build-locust	Set up Docker Buildx	2026-12-01T16:14:00.2014139Z #1 creating container buildx_buildkit_builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a30
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3177210Z #1 creating container buildx_buildkit_builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a30 8.1s done
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3453957Z #1 DONE 14.9s
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3776710Z Name:          builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3777273Z Driver:        docker-container
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3777628Z Last Activity: 2026-12-01 16:13:53 +0000 UTC
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3778405Z 
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3778509Z Nodes:
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3778967Z Name:                  builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a30
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3779506Z Endpoint:              unix:///var/run/docker.sock
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3780052Z Status:                running
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3780840Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3781562Z BuildKit version:      v0.35.1
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3782144Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/amd64/v4, linux/386
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3782788Z Labels:
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3783165Z  org.mobyproject.buildkit.worker.executor:         oci
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3783751Z  org.mobyproject.buildkit.worker.hostname:         1ef56878a41d
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3784321Z  org.mobyproject.buildkit.worker.network:          host
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3784892Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3785488Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3786070Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3786562Z GC Policy rule#0:
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3786875Z  All:            false
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3787372Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3787944Z  Keep Duration:  48h0m0s
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3788277Z  Max Used Space: 488.3MiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3788618Z GC Policy rule#1:
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3788929Z  All:            false
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3789247Z  Keep Duration:  1440h0m0s
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3789690Z  Reserved Space: 9.313GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3790016Z  Max Used Space: 93.13GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3790358Z  Min Free Space: 27.01GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3790685Z GC Policy rule#2:
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3790978Z  All:            false
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3791295Z  Reserved Space: 9.313GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3791635Z  Max Used Space: 93.13GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3791956Z  Min Free Space: 27.01GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3792261Z GC Policy rule#3:
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3792576Z  All:            true
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3792863Z  Reserved Space: 9.313GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3793146Z  Max Used Space: 93.13GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3793404Z  Min Free Space: 27.01GiB
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.3830919Z ##[endgroup]
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4757501Z ##[group]Inspect builder
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4864683Z {
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4865073Z   "nodes": [
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4865343Z     {
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4865642Z       "name": "builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a30",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4865978Z       "endpoint": "unix:///var/run/docker.sock",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4866236Z       "status": "running",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4866733Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4867203Z       "buildkit": "v0.35.1",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4867518Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4867983Z       "features": {
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4868367Z         "Automatically load images to the Docker Engine image store": true,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4868800Z         "Cache export": true,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4869046Z         "Direct push": true,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4869339Z         "Docker exporter": true,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4869898Z         "Multi-platform build": true,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4870220Z         "OCI exporter": true
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4870767Z       },
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4870991Z       "labels": {
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4871320Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4871765Z         "org.mobyproject.buildkit.worker.hostname": "1ef56878a41d",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4872101Z         "org.mobyproject.buildkit.worker.network": "host",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4872465Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4872844Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4873331Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4873615Z       },
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4873779Z       "gcPolicy": [
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4873980Z         {
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4874146Z           "all": false,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4874396Z           "filter": [
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4874772Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4875227Z           ],
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4875464Z           "keepDuration": "48h0m0s",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4875820Z           "maxUsedSpace": "488.3MiB"
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4876116Z         },
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4876332Z         {
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4876565Z           "all": false,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4876843Z           "keepDuration": "1440h0m0s",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4877136Z           "reservedSpace": "9.313GiB",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4877450Z           "maxUsedSpace": "93.13GiB",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4877775Z           "minFreeSpace": "27.01GiB"
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4878088Z         },
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4878349Z         {
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4878643Z           "all": false,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4878958Z           "reservedSpace": "9.313GiB",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4879305Z           "maxUsedSpace": "93.13GiB",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4879842Z           "minFreeSpace": "27.01GiB"
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4880186Z         },
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4880430Z         {
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4880619Z           "all": true,
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4880840Z           "reservedSpace": "9.313GiB",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4881093Z           "maxUsedSpace": "93.13GiB",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4881338Z           "minFreeSpace": "27.01GiB"
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4881557Z         }
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4881735Z       ]
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4881897Z     }
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4882078Z   ],
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4882313Z   "name": "builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4882627Z   "driver": "docker-container",
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4882886Z   "lastActivity": "2026-12-01T16:13:53.000Z"
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4883147Z }
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4883651Z ##[endgroup]
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4883991Z ##[group]BuildKit version
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4884239Z builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a30: v0.35.1
+build-locust	Set up Docker Buildx	2026-12-01T16:14:08.4884646Z ##[endgroup]
+build-locust	Login to DockerHub	﻿2026-12-01T16:14:08.5039224Z ##[group]Run docker/login-action@v3
+build-locust	Login to DockerHub	2026-12-01T16:14:08.5039483Z with:
+build-locust	Login to DockerHub	2026-12-01T16:14:08.5039979Z   username: ***
+build-locust	Login to DockerHub	2026-12-01T16:14:08.5040221Z   password: ***
+build-locust	Login to DockerHub	2026-12-01T16:14:08.5040407Z   logout: true
+build-locust	Login to DockerHub	2026-12-01T16:14:08.5040599Z ##[endgroup]
+build-locust	Login to DockerHub	2026-12-01T16:14:08.7592985Z Logging into docker.io...
+build-locust	Login to DockerHub	2026-12-01T16:14:08.7610341Z (node:2690) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-locust	Login to DockerHub	2026-12-01T16:14:08.7611221Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-locust	Login to DockerHub	2026-12-01T16:14:09.1809910Z Login Succeeded!
+build-locust	Build and publish Locust	﻿2026-12-01T16:14:09.2005474Z ##[group]Run docker/build-push-action@v6
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2005748Z with:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2005939Z   context: ./Proyecto_3/locust
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2006166Z   platforms: linux/amd64
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2006373Z   push: true
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2006659Z   tags: ***/mlops-locust:876d90c44cf17348b976791df6be36f1ec238b4c
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2007001Z   build-args: GIT_SHA=876d90c44cf17348b976791df6be36f1ec238b4c
+build-locust	Build and publish Locust	
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2007291Z   cache-from: type=gha
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2007497Z   cache-to: type=gha,mode=max
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2007713Z   load: false
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2008051Z   no-cache: false
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2008254Z   pull: false
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2010402Z   github-token: ***
+build-locust	Build and publish Locust	2026-12-01T16:14:09.2010615Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:09.3936276Z (node:2711) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-locust	Build and publish Locust	2026-12-01T16:14:09.3936951Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-locust	Build and publish Locust	2026-12-01T16:14:09.3954195Z ##[group]GitHub Actions runtime token ACs
+build-locust	Build and publish Locust	2026-12-01T16:14:09.3962284Z refs/heads/main: read/write
+build-locust	Build and publish Locust	2026-12-01T16:14:09.3963140Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:09.3963571Z ##[group]Docker info
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4046578Z [command]/usr/bin/docker version
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4347811Z Client: Docker Engine - Community
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4350070Z  Version:           29.4.2
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4350571Z  API version:       1.54
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4350986Z  Go version:        go1.26.2
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4351409Z  Git commit:        055a478
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4351837Z  Built:             Fri May  1 10:24:04 2026
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4352323Z  OS/Arch:           linux/amd64
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4352751Z  Context:           default
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4353042Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4353273Z Server: Docker Engine - Community
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4353768Z  Engine:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4354124Z   Version:          29.4.2
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4354582Z   API version:      1.54 (minimum version 1.40)
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4355104Z   Go version:       go1.26.2
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4355572Z   Git commit:       d329809
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4355992Z   Built:            Fri May  1 10:24:04 2026
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4356465Z   OS/Arch:          linux/amd64
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4356878Z   Experimental:     false
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4357281Z  containerd:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4357650Z   Version:          v2.4.2
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4358131Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4358645Z  runc:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4359016Z   Version:          1.5.3
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4359445Z   GitCommit:        v1.5.3-0-g46365c62
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4360074Z  docker-init:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4360461Z   Version:          0.19.0
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4360865Z   GitCommit:        de40ad0
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4377360Z [command]/usr/bin/docker info
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4856994Z Client: Docker Engine - Community
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4857455Z  Version:    29.4.2
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4857663Z  Context:    default
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4857891Z  Debug Mode: false
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4858068Z  Plugins:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4858256Z   buildx: Docker Buildx (Docker Inc.)
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4858490Z     Version:  v0.39.1
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4858733Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4859034Z   compose: Docker Compose (Docker Inc.)
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4859262Z     Version:  v5.1.3
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4859496Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4859933Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4860042Z Server:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4860277Z  Containers: 1
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4860535Z   Running: 1
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4860767Z   Paused: 0
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4861006Z   Stopped: 0
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4861230Z  Images: 7
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4861406Z  Server Version: 29.4.2
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4861611Z  Storage Driver: overlayfs
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4861841Z   driver-type: io.containerd.snapshotter.v1
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4862093Z  Logging Driver: json-file
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4862718Z  Cgroup Driver: systemd
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4862910Z  Cgroup Version: 2
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4863090Z  Plugins:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4863259Z   Volume: local
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4863475Z   Network: bridge host ipvlan macvlan null overlay
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4863810Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4864116Z  CDI spec directories:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4864299Z   /etc/cdi
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4864471Z   /var/run/cdi
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4864660Z  Swarm: inactive
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4864859Z  Runtimes: io.containerd.runc.v2 runc
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4865271Z  Default Runtime: runc
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4865463Z  Init Binary: docker-init
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4865726Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4866011Z  runc version: v1.5.3-0-g46365c62
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4866235Z  init version: de40ad0
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4866424Z  Security Options:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4866606Z   apparmor
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4866776Z   seccomp
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4866948Z    Profile: builtin
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4867131Z   cgroupns
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4867306Z  Kernel Version: 7.0.0-1020-azure
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4867542Z  Operating System: Ubuntu 26.04.1 LTS
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4867764Z  OSType: linux
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4867945Z  Architecture: x86_64
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4868131Z  CPUs: 4
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4868300Z  Total Memory: 15.61GiB
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4868501Z  Name: runnervm3lb7s
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4868704Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4868940Z  Docker Root Dir: /var/lib/docker
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4869155Z  Debug Mode: false
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4869542Z  Username: ***
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4869943Z  Experimental: false
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4870171Z  Insecure Registries:
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4870401Z   ::1/128
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4870563Z   127.0.0.0/8
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4870750Z  Live Restore Enabled: false
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4870969Z  Firewall Backend: iptables
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4871111Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4880617Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4881163Z ##[group]Proxy configuration
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4883245Z No proxy configuration found
+build-locust	Build and publish Locust	2026-12-01T16:14:09.4885163Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:09.5494126Z ##[group]Buildx version
+build-locust	Build and publish Locust	2026-12-01T16:14:09.5513667Z [command]/usr/bin/docker buildx version
+build-locust	Build and publish Locust	2026-12-01T16:14:09.6031023Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-locust	Build and publish Locust	2026-12-01T16:14:09.6070124Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:09.6070641Z ##[group]Builder info
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7052220Z {
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7052592Z   "nodes": [
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7052889Z     {
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7053240Z       "name": "builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a30",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7053749Z       "endpoint": "unix:///var/run/docker.sock",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7054085Z       "status": "running",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7054659Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7055267Z       "buildkit": "v0.35.1",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7055689Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7056136Z       "features": {
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7056523Z         "Automatically load images to the Docker Engine image store": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7056864Z         "Cache export": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7057130Z         "Direct push": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7057442Z         "Docker exporter": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7057707Z         "Multi-platform build": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7057961Z         "OCI exporter": true
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7058263Z       },
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7058434Z       "labels": {
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7058663Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7059079Z         "org.mobyproject.buildkit.worker.hostname": "1ef56878a41d",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7059418Z         "org.mobyproject.buildkit.worker.network": "host",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7060067Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7061029Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7061390Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7061662Z       },
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7061828Z       "gcPolicy": [
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7062013Z         {
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7062181Z           "all": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7062368Z           "filter": [
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7062637Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7063084Z           ],
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7063288Z           "keepDuration": "48h0m0s",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7063534Z           "maxUsedSpace": "488.3MiB"
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7063733Z         },
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7063904Z         {
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7064077Z           "all": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7064272Z           "keepDuration": "1440h0m0s",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7064506Z           "reservedSpace": "9.313GiB",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7064732Z           "maxUsedSpace": "93.13GiB",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7064952Z           "minFreeSpace": "27.01GiB"
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7065189Z         },
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7065345Z         {
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7065509Z           "all": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7065697Z           "reservedSpace": "9.313GiB",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7065911Z           "maxUsedSpace": "93.13GiB",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7066130Z           "minFreeSpace": "27.01GiB"
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7066357Z         },
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7066522Z         {
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7066679Z           "all": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7066879Z           "reservedSpace": "9.313GiB",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7067088Z           "maxUsedSpace": "93.13GiB",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7067310Z           "minFreeSpace": "27.01GiB"
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7067505Z         }
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7067659Z       ]
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7067821Z     }
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7067976Z   ],
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7068205Z   "name": "builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7068483Z   "driver": "docker-container",
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7068727Z   "lastActivity": "2026-12-01T16:13:53.000Z"
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7068970Z }
+build-locust	Build and publish Locust	2026-12-01T16:14:09.7069559Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:09.8729946Z [command]/usr/bin/docker buildx build --build-arg GIT_SHA=876d90c44cf17348b976791df6be36f1ec238b4c --cache-from type=gha --cache-to type=gha,mode=max --iidfile /home/runner/work/_temp/docker-actions-toolkit-acoZHG/build-iidfile-a1e6e0f46f.txt --platform linux/amd64 --attest type=provenance,mode=max,builder-id=https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46688576257/attempts/1 --tag ***/mlops-locust:876d90c44cf17348b976791df6be36f1ec238b4c --metadata-file /home/runner/work/_temp/docker-actions-toolkit-acoZHG/build-metadata-2b93cb875e.json --push ./Proyecto_3/locust
+build-locust	Build and publish Locust	2026-12-01T16:14:10.1189384Z #0 building with "builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3" instance using docker-container driver
+build-locust	Build and publish Locust	2026-12-01T16:14:10.1191774Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:10.1191975Z #1 [internal] load build definition from Dockerfile
+build-locust	Build and publish Locust	2026-12-01T16:14:10.1192438Z #1 transferring dockerfile: 1.10kB done
+build-locust	Build and publish Locust	2026-12-01T16:14:10.1192787Z #1 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:10.1192947Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:10.1193154Z #2 [auth] library/python:pull token for registry-1.docker.io
+build-locust	Build and publish Locust	2026-12-01T16:14:10.2688245Z #2 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:10.2688462Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:10.2688654Z #3 [internal] load metadata for docker.io/library/python:3.12-slim
+build-locust	Build and publish Locust	2026-12-01T16:14:10.9148453Z #3 DONE 0.9s
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0777871Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0778471Z #4 [internal] load .dockerignore
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0778947Z #4 transferring context: 113B done
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0779270Z #4 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0779420Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0779534Z #5 [internal] load build context
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0779970Z #5 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0780102Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0780586Z #6 [ 1/11] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0782059Z #6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0782631Z #6 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0782802Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:11.0782965Z #7 importing cache manifest from gha:16463813588781192056
+build-locust	Build and publish Locust	2026-12-01T16:14:11.2547216Z #7 DONE 0.3s
+build-locust	Build and publish Locust	2026-12-01T16:14:11.3816709Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:11.3818733Z #5 [internal] load build context
+build-locust	Build and publish Locust	2026-12-01T16:14:11.3819992Z #5 transferring context: 31.94kB done
+build-locust	Build and publish Locust	2026-12-01T16:14:11.3820336Z #5 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:11.3820489Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:11.3821097Z #6 [ 1/11] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+build-locust	Build and publish Locust	2026-12-01T16:14:11.3821991Z #6 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+build-locust	Build and publish Locust	2026-12-01T16:14:11.5753438Z #6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.2s done
+build-locust	Build and publish Locust	2026-12-01T16:14:11.5754216Z #6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.2s done
+build-locust	Build and publish Locust	2026-12-01T16:14:11.5754826Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.3s
+build-locust	Build and publish Locust	2026-12-01T16:14:11.6845131Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.4s done
+build-locust	Build and publish Locust	2026-12-01T16:14:11.8659217Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+build-locust	Build and publish Locust	2026-12-01T16:14:12.2624551Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.5s done
+build-locust	Build and publish Locust	2026-12-01T16:14:12.2625579Z #6 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+build-locust	Build and publish Locust	2026-12-01T16:14:12.4880900Z #6 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+build-locust	Build and publish Locust	2026-12-01T16:14:12.4881797Z #6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+build-locust	Build and publish Locust	2026-12-01T16:14:12.6441734Z #6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.3s done
+build-locust	Build and publish Locust	2026-12-01T16:14:12.6442690Z #6 DONE 1.4s
+build-locust	Build and publish Locust	2026-12-01T16:14:12.8002804Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:12.8003704Z #6 [ 1/11] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+build-locust	Build and publish Locust	2026-12-01T16:14:12.8004462Z #6 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
+build-locust	Build and publish Locust	2026-12-01T16:14:12.8004823Z #6 DONE 1.4s
+build-locust	Build and publish Locust	2026-12-01T16:14:12.8004931Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:12.8005015Z #8 [ 2/11] WORKDIR /app
+build-locust	Build and publish Locust	2026-12-01T16:14:13.5604579Z #8 DONE 0.9s
+build-locust	Build and publish Locust	2026-12-01T16:14:13.7121503Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:13.7122412Z #9 [ 3/11] RUN groupadd --gid 10001 appuser     && useradd --uid 10001        --gid 10001        --create-home appuser     && mkdir -p /reports     && chown 10001:10001 /reports
+build-locust	Build and publish Locust	2026-12-01T16:14:13.7607132Z #9 DONE 0.2s
+build-locust	Build and publish Locust	2026-12-01T16:14:13.9188647Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:13.9189133Z #10 [ 4/11] COPY requirements.txt .
+build-locust	Build and publish Locust	2026-12-01T16:14:13.9189439Z #10 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:13.9189557Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:13.9189990Z #11 [ 5/11] RUN pip install --no-cache-dir     -r requirements.txt     && pip check
+build-locust	Build and publish Locust	2026-12-01T16:14:14.9333079Z #11 1.165 Collecting locust==2.37.13 (from -r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.0424665Z #11 1.223   Downloading locust-2.37.13-py3-none-any.whl.metadata (9.4 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.0425297Z #11 1.258 Collecting configargparse>=1.7.1 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.0425809Z #11 1.274   Downloading configargparse-1.10.2-py3-none-any.whl.metadata (25 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.1498988Z #11 1.299 Collecting flask-cors>=3.0.10 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.1499932Z #11 1.315   Downloading flask_cors-6.0.5-py3-none-any.whl.metadata (5.4 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.1500609Z #11 1.331 Collecting flask-login>=0.6.3 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.1501065Z #11 1.347   Downloading Flask_Login-0.6.3-py3-none-any.whl.metadata (5.8 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.1501564Z #11 1.366 Collecting flask>=2.0.0 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.1502250Z #11 1.382   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.3417453Z #11 1.455 Collecting gevent<26.0.0,>=24.10.1 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.3418422Z #11 1.473   Downloading gevent-25.9.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (14 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.3419095Z #11 1.573 Collecting geventhttpclient>=2.3.1 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.4639009Z #11 1.591   Downloading geventhttpclient-2.6.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (12 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.4640330Z #11 1.624 Collecting locust-cloud>=1.26.0 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.4640895Z #11 1.640   Downloading locust_cloud-1.30.0-py3-none-any.whl.metadata (829 bytes)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.4641400Z #11 1.696 Collecting msgpack>=1.0.0 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.6949854Z #11 1.712   Downloading msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.6951112Z #11 1.762 Collecting psutil>=5.9.1 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.6951944Z #11 1.777   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.6952718Z #11 1.927 Collecting pyzmq>=25.0.0 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.8507291Z #11 1.943   Downloading pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.8508138Z #11 1.987 Collecting requests>=2.32.2 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.8508560Z #11 2.003   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.8508981Z #11 2.082 Collecting setuptools>=70.0.0 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.9589037Z #11 2.098   Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.9589887Z #11 2.125 Collecting werkzeug>=2.0.0 (from locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.9590455Z #11 2.141   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.9590917Z #11 2.156 Collecting blinker>=1.9.0 (from flask>=2.0.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:15.9591471Z #11 2.172   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:15.9592023Z #11 2.191 Collecting click>=8.1.3 (from flask>=2.0.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.0896064Z #11 2.217   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.0896833Z #11 2.231 Collecting itsdangerous>=2.2.0 (from flask>=2.0.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.0897852Z #11 2.247   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.0898564Z #11 2.265 Collecting jinja2>=3.1.2 (from flask>=2.0.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.0899017Z #11 2.281   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.0899452Z #11 2.321 Collecting markupsafe>=2.1.1 (from flask>=2.0.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.2274465Z #11 2.337   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.2275588Z #11 2.459 Collecting greenlet>=3.2.2 (from gevent<26.0.0,>=24.10.1->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.3522551Z #11 2.475   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.3523796Z #11 2.489 Collecting zope.event (from gevent<26.0.0,>=24.10.1->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.3524762Z #11 2.505   Downloading zope_event-6.2-py3-none-any.whl.metadata (5.4 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.3525390Z #11 2.584 Collecting zope.interface (from gevent<26.0.0,>=24.10.1->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.4571625Z #11 2.600   Downloading zope_interface-8.7-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl.metadata (48 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.4572844Z #11 2.629 Collecting certifi (from geventhttpclient>=2.3.1->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.4573710Z #11 2.645   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.4574215Z #11 2.674 Collecting brotli (from geventhttpclient>=2.3.1->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.4574784Z #11 2.689   Downloading brotli-1.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.1 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.5767370Z #11 2.714 Collecting platformdirs<5.0.0,>=4.3.6 (from locust-cloud>=1.26.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.5768200Z #11 2.729   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.5768926Z #11 2.753 Collecting python-engineio>=4.12.2 (from locust-cloud>=1.26.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.5769795Z #11 2.768   Downloading python_engineio-4.15.1-py3-none-any.whl.metadata (2.6 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.5770723Z #11 2.808 Collecting python-socketio<6.0.0,>=5.14.1 (from python-socketio[client]<6.0.0,>=5.14.1->locust-cloud>=1.26.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.7246799Z #11 2.824   Downloading python_socketio-5.18.1-py3-none-any.whl.metadata (3.6 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.7247796Z #11 2.956 Collecting charset_normalizer<4,>=2 (from requests>=2.32.2->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.8491258Z #11 2.972   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.8492252Z #11 2.993 Collecting idna<4,>=2.5 (from requests>=2.32.2->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.8492830Z #11 3.009   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.8493404Z #11 3.034 Collecting urllib3<3,>=1.26 (from requests>=2.32.2->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.8493965Z #11 3.050   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.8494574Z #11 3.081 Collecting simple-websocket>=0.10.0 (from python-engineio>=4.12.2->locust-cloud>=1.26.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.9620917Z #11 3.096   Downloading simple_websocket-1.1.0-py3-none-any.whl.metadata (1.5 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.9622579Z #11 3.112 Collecting bidict>=0.21.0 (from python-socketio<6.0.0,>=5.14.1->python-socketio[client]<6.0.0,>=5.14.1->locust-cloud>=1.26.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.9623455Z #11 3.128   Downloading bidict-0.24.1-py3-none-any.whl.metadata (8.7 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.9624337Z #11 3.159 Collecting websocket-client>=0.54.0 (from python-socketio[client]<6.0.0,>=5.14.1->locust-cloud>=1.26.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:16.9625114Z #11 3.175   Downloading websocket_client-1.9.2-py3-none-any.whl.metadata (8.3 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:16.9625817Z #11 3.194 Collecting wsproto (from simple-websocket>=0.10.0->python-engineio>=4.12.2->locust-cloud>=1.26.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:17.0745354Z #11 3.210   Downloading wsproto-1.3.2-py3-none-any.whl.metadata (5.2 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.0746514Z #11 3.226 Collecting h11<1,>=0.16.0 (from wsproto->simple-websocket>=0.10.0->python-engineio>=4.12.2->locust-cloud>=1.26.0->locust==2.37.13->-r requirements.txt (line 1))
+build-locust	Build and publish Locust	2026-12-01T16:14:17.0747319Z #11 3.242   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.0748046Z #11 3.306 Downloading locust-2.37.13-py3-none-any.whl (1.9 MB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.1804163Z #11 3.365    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 44.0 MB/s eta 0:00:00
+build-locust	Build and publish Locust	2026-12-01T16:14:17.1804812Z #11 3.380 Downloading configargparse-1.10.2-py3-none-any.whl (49 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.1805285Z #11 3.396 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.1805619Z #11 3.412 Downloading flask_cors-6.0.5-py3-none-any.whl (16 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.2963120Z #11 3.428 Downloading Flask_Login-0.6.3-py3-none-any.whl (17 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.2963995Z #11 3.444 Downloading gevent-25.9.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.1 MB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.2964811Z #11 3.458    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 155.4 MB/s eta 0:00:00
+build-locust	Build and publish Locust	2026-12-01T16:14:17.2965369Z #11 3.476 Downloading geventhttpclient-2.6.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (164 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.2965916Z #11 3.494 Downloading locust_cloud-1.30.0-py3-none-any.whl (413 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.2966422Z #11 3.511 Downloading msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (475 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.2967041Z #11 3.528 Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.4017946Z #11 3.545 Downloading pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (855 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.4019011Z #11 3.548    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 855.2/855.2 kB 861.0 MB/s eta 0:00:00
+build-locust	Build and publish Locust	2026-12-01T16:14:17.4019454Z #11 3.564 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.4019975Z #11 3.581 Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.4020395Z #11 3.584    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 792.8 MB/s eta 0:00:00
+build-locust	Build and publish Locust	2026-12-01T16:14:17.4020733Z #11 3.600 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.4021077Z #11 3.617 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.4021409Z #11 3.633 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.5022742Z #11 3.650 Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.5024043Z #11 3.667 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.5024989Z #11 3.683 Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.5025881Z #11 3.687    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 854.0 MB/s eta 0:00:00
+build-locust	Build and publish Locust	2026-12-01T16:14:17.5026252Z #11 3.703 Downloading idna-3.20-py3-none-any.whl (69 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.5026690Z #11 3.718 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.5027022Z #11 3.734 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.6049533Z #11 3.751 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.6050757Z #11 3.768 Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.6051329Z #11 3.784 Downloading python_engineio-4.15.1-py3-none-any.whl (60 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.6051884Z #11 3.801 Downloading python_socketio-5.18.1-py3-none-any.whl (83 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.6052413Z #11 3.817 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.6052856Z #11 3.833 Downloading brotli-1.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.7154865Z #11 3.837    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 923.6 MB/s eta 0:00:00
+build-locust	Build and publish Locust	2026-12-01T16:14:17.7155534Z #11 3.853 Downloading zope_event-6.2-py3-none-any.whl (6.5 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.7156450Z #11 3.868 Downloading zope_interface-8.7-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (284 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.7157678Z #11 3.885 Downloading bidict-0.24.1-py3-none-any.whl (36 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.7158206Z #11 3.900 Downloading simple_websocket-1.1.0-py3-none-any.whl (13 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.7158834Z #11 3.916 Downloading websocket_client-1.9.2-py3-none-any.whl (95 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.7159379Z #11 3.931 Downloading wsproto-1.3.2-py3-none-any.whl (24 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.7160254Z #11 3.947 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+build-locust	Build and publish Locust	2026-12-01T16:14:17.9371179Z #11 4.018 Installing collected packages: brotli, zope.interface, zope.event, websocket-client, urllib3, setuptools, pyzmq, psutil, platformdirs, msgpack, markupsafe, itsdangerous, idna, h11, greenlet, configargparse, click, charset_normalizer, certifi, blinker, bidict, wsproto, werkzeug, requests, jinja2, gevent, simple-websocket, geventhttpclient, flask, python-engineio, flask-login, flask-cors, python-socketio, locust-cloud, locust
+build-locust	Build and publish Locust	2026-12-01T16:14:20.2082499Z #11 6.440 Successfully installed bidict-0.24.1 blinker-1.9.0 brotli-1.2.1 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 configargparse-1.10.2 flask-3.1.3 flask-cors-6.0.5 flask-login-0.6.3 gevent-25.9.1 geventhttpclient-2.6.2 greenlet-3.5.6 h11-0.16.0 idna-3.20 itsdangerous-2.2.0 jinja2-3.1.6 locust-2.37.13 locust-cloud-1.30.0 markupsafe-3.0.4 msgpack-1.2.4 platformdirs-4.14.9 psutil-7.2.2 python-engineio-4.15.1 python-socketio-5.18.1 pyzmq-27.3.0 requests-2.34.2 setuptools-84.2.1 simple-websocket-1.1.0 urllib3-2.8.0 websocket-client-1.9.2 werkzeug-3.1.9 wsproto-1.3.2 zope.event-6.2 zope.interface-8.7
+build-locust	Build and publish Locust	2026-12-01T16:14:20.4485952Z #11 6.440 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+build-locust	Build and publish Locust	2026-12-01T16:14:20.4487944Z #11 6.530 
+build-locust	Build and publish Locust	2026-12-01T16:14:20.4488317Z #11 6.530 [notice] A new release of pip is available: 25.0.1 -> 26.3
+build-locust	Build and publish Locust	2026-12-01T16:14:20.4488886Z #11 6.530 [notice] To update, run: pip install --upgrade pip
+build-locust	Build and publish Locust	2026-12-01T16:14:21.1026813Z #11 7.334 WARNING: The directory '/home/appuser/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+build-locust	Build and publish Locust	2026-12-01T16:14:21.3277485Z #11 7.409 No broken requirements found.
+build-locust	Build and publish Locust	2026-12-01T16:14:21.5793835Z #11 DONE 7.8s
+build-locust	Build and publish Locust	2026-12-01T16:14:21.6839811Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:21.6840450Z #12 [ 6/11] COPY --chown=10001:10001 src/ /app/src/
+build-locust	Build and publish Locust	2026-12-01T16:14:21.6840828Z #12 DONE 0.1s
+build-locust	Build and publish Locust	2026-12-01T16:14:21.6840972Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:21.6841132Z #13 [ 7/11] COPY --chown=10001:10001 tests/ /app/tests/
+build-locust	Build and publish Locust	2026-12-01T16:14:21.6841392Z #13 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:21.8478688Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:21.8479344Z #14 [ 8/11] COPY --chown=10001:10001 scripts/analyze_results_v2.py /app/scripts/
+build-locust	Build and publish Locust	2026-12-01T16:14:21.8479959Z #14 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:21.8480100Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:21.8480276Z #15 [ 9/11] COPY --chown=10001:10001 locustfile.py /app/
+build-locust	Build and publish Locust	2026-12-01T16:14:21.8480653Z #15 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:21.8480799Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:21.8481034Z #16 [10/11] RUN python -m unittest discover     -s /app/tests     -p 'test_*.py'     -v
+build-locust	Build and publish Locust	2026-12-01T16:14:22.1702828Z #16 0.288 test_accepted_scenario (test_analyzer.AnalyzerTests.test_accepted_scenario) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.1705337Z #16 0.381 test_capture_error (test_analyzer.AnalyzerTests.test_capture_error) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.3556510Z #16 0.473 test_concurrency_limit_exceeded (test_analyzer.AnalyzerTests.test_concurrency_limit_exceeded) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.3557212Z #16 0.565 test_controlled_overload (test_analyzer.AnalyzerTests.test_controlled_overload) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.5418172Z #16 0.658 test_final_stats_incomplete (test_analyzer.AnalyzerTests.test_final_stats_incomplete) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.5419261Z #16 0.751 test_final_stats_preferred_over_csv (test_analyzer.AnalyzerTests.test_final_stats_preferred_over_csv) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.7268010Z #16 0.844 test_incomplete_range_coverage (test_analyzer.AnalyzerTests.test_incomplete_range_coverage) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.7268784Z #16 0.937 test_missing_failure_report (test_analyzer.AnalyzerTests.test_missing_failure_report) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.9099344Z #16 1.029 test_missing_prometheus_metric (test_analyzer.AnalyzerTests.test_missing_prometheus_metric) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:22.9100244Z #16 1.121 test_missing_range (test_analyzer.AnalyzerTests.test_missing_range) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0165960Z #16 1.213 test_process_restart (test_analyzer.AnalyzerTests.test_process_restart) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0166795Z #16 1.305 test_overload (test_diagnostics.DiagnosticsTests.test_overload) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0170227Z #16 1.305 test_server_error (test_diagnostics.DiagnosticsTests.test_server_error) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0171110Z #16 1.305 test_service_unavailable (test_diagnostics.DiagnosticsTests.test_service_unavailable) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0171907Z #16 1.305 test_transport_connection (test_diagnostics.DiagnosticsTests.test_transport_connection) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0172777Z #16 1.305 test_transport_timeout (test_diagnostics.DiagnosticsTests.test_transport_timeout) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0187221Z #16 1.305 test_transport_unknown (test_diagnostics.DiagnosticsTests.test_transport_unknown) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0187987Z #16 1.305 test_invalid_latency (test_scenarios.ScenarioTests.test_invalid_latency) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0188682Z #16 1.307 test_invalid_prediction (test_scenarios.ScenarioTests.test_invalid_prediction) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0189441Z #16 1.307 test_invalid_status (test_scenarios.ScenarioTests.test_invalid_status) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0190603Z #16 1.307 test_missing_inference_id (test_scenarios.ScenarioTests.test_missing_inference_id) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0191235Z #16 1.307 test_missing_run_id (test_scenarios.ScenarioTests.test_missing_run_id) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0192346Z #16 1.307 test_property_schema (test_scenarios.ScenarioTests.test_property_schema) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0193036Z #16 1.307 test_sample_is_independent (test_scenarios.ScenarioTests.test_sample_is_independent) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0193693Z #16 1.307 test_sample_property (test_scenarios.ScenarioTests.test_sample_property) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0194406Z #16 1.307 test_unexpected_version (test_scenarios.ScenarioTests.test_unexpected_version) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0195181Z #16 1.307 test_valid_prediction (test_scenarios.ScenarioTests.test_valid_prediction) ... ok
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0195713Z #16 1.307 
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0196074Z #16 1.307 ----------------------------------------------------------------------
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0196428Z #16 1.307 Ran 27 tests in 1.018s
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0196646Z #16 1.307 
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0196914Z #16 1.307 OK
+build-locust	Build and publish Locust	2026-12-01T16:14:23.0197093Z #16 DONE 1.3s
+build-locust	Build and publish Locust	2026-12-01T16:14:23.1687138Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:23.1687928Z #17 [11/11] RUN locust --version     && locust -f /app/locustfile.py --list
+build-locust	Build and publish Locust	2026-12-01T16:14:23.7623243Z #17 0.745 locust 2.37.13 from /usr/local/lib/python3.12/site-packages/locust (Python 3.12.16)
+build-locust	Build and publish Locust	2026-12-01T16:14:23.9336655Z #17 0.765 Exception ignored in: <function _removeHandlerRef at 0x77dc72897ba0>
+build-locust	Build and publish Locust	2026-12-01T16:14:23.9337323Z #17 0.765 Traceback (most recent call last):
+build-locust	Build and publish Locust	2026-12-01T16:14:23.9337945Z #17 0.765   File "/usr/local/lib/python3.12/logging/__init__.py", line 884, in _removeHandlerRef
+build-locust	Build and publish Locust	2026-12-01T16:14:23.9338705Z #17 0.765   File "/usr/local/lib/python3.12/logging/__init__.py", line 241, in _acquireLock
+build-locust	Build and publish Locust	2026-12-01T16:14:23.9339409Z #17 0.765   File "/usr/local/lib/python3.12/threading.py", line 198, in acquire
+build-locust	Build and publish Locust	2026-12-01T16:14:23.9340269Z #17 0.765   File "/usr/local/lib/python3.12/site-packages/gevent/thread.py", line 81, in get_ident
+build-locust	Build and publish Locust	2026-12-01T16:14:23.9340902Z #17 0.765 RuntimeError: greenlet is being finalized
+build-locust	Build and publish Locust	2026-12-01T16:14:24.5078935Z #17 1.490 [2026-12-01 16:14:24,506] buildkitsandbox/INFO/locust.main: Starting Locust 2.37.13
+build-locust	Build and publish Locust	2026-12-01T16:14:24.7160998Z #17 1.490 Available Users:
+build-locust	Build and publish Locust	2026-12-01T16:14:24.7161349Z #17 1.490     RealEstateUser
+build-locust	Build and publish Locust	2026-12-01T16:14:24.7161575Z #17 DONE 1.5s
+build-locust	Build and publish Locust	2026-12-01T16:14:24.7161691Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:24.7161789Z #18 exporting to image
+build-locust	Build and publish Locust	2026-12-01T16:14:24.7161990Z #18 exporting layers
+build-locust	Build and publish Locust	2026-12-01T16:14:26.2006639Z #18 exporting layers 1.6s done
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4267849Z #18 ...
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4268136Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4268626Z #19 [auth] ***/mlops-locust:pull,push token for registry-1.docker.io
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4269442Z #19 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4269556Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4269817Z #18 exporting to image
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4270203Z #18 exporting manifest sha256:3afd46dff7cbaa7e120d281496b7da3f1bbbd24704e53956bc8c7d73fcbebe1f done
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4270777Z #18 exporting config sha256:3e3722de960a16ce187ae31976964681376a59d1f395c9125b8459b93c416635 done
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4271322Z #18 exporting attestation manifest sha256:4f1fd52e5047a23449f649613be5363667ca74bb7c5b755cdd291028b20bb9e3 done
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4271909Z #18 exporting manifest list sha256:f7e76be0f355b42f6c63955b7b14acbb2c9f27d3d8bfe0e0e573c18bfa544623 done
+build-locust	Build and publish Locust	2026-12-01T16:14:26.4272305Z #18 pushing layers
+build-locust	Build and publish Locust	2026-12-01T16:14:28.9131664Z #18 pushing layers 2.7s done
+build-locust	Build and publish Locust	2026-12-01T16:14:28.9132903Z #18 pushing manifest for docker.io/***/mlops-locust:876d90c44cf17348b976791df6be36f1ec238b4c@sha256:f7e76be0f355b42f6c63955b7b14acbb2c9f27d3d8bfe0e0e573c18bfa544623
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2298515Z #18 pushing manifest for docker.io/***/mlops-locust:876d90c44cf17348b976791df6be36f1ec238b4c@sha256:f7e76be0f355b42f6c63955b7b14acbb2c9f27d3d8bfe0e0e573c18bfa544623 2.3s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2299426Z #18 DONE 6.7s
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2299710Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2299843Z #20 exporting to GitHub Actions Cache
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2300161Z #20 preparing build cache for export done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2300479Z #20 sending cache export
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2300971Z #20 writing layer sha256:01c8c104c62ee73596295013c1e04542a0aec3a14dbdb0b4aceba7ae4763c41b 0.3s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2301740Z #20 writing layer sha256:14081f730222fe5f703d709293e2994dcddb156c4f97a824830f526447b9d9d1 0.3s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2302464Z #20 writing layer sha256:2ad53c47045705d79cfe9585b4583f18116c8c6aba28db5d3b11dad13f5b3b9c 0.4s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2303184Z #20 writing layer sha256:559614ec73eade258665bcb3bb12874f413827fc083f3a81848095bc4e5701c5 0.3s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2303938Z #20 writing layer sha256:586ef8fa607f22b3af9aff550326816287ea9361ac1932a7ef1874cdef067652 2.0s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2304677Z #20 writing layer sha256:87a80b3841c134403e8ecdd886fae3b69748664e624cb6f06682391cee7983a5 0.3s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2305390Z #20 writing layer sha256:bd5e09e833876a15ce1cf13f5e667e0f3d96748efc8a89232e0dc217867ad36c 0.3s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.2306116Z #20 writing layer sha256:ebc7dad5f249278993723361b1a6db857268e9c29979962d49417355b7b06123
+build-locust	Build and publish Locust	2026-12-01T16:14:31.3861910Z #20 writing layer sha256:ebc7dad5f249278993723361b1a6db857268e9c29979962d49417355b7b06123 0.3s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8502092Z #20 sending cache export 5.6s done
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8502584Z #20 DONE 5.6s
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8704553Z 
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8705094Z #21 resolving provenance for metadata file
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8705406Z #21 DONE 0.0s
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8791297Z ##[group]ImageID
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8791857Z sha256:f7e76be0f355b42f6c63955b7b14acbb2c9f27d3d8bfe0e0e573c18bfa544623
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8792599Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8793134Z ##[group]Digest
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8795342Z sha256:f7e76be0f355b42f6c63955b7b14acbb2c9f27d3d8bfe0e0e573c18bfa544623
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8796074Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8796563Z ##[group]Metadata
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8796843Z {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8797099Z   "buildx.build.provenance": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8797414Z     "builder": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8797984Z       "id": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46688576257/attempts/1"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8798788Z     },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8799134Z     "buildType": "https://mobyproject.org/buildkit@v1",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8799566Z     "materials": [
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8800145Z       {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8800409Z         "uri": "pkg:docker/python@3.12-slim?platform=linux%2Famd64",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8800704Z         "digest": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8801003Z           "sha256": "5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8801345Z         }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8801515Z       }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8801686Z     ],
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8802038Z     "invocation": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8802276Z       "configSource": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8802622Z         "entryPoint": "Dockerfile"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8802948Z       },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8803153Z       "parameters": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8803349Z         "frontend": "dockerfile.v0",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8803567Z         "args": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8803877Z           "build-arg:GIT_SHA": "876d90c44cf17348b976791df6be36f1ec238b4c"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8804398Z         },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8804662Z         "locals": [
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8804841Z           {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8805016Z             "name": "context"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8805218Z           },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8805389Z           {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8805563Z             "name": "dockerfile"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8805764Z           }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8805916Z         ],
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8806074Z         "root": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8806262Z           "configSource": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8806468Z             "path": "Dockerfile"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8806683Z           },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8806851Z           "request": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8807045Z             "args": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8807312Z               "build-arg:GIT_SHA": "876d90c44cf17348b976791df6be36f1ec238b4c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8807658Z               "vcs:localdir:context": "Proyecto_3/locust",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8807945Z               "vcs:localdir:dockerfile": "Proyecto_3/locust",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8808274Z               "vcs:revision": "876d90c44cf17348b976791df6be36f1ec238b4c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8808636Z               "vcs:source": "https://github.com/Bastter001/MLOPS_PUJ-Talleres"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8808947Z             }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8809129Z           }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8809288Z         },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8809468Z         "compatibilityVersion": 30
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8809849Z       },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8810017Z       "environment": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8810270Z         "dockerfileVersion": "1.29.0",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8810540Z         "github_actor": "Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8810794Z         "github_actor_id": "163361931",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8811047Z         "github_event_name": "push",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8811301Z         "github_event_payload": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8811576Z           "after": "876d90c44cf17348b976791df6be36f1ec238b4c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8811841Z           "base_ref": null,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8812102Z           "before": "ae77b8338c6a0df1a7fb4c66df85cc93c4d87b9c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8812364Z           "commits": [
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8812548Z             {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8812725Z               "author": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8812963Z                 "email": "daniel.arguellor@outlook.com",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8813562Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8814005Z                 "username": "Bastter001"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8814230Z               },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8814429Z               "committer": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8814687Z                 "email": "daniel.arguellor@outlook.com",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8815063Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8815366Z                 "username": "Bastter001"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8815595Z               },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8815782Z               "distinct": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8816032Z               "id": "876d90c44cf17348b976791df6be36f1ec238b4c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8816536Z               "message": "Parametrizacion de Locust con modelo champion",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8816858Z               "timestamp": "2026-12-01T11:14:46-05:00",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8817175Z               "tree_id": "46892d3304e7767e7b37fb97e9738b1f6d994a9c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8817641Z               "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/876d90c44cf17348b976791df6be36f1ec238b4c"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8818052Z             }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8818231Z           ],
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8818578Z           "compare": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/compare/ae77b8338c6a...876d90c44cf1",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8820364Z           "created": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8820577Z           "deleted": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8820773Z           "forced": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8820970Z           "head_commit": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8821157Z             "author": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8821377Z               "email": "daniel.arguellor@outlook.com",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8821761Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8822074Z               "username": "Bastter001"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8822294Z             },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8822471Z             "committer": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8822686Z               "email": "daniel.arguellor@outlook.com",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8823024Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8823304Z               "username": "Bastter001"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8823510Z             },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8823695Z             "distinct": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8823924Z             "id": "876d90c44cf17348b976791df6be36f1ec238b4c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8824230Z             "message": "Parametrizacion de Locust con modelo champion",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8824540Z             "timestamp": "2026-12-01T11:14:46-05:00",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8824817Z             "tree_id": "46892d3304e7767e7b37fb97e9738b1f6d994a9c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8825258Z             "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/876d90c44cf17348b976791df6be36f1ec238b4c"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8825710Z           },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8825936Z           "pusher": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8826207Z             "email": "163361931+Bastter001@users.noreply.github.com",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8826516Z             "name": "Bastter001"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8826769Z           },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8826987Z           "ref": "refs/heads/main",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8827242Z           "repository": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8827480Z             "allow_forking": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8827879Z             "archive_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/{archive_format}{/ref}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8828277Z             "archived": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8828650Z             "assignees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/assignees{/user}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8829174Z             "blobs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/blobs{/sha}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8829863Z             "branches_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/branches{/branch}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8830347Z             "clone_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8830872Z             "collaborators_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/collaborators{/collaborator}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8831497Z             "comments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/comments{/number}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8832090Z             "commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/commits{/sha}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8832701Z             "compare_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/compare/{base}...{head}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8833315Z             "contents_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contents/{+path}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8834019Z             "contributors_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contributors",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8834424Z             "created_at": 1787151375,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8834749Z             "default_branch": "main",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8835133Z             "deployments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/deployments",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8835908Z             "description": "Repositorio creado para  el desarrollo y ejecución de las soluciones de talleres de la asignatura MLOPS",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8836392Z             "disabled": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8836886Z             "downloads_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/downloads",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8837382Z             "events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/events",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8837754Z             "fork": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8837978Z             "forks": 0,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8838193Z             "forks_count": 0,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8838541Z             "forks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/forks",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8838960Z             "full_name": "Bastter001/MLOPS_PUJ-Talleres",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8839383Z             "git_commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/commits{/sha}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8840179Z             "git_refs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/refs{/sha}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8840841Z             "git_tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/tags{/sha}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8841314Z             "git_url": "git://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8841634Z             "has_discussions": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8841879Z             "has_downloads": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8842115Z             "has_issues": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8842346Z             "has_pages": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8842564Z             "has_projects": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8842808Z             "has_pull_requests": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8843045Z             "has_wiki": true,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8843262Z             "homepage": null,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8843591Z             "hooks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/hooks",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8844009Z             "html_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8844321Z             "id": 1339706369,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8844524Z             "is_template": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8844962Z             "issue_comment_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/comments{/number}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8845563Z             "issue_events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/events{/number}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8846110Z             "issues_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues{/number}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8846636Z             "keys_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/keys{/key_id}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8847159Z             "labels_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/labels{/name}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8847532Z             "language": "Python",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8847897Z             "languages_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/languages",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8848262Z             "license": null,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8848496Z             "master_branch": "main",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8848851Z             "merges_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/merges",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8849382Z             "milestones_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/milestones{/number}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8849994Z             "mirror_url": null,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8850248Z             "name": "MLOPS_PUJ-Talleres",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8850505Z             "node_id": "R_kgDOT9pMAQ",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8851117Z             "notifications_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/notifications{?since,all,participating}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8851615Z             "open_issues": 0,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8851843Z             "open_issues_count": 0,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8852073Z             "owner": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8852389Z               "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8852794Z               "email": "163361931+Bastter001@users.noreply.github.com",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8853208Z               "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8853879Z               "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8854293Z               "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8854700Z               "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8855016Z               "gravatar_id": "",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8855259Z               "html_url": "https://github.com/Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8855533Z               "id": 163361931,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8855739Z               "login": "Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8855974Z               "name": "Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8856203Z               "node_id": "U_kgDOCby0iw",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8856506Z               "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8856940Z               "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8857441Z               "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8857921Z               "site_admin": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8858465Z               "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8859000Z               "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8859693Z               "type": "User",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8860112Z               "url": "https://api.github.com/users/Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8860526Z               "user_view_type": "public"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8860840Z             },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8861089Z             "private": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8861403Z             "pull_request_creation_policy": "all",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8861980Z             "pulls_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/pulls{/number}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8862536Z             "pushed_at": 1796141612,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8863078Z             "releases_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/releases{/id}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8863634Z             "size": 200007,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8864028Z             "ssh_url": "git@github.com:Bastter001/MLOPS_PUJ-Talleres.git",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8864463Z             "stargazers": 0,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8864763Z             "stargazers_count": 0,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8865290Z             "stargazers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/stargazers",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8866087Z             "statuses_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/statuses/{sha}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8866878Z             "subscribers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscribers",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8867679Z             "subscription_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscription",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8868356Z             "svn_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8868956Z             "tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/tags",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8869797Z             "teams_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/teams",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8870296Z             "topics": [],
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8870783Z             "trees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/trees{/sha}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8871544Z             "updated_at": "2026-11-11T01:27:39Z",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8871993Z             "url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8872435Z             "visibility": "public",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8872731Z             "watchers": 0,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8873012Z             "watchers_count": 0,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8873329Z             "web_commit_signoff_required": false
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8873654Z           },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8873901Z           "sender": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8874439Z             "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8875093Z             "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8875704Z             "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8876347Z             "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8877030Z             "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8877518Z             "gravatar_id": "",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8877868Z             "html_url": "https://github.com/Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8878235Z             "id": 163361931,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8878515Z             "login": "Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8878828Z             "node_id": "U_kgDOCby0iw",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8879275Z             "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8880034Z             "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8880625Z             "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8881068Z             "site_admin": false,
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8881527Z             "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8882213Z             "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8882737Z             "type": "User",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8883078Z             "url": "https://api.github.com/users/Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8883491Z             "user_view_type": "public"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8883790Z           }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8884012Z         },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8884258Z         "github_job": "build-locust",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8884588Z         "github_ref": "refs/heads/main",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8884920Z         "github_ref_name": "main",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8885254Z         "github_ref_protected": "false",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8885592Z         "github_ref_type": "branch",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8885998Z         "github_repository": "Bastter001/MLOPS_PUJ-Talleres",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8886421Z         "github_repository_id": "1339706369",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8886798Z         "github_repository_owner": "Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8887187Z         "github_repository_owner_id": "163361931",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8887561Z         "github_run_attempt": "1",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8887891Z         "github_run_id": "46688576257",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8888223Z         "github_run_number": "4",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8888542Z         "github_runner_arch": "X64",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8888913Z         "github_runner_environment": "github-hosted",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8889318Z         "github_runner_image_os": "ubuntu26",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8889829Z         "github_runner_image_version": "20261122.9.1",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8890261Z         "github_runner_name": "GitHub Actions 1000000024",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8890656Z         "github_runner_os": "Linux",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8891177Z         "github_runner_tracking_id": "github_8a8d3ee3-3d68-429d-a5ff-2f7f6fe45a93",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8891725Z         "github_server_url": "https://github.com",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8892118Z         "github_triggering_actor": "Bastter001",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8892528Z         "github_workflow": "Proyecto 3 - Build Locust",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8893410Z         "github_workflow_ref": "Bastter001/MLOPS_PUJ-Talleres/.github/workflows/proyecto3-locust.yml@refs/heads/main",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8894203Z         "github_workflow_sha": "876d90c44cf17348b976791df6be36f1ec238b4c",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8894667Z         "platform": "linux/amd64"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8894972Z       }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8895210Z     }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8895431Z   },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8896161Z   "buildx.build.ref": "builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3/builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a30/i1jkzvnddgzjzqy8365a5hn6u",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8897138Z   "containerimage.descriptor": {
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8897544Z     "mediaType": "application/vnd.oci.image.index.v1+json",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8898216Z     "digest": "sha256:f7e76be0f355b42f6c63955b7b14acbb2c9f27d3d8bfe0e0e573c18bfa544623",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8898789Z     "size": 856
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8899041Z   },
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8899688Z   "containerimage.digest": "sha256:f7e76be0f355b42f6c63955b7b14acbb2c9f27d3d8bfe0e0e573c18bfa544623",
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8900715Z   "image.name": "***/mlops-locust:876d90c44cf17348b976791df6be36f1ec238b4c"
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8901183Z }
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8901646Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8902075Z ##[group]Reference
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8902747Z builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3/builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a30/i1jkzvnddgzjzqy8365a5hn6u
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8903646Z ##[endgroup]
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8904081Z ##[group]Check build summary support
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8904603Z Build summary supported!
+build-locust	Build and publish Locust	2026-12-01T16:14:31.8905068Z ##[endgroup]
+build-locust	Post Build and publish Locust	﻿2026-12-01T16:14:31.9000167Z Post job cleanup.
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.0948289Z ##[group]Generating build summary
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.0953522Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-ctKIPz/export
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.0968723Z (node:3169) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.0969307Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.2937244Z [command]/usr/bin/docker buildx history export --builder builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3 --output /home/runner/work/_temp/docker-actions-toolkit-ctKIPz/export/Bastter001~MLOPS_PUJ-Talleres~I1JKZV.dockerbuild i1jkzvnddgzjzqy8365a5hn6u --finalize
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.5425059Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-ctKIPz/export/Bastter001~MLOPS_PUJ-Talleres~I1JKZV.dockerbuild (63.08 KB)
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.5442486Z Uploading Bastter001~MLOPS_PUJ-Talleres~I1JKZV.dockerbuild to blob storage
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.9808560Z Beginning upload of artifact content to blob storage
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.9881727Z (node:3169) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build-locust	Post Build and publish Locust	2026-12-01T16:14:32.9888920Z Uploaded bytes 64592
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.1833360Z Finished uploading artifact content to blob storage!
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.1837184Z SHA256 hash of uploaded artifact is b274311aca8d035609d5a3b5907942f16e91d7e5eb0188f86f189663c56f066e
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.1838688Z Finalizing artifact upload
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6537992Z Artifact successfully finalized (15508828397)
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6539221Z Artifact download URL: https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46688576257/artifacts/15508828397
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6560577Z Writing summary
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6571076Z ##[endgroup]
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6571774Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-acoZHG
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6575296Z ##[endgroup]
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6575764Z ##[group]Post cache
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6576633Z State not set
+build-locust	Post Build and publish Locust	2026-12-01T16:14:33.6577081Z ##[endgroup]
+build-locust	Post Login to DockerHub	﻿2026-12-01T16:14:33.6743713Z Post job cleanup.
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9190454Z ##[group]Logout from docker.io
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9207272Z (node:3317) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9207838Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9234713Z [command]/usr/bin/docker logout docker.io
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9390854Z Removing login credentials for docker.io
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9422468Z ##[endgroup]
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9427301Z ##[group]Post cache
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9427593Z State not set
+build-locust	Post Login to DockerHub	2026-12-01T16:14:33.9597973Z ##[endgroup]
+build-locust	Post Set up Docker Buildx	﻿2026-12-01T16:14:33.9656435Z Post job cleanup.
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:34.1697375Z ##[group]Removing builder
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:34.1702430Z (node:3337) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:34.1703030Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:34.2989475Z [command]/usr/bin/docker buildx rm builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:35.4531620Z builder-9e944c8f-9ce0-4879-a4ec-03b5eb9fa0a3 removed
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:35.4576478Z ##[endgroup]
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:35.4577052Z ##[group]Cleaning up certificates
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:35.4580050Z ##[endgroup]
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:35.4581018Z ##[group]Post cache
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:35.4582889Z State not set
+build-locust	Post Set up Docker Buildx	2026-12-01T16:14:35.4583293Z ##[endgroup]
+build-locust	Post Checkout repository	﻿2026-12-01T16:14:35.4774476Z Post job cleanup.
+build-locust	Post Checkout repository	2026-12-01T16:14:35.5556308Z [command]/usr/bin/git version
+build-locust	Post Checkout repository	2026-12-01T16:14:35.5601640Z git version 2.56.1
+build-locust	Post Checkout repository	2026-12-01T16:14:35.5637647Z Temporarily overriding HOME='/home/runner/work/_temp/c4dffc9a-8101-40d4-b618-58f74933b05c' before making global git config changes
+build-locust	Post Checkout repository	2026-12-01T16:14:35.5639004Z Adding repository directory to the temporary git global config as a safe directory
+build-locust	Post Checkout repository	2026-12-01T16:14:35.5643509Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-locust	Post Checkout repository	2026-12-01T16:14:35.5690448Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-locust	Post Checkout repository	2026-12-01T16:14:35.5733005Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-locust	Post Checkout repository	2026-12-01T16:14:35.6068293Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-locust	Post Checkout repository	2026-12-01T16:14:35.6105271Z http.https://github.com/.extraheader
+build-locust	Post Checkout repository	2026-12-01T16:14:35.6129925Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build-locust	Post Checkout repository	2026-12-01T16:14:35.6165094Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-locust	Post Checkout repository	2026-12-01T16:14:35.6504216Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-locust	Post Checkout repository	2026-12-01T16:14:35.6540828Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-locust	Complete job	﻿2026-12-01T16:14:35.6966653Z Cleaning up orphan processes
+build-locust	Complete job	2026-12-01T16:14:35.7329479Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, docker/build-push-action@v6, docker/login-action@v3, docker/setup-buildx-action@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

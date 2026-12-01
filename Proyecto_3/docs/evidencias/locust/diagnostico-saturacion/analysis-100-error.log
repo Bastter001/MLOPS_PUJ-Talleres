@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/estudiante/MLOPS_PUJ-Talleres/Proyecto_3/locust/scripts/analyze_results.py", line 88, in <module>
+    metric(after, "requests_total")
+  File "/home/estudiante/MLOPS_PUJ-Talleres/Proyecto_3/locust/scripts/analyze_results.py", line 44, in metric
+    assert len(values) == 1, (name, values)
+AssertionError: ('requests_total', [])

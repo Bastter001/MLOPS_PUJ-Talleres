@@ -1,0 +1,18 @@
+{
+  "source": "locust_final_runtime_stats",
+  "requests": 4647,
+  "failures": 3684,
+  "successful_requests": 963,
+  "requests_per_second": 25.913166238617954,
+  "average_latency_ms": 1773.1028856441646,
+  "p50_ms": 1700.0,
+  "p95_ms": 2600.0,
+  "p99_ms": 2900.0,
+  "maximum_latency_ms": 3302.74849710986,
+  "failure_details": [
+    {
+      "Error": "HTTP 429",
+      "Occurrences": 3684
+    }
+  ]
+}

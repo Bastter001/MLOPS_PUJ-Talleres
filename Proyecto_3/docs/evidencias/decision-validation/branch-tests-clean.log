@@ -1,0 +1,20 @@
+test_invalid_terminal_state_is_blocked (__main__.FinalizationTests.test_invalid_terminal_state_is_blocked) ... ok
+test_valid_terminal_states (__main__.FinalizationTests.test_valid_terminal_states) ... ok
+test_approved_candidate_selects_promotion (__main__.PromotionBranchTests.test_approved_candidate_selects_promotion) ... ok
+test_insufficient_mae_selects_rejection (__main__.PromotionBranchTests.test_insufficient_mae_selects_rejection) ... ok
+test_rmse_degradation_selects_rejection (__main__.PromotionBranchTests.test_rmse_degradation_selects_rejection) ... ok
+test_active_candidate_cannot_be_rejected (__main__.RejectionSafetyTests.test_active_candidate_cannot_be_rejected) ... ok
+test_approved_candidate_cannot_be_rejected (__main__.RejectionSafetyTests.test_approved_candidate_cannot_be_rejected) ... ok
+test_changed_production_blocks_rejection (__main__.RejectionSafetyTests.test_changed_production_blocks_rejection) ... ok
+test_rejected_candidate_preserves_champion (__main__.RejectionSafetyTests.test_rejected_candidate_preserves_champion) ... ok
+test_unapproved_candidate_cannot_be_promoted (__main__.RejectionSafetyTests.test_unapproved_candidate_cannot_be_promoted) ... ok
+test_drift_selects_training (__main__.TrainingBranchTests.test_drift_selects_training) ... ok
+test_duplicate_batch_selects_skip (__main__.TrainingBranchTests.test_duplicate_batch_selects_skip) ... ok
+test_no_trigger_selects_skip (__main__.TrainingBranchTests.test_no_trigger_selects_skip) ... ok
+test_skip_finishes_history (__main__.TrainingBranchTests.test_skip_finishes_history) ... ok
+test_training_without_authorization_is_blocked (__main__.TrainingBranchTests.test_training_without_authorization_is_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.031s
+
+OK

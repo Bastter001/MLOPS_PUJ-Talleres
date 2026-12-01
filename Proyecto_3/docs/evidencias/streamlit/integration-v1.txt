@@ -1,0 +1,18 @@
+GIT_COMMIT: d50c9967a7ae2a31189217e0f53ab440abfd1c7a
+STREAMLIT_HEALTH: SUCCESS
+FASTAPI_CONNECTIVITY: SUCCESS
+ACTIVE_MODEL: {'model_name': 'proyecto3-real-estate-price', 'alias': 'champion', 'version': '2', 'mlflow_run_id': 'd97353de7b0345b9a3c1a5dc43344afa', 'refresh_interval_seconds': 30, 'git_commit': '6077c29abbc7aad11fa215f3c99db5a860823f0b'}
+DATABASE_USER: proyecto3_reader
+DATABASE_READ_ONLY: on
+POSTGRESQL_CONNECTIVITY: SUCCESS
+TRAINING_HISTORY: SUCCESS
+TRAINING_HISTORY_ROWS: 3
+VALIDATION_REPORTS: SUCCESS
+INFERENCE_SUMMARY: SUCCESS
+model_version           status  requests  average_latency_ms
+            1          SUCCESS         3             116.978
+            2          SUCCESS         1             126.965
+ Not assigned VALIDATION_ERROR         4               1.345
+INFERENCE_HISTORY: SUCCESS
+INFERENCE_LATENCY: SUCCESS
+STREAMLIT_INTEGRATION: SUCCESS

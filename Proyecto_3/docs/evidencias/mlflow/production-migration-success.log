@@ -1,0 +1,90 @@
+2026/12/01 15:39:44 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:39:44 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:39:44 INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+2026-12-01 15:39:44 INFO  [alembic.runtime.migration] Will assume transactional DDL.
+2026-12-01 15:39:44 INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+2026-12-01 15:39:44 INFO  [alembic.runtime.migration] Will assume transactional DDL.
+2026/12/01 15:39:44 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:39:45 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:39:45 INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+2026-12-01 15:39:45 INFO  [alembic.runtime.migration] Will assume transactional DDL.
+[MLflow] Security middleware enabled. Allowed hosts: mlflow, mlflow:5000, mlflow.mlops.svc, and 9 more. CORS origins: http://localhost:5000, http://127.0.0.1:5000.
+/usr/local/lib/python3.11/site-packages/fastapi/middleware/wsgi.py:1: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import (
+INFO:     Started server process [12]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:5000 (Press CTRL+C to quit)
+INFO:     10.42.0.1:45604 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:45616 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42216 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42220 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:34286 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42194 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:42210 - "GET /health HTTP/1.1" 200 OK
+2026/12/01 15:40:31 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/01 15:40:31 INFO mlflow.store.db.utils: Updating database tables
+2026-12-01 15:40:31 INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+2026-12-01 15:40:31 INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO:     10.42.0.189:38614 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38476 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38478 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:33536 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:49000 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:49006 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:48972 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:33200 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:33214 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:56134 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38186 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38198 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:59090 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:45150 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:45156 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:59956 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39286 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39296 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:54196 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:46696 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:46708 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:44464 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:54106 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:54110 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:56728 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:55858 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:55866 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52114 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:34114 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:34116 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:33008 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:36680 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:36682 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:58454 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:43184 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:43190 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:35626 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:60150 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:60158 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:39786 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:58002 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:58016 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:35942 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:50840 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:50842 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38132 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52374 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:52384 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:58498 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:50966 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:50972 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:50148 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:56174 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:56186 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:38040 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:47752 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:47758 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:47110 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:50740 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.1:50750 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.42.0.189:43308 - "GET /api/2.0/mlflow/registered-models/alias?name=proyecto3-real-estate-price&alias=champion HTTP/1.1" 200 OK
+INFO:     10.42.0.1:38518 - "GET /health HTTP/1.1" 200 OK

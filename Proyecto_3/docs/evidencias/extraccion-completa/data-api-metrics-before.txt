@@ -1,0 +1,176 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 375.0
+python_gc_objects_collected_total{generation="1"} 183.0
+python_gc_objects_collected_total{generation="2"} 0.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 1333.0
+python_gc_collections_total{generation="1"} 121.0
+python_gc_collections_total{generation="2"} 2.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="10",patchlevel="22",version="3.10.22"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 9.07087872e+08
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 3.3089536e+08
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79571096597e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 911.44
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 15.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP data_requests_total Número total de peticiones al endpoint /data
+# TYPE data_requests_total counter
+data_requests_total{day="-",group_number="8"} 4.0
+# HELP data_requests_created Número total de peticiones al endpoint /data
+# TYPE data_requests_created gauge
+data_requests_created{day="-",group_number="8"} 1.7958872918889546e+09
+# HELP last_batch_served Último número de batch entregado por grupo y día
+# TYPE last_batch_served gauge
+last_batch_served{day="-",group_number="8"} 3.0
+# HELP records_served_total Número total de registros servidos por grupo y día
+# TYPE records_served_total counter
+records_served_total{day="-",group_number="8"} 402756.0
+# HELP records_served_created Número total de registros servidos por grupo y día
+# TYPE records_served_created gauge
+records_served_created{day="-",group_number="8"} 1.7958872918890622e+09
+# HELP data_api_info Versión de la API de datos y backend de estado
+# TYPE data_api_info gauge
+data_api_info{backend="archivo",version="v2"} 1.0
+# HELP group_batch_current Batch actual del grupo (-1 = sin iniciar, 0..5 = último batch recibido)
+# TYPE group_batch_current gauge
+group_batch_current{day="-",group_number="8"} 3.0
+# HELP group_last_request_timestamp_seconds Unix timestamp de la última petición a /data del grupo
+# TYPE group_last_request_timestamp_seconds gauge
+group_last_request_timestamp_seconds{day="-",group_number="8"} 1.7960441684282842e+09
+# HELP group_records_received Registros acumulados que el grupo ha recibido en su ciclo actual
+# TYPE group_records_received gauge
+group_records_received{day="-",group_number="8"} 402756.0
+# HELP data_batch_size_records Número de registros de cada batch
+# TYPE data_batch_size_records gauge
+data_batch_size_records{batch="0"} 73784.0
+data_batch_size_records{batch="1"} 94551.0
+data_batch_size_records{batch="2"} 230366.0
+data_batch_size_records{batch="3"} 4055.0
+data_batch_size_records{batch="4"} 320696.0
+data_batch_size_records{batch="5"} 361457.0
+# HELP http_requests_total Total number of requests by method, status and handler.
+# TYPE http_requests_total counter
+http_requests_total{handler="/health",method="GET",status="2xx"} 65069.0
+http_requests_total{handler="/data",method="GET",status="2xx"} 4.0
+http_requests_total{handler="/metrics",method="GET",status="2xx"} 1.0
+http_requests_total{handler="/openapi.json",method="GET",status="2xx"} 1.0
+# HELP http_requests_created Total number of requests by method, status and handler.
+# TYPE http_requests_created gauge
+http_requests_created{handler="/health",method="GET",status="2xx"} 1.7957109712036316e+09
+http_requests_created{handler="/data",method="GET",status="2xx"} 1.795887300280357e+09
+http_requests_created{handler="/metrics",method="GET",status="2xx"} 1.7959198427145457e+09
+http_requests_created{handler="/openapi.json",method="GET",status="2xx"} 1.7961447022152712e+09
+# HELP http_request_size_bytes Content length of incoming requests by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_request_size_bytes summary
+http_request_size_bytes_count{handler="/health"} 65069.0
+http_request_size_bytes_sum{handler="/health"} 0.0
+http_request_size_bytes_count{handler="/data"} 4.0
+http_request_size_bytes_sum{handler="/data"} 0.0
+http_request_size_bytes_count{handler="/metrics"} 1.0
+http_request_size_bytes_sum{handler="/metrics"} 0.0
+http_request_size_bytes_count{handler="/openapi.json"} 1.0
+http_request_size_bytes_sum{handler="/openapi.json"} 0.0
+# HELP http_request_size_bytes_created Content length of incoming requests by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_request_size_bytes_created gauge
+http_request_size_bytes_created{handler="/health"} 1.795710971203666e+09
+http_request_size_bytes_created{handler="/data"} 1.7958873002804136e+09
+http_request_size_bytes_created{handler="/metrics"} 1.7959198427145767e+09
+http_request_size_bytes_created{handler="/openapi.json"} 1.7961447022153103e+09
+# HELP http_response_size_bytes Content length of outgoing responses by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_response_size_bytes summary
+http_response_size_bytes_count{handler="/health"} 65069.0
+http_response_size_bytes_sum{handler="/health"} 976035.0
+http_response_size_bytes_count{handler="/data"} 4.0
+http_response_size_bytes_sum{handler="/data"} 8.8771912e+07
+http_response_size_bytes_count{handler="/metrics"} 1.0
+http_response_size_bytes_sum{handler="/metrics"} 9480.0
+http_response_size_bytes_count{handler="/openapi.json"} 1.0
+http_response_size_bytes_sum{handler="/openapi.json"} 2893.0
+# HELP http_response_size_bytes_created Content length of outgoing responses by handler. Only value of header is respected. Otherwise ignored. No percentile calculated. 
+# TYPE http_response_size_bytes_created gauge
+http_response_size_bytes_created{handler="/health"} 1.795710971203707e+09
+http_response_size_bytes_created{handler="/data"} 1.7958873002804613e+09
+http_response_size_bytes_created{handler="/metrics"} 1.7959198427146146e+09
+http_response_size_bytes_created{handler="/openapi.json"} 1.7961447022153523e+09
+# HELP http_request_duration_highr_seconds Latency with many buckets but no API specific labels. Made for more accurate percentile calculations. 
+# TYPE http_request_duration_highr_seconds histogram
+http_request_duration_highr_seconds_bucket{le="0.01"} 64810.0
+http_request_duration_highr_seconds_bucket{le="0.025"} 65052.0
+http_request_duration_highr_seconds_bucket{le="0.05"} 65062.0
+http_request_duration_highr_seconds_bucket{le="0.075"} 65064.0
+http_request_duration_highr_seconds_bucket{le="0.1"} 65068.0
+http_request_duration_highr_seconds_bucket{le="0.25"} 65070.0
+http_request_duration_highr_seconds_bucket{le="0.5"} 65070.0
+http_request_duration_highr_seconds_bucket{le="0.75"} 65071.0
+http_request_duration_highr_seconds_bucket{le="1.0"} 65072.0
+http_request_duration_highr_seconds_bucket{le="1.5"} 65072.0
+http_request_duration_highr_seconds_bucket{le="2.0"} 65072.0
+http_request_duration_highr_seconds_bucket{le="2.5"} 65072.0
+http_request_duration_highr_seconds_bucket{le="3.0"} 65072.0
+http_request_duration_highr_seconds_bucket{le="3.5"} 65072.0
+http_request_duration_highr_seconds_bucket{le="4.0"} 65072.0
+http_request_duration_highr_seconds_bucket{le="4.5"} 65072.0
+http_request_duration_highr_seconds_bucket{le="5.0"} 65072.0
+http_request_duration_highr_seconds_bucket{le="7.5"} 65072.0
+http_request_duration_highr_seconds_bucket{le="10.0"} 65073.0
+http_request_duration_highr_seconds_bucket{le="30.0"} 65074.0
+http_request_duration_highr_seconds_bucket{le="60.0"} 65075.0
+http_request_duration_highr_seconds_bucket{le="+Inf"} 65075.0
+http_request_duration_highr_seconds_count 65075.0
+http_request_duration_highr_seconds_sum 180.02271766820922
+# HELP http_request_duration_highr_seconds_created Latency with many buckets but no API specific labels. Made for more accurate percentile calculations. 
+# TYPE http_request_duration_highr_seconds_created gauge
+http_request_duration_highr_seconds_created 1.7957109709497585e+09
+# HELP http_request_duration_seconds Latency with only few buckets by handler. Made to be only used if aggregation by handler is important. 
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{handler="/health",le="0.1",method="GET"} 65067.0
+http_request_duration_seconds_bucket{handler="/health",le="0.5",method="GET"} 65069.0
+http_request_duration_seconds_bucket{handler="/health",le="1.0",method="GET"} 65069.0
+http_request_duration_seconds_bucket{handler="/health",le="+Inf",method="GET"} 65069.0
+http_request_duration_seconds_count{handler="/health",method="GET"} 65069.0
+http_request_duration_seconds_sum{handler="/health",method="GET"} 126.14681514864787
+http_request_duration_seconds_bucket{handler="/data",le="0.1",method="GET"} 0.0
+http_request_duration_seconds_bucket{handler="/data",le="0.5",method="GET"} 0.0
+http_request_duration_seconds_bucket{handler="/data",le="1.0",method="GET"} 1.0
+http_request_duration_seconds_bucket{handler="/data",le="+Inf",method="GET"} 4.0
+http_request_duration_seconds_count{handler="/data",method="GET"} 4.0
+http_request_duration_seconds_sum{handler="/data",method="GET"} 53.2603733795695
+http_request_duration_seconds_bucket{handler="/metrics",le="0.1",method="GET"} 1.0
+http_request_duration_seconds_bucket{handler="/metrics",le="0.5",method="GET"} 1.0
+http_request_duration_seconds_bucket{handler="/metrics",le="1.0",method="GET"} 1.0
+http_request_duration_seconds_bucket{handler="/metrics",le="+Inf",method="GET"} 1.0
+http_request_duration_seconds_count{handler="/metrics",method="GET"} 1.0
+http_request_duration_seconds_sum{handler="/metrics",method="GET"} 0.08264388283714652
+http_request_duration_seconds_bucket{handler="/openapi.json",le="0.1",method="GET"} 0.0
+http_request_duration_seconds_bucket{handler="/openapi.json",le="0.5",method="GET"} 0.0
+http_request_duration_seconds_bucket{handler="/openapi.json",le="1.0",method="GET"} 1.0
+http_request_duration_seconds_bucket{handler="/openapi.json",le="+Inf",method="GET"} 1.0
+http_request_duration_seconds_count{handler="/openapi.json",method="GET"} 1.0
+http_request_duration_seconds_sum{handler="/openapi.json",method="GET"} 0.5328852571547031
+# HELP http_request_duration_seconds_created Latency with only few buckets by handler. Made to be only used if aggregation by handler is important. 
+# TYPE http_request_duration_seconds_created gauge
+http_request_duration_seconds_created{handler="/health",method="GET"} 1.7957109712037559e+09
+http_request_duration_seconds_created{handler="/data",method="GET"} 1.7958873002805195e+09
+http_request_duration_seconds_created{handler="/metrics",method="GET"} 1.795919842714657e+09
+http_request_duration_seconds_created{handler="/openapi.json",method="GET"} 1.7961447022154298e+09

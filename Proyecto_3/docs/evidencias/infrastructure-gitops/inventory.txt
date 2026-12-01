@@ -1,0 +1,36 @@
+NAME                                 READY   AGE
+statefulset.apps/airflow-scheduler   1/1     27d
+statefulset.apps/postgres            1/1     30d
+
+NAME                                    READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/airflow-api-server      1/1     1            1           27d
+deployment.apps/airflow-dag-processor   1/1     1            1           27d
+deployment.apps/data-api                1/1     1            1           4d8h
+deployment.apps/grafana                 1/1     1            1           45h
+deployment.apps/inference-api           1/1     1            1           2d1h
+deployment.apps/locust                  1/1     1            1           35h
+deployment.apps/minio                   1/1     1            1           30d
+deployment.apps/mlflow                  1/1     1            1           27d
+deployment.apps/prometheus              1/1     1            1           46h
+deployment.apps/streamlit               1/1     1            1           46h
+
+NAME                         TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)             AGE
+service/airflow-api-server   ClusterIP   10.43.11.134    <none>        8080/TCP            27d
+service/airflow-scheduler    ClusterIP   None            <none>        8793/TCP            27d
+service/data-api             ClusterIP   10.43.246.134   <none>        80/TCP              4d8h
+service/grafana              ClusterIP   10.43.101.68    <none>        3000/TCP            45h
+service/inference-api        ClusterIP   10.43.231.144   <none>        8000/TCP            2d1h
+service/locust               ClusterIP   10.43.139.235   <none>        8089/TCP            35h
+service/minio                ClusterIP   10.43.58.20     <none>        9000/TCP,9001/TCP   30d
+service/mlflow               ClusterIP   10.43.233.107   <none>        5000/TCP            27d
+service/postgres             ClusterIP   10.43.234.156   <none>        5432/TCP            30d
+service/prometheus           ClusterIP   10.43.51.211    <none>        9090/TCP            46h
+service/streamlit            ClusterIP   10.43.120.14    <none>        8501/TCP            46h
+
+NAME                                             STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/grafana-data               Bound    pvc-a9336414-0a10-4242-bc53-a8bf19cef1f4   1Gi        RWO            local-path     <unset>                 45h
+persistentvolumeclaim/locust-reports             Bound    pvc-8f08cb69-f807-4e40-8c70-14597cb75342   1Gi        RWO            local-path     <unset>                 35h
+persistentvolumeclaim/logs-airflow-scheduler-0   Bound    pvc-f3a2fb76-ee16-4e9b-82c4-a1902b30fd56   100Gi      RWO            local-path     <unset>                 27d
+persistentvolumeclaim/minio-data                 Bound    pvc-4294bdf4-a5db-4f8d-b86e-44a358bbbf01   2Gi        RWO            local-path     <unset>                 30d
+persistentvolumeclaim/pgdata-postgres-0          Bound    pvc-363dc9e9-7e7f-489e-85f4-da0fb189012e   10Gi       RWO            local-path     <unset>                 30d
+persistentvolumeclaim/prometheus-data            Bound    pvc-0c23822e-4067-47d1-a06c-ccf81c954769   5Gi        RWO            local-path     <unset>                 46h

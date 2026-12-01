@@ -1,0 +1,107 @@
+{
+  "environment": {
+    "database": "proyecto3_validation",
+    "user": "proyecto3_training",
+    "policy_sha256": "acb7b5a23c134158bf10550eb49364365b9bafcad59c20ab7c1088dcbde07c0a",
+    "git_commit": "270215480d050e07f442e88b46b527807af4a170",
+    "source_group": 8,
+    "data_origin": "CONTROLLED_SYNTHETIC"
+  },
+  "trained_models": {
+    "champion": {
+      "registered": {
+        "model_name": "proyecto3-validation-price",
+        "model_version": "1",
+        "run_id": "8f7e40f18ad448f0934977e3bdb4cb07",
+        "model_id": "m-c24c0805afd64ada8d448badc918b888",
+        "dataset_hash": "45b13d81ee43a847e3725c64eab3cc7bd098189635958495bdc00ba2bbcd72bc",
+        "status": "READY"
+      },
+      "metrics": {
+        "mae": 840.5392378010869,
+        "rmse": 1030.468878221089
+      },
+      "test_dataset_hash": "f2623331b0296101d97bfb3553f095acd2abf50326790ba4c9cea5ed68866fea"
+    },
+    "candidate": {
+      "registered": {
+        "model_name": "proyecto3-validation-price",
+        "model_version": "2",
+        "run_id": "30ce2a68074149ba9588b605afdf640c",
+        "model_id": "m-d996ee560a6f441a839cc5f6a7963999",
+        "dataset_hash": "45b13d81ee43a847e3725c64eab3cc7bd098189635958495bdc00ba2bbcd72bc",
+        "status": "READY"
+      },
+      "metrics": {
+        "mae": 45741.95400777024,
+        "rmse": 53864.327331287575
+      },
+      "test_dataset_hash": "f2623331b0296101d97bfb3553f095acd2abf50326790ba4c9cea5ed68866fea"
+    }
+  },
+  "skip_training": {
+    "branch": "skip_training",
+    "result": {
+      "dag_run_id": "controlled-skip-integration",
+      "batch_id": "controlled-skip-batch",
+      "training_decision": "SKIP_TRAINING",
+      "candidate_version": null,
+      "production_version": "1",
+      "promotion_decision": null,
+      "final_status": "SKIPPED_TRAINING"
+    },
+    "reasons": [
+      {
+        "code": "NO_RETRAINING_TRIGGER"
+      }
+    ],
+    "accumulated_records": 2200,
+    "new_records": 200,
+    "champion_preserved": true
+  },
+  "rejection": {
+    "branch": "reject_model",
+    "comparison": {
+      "mae_improvement": -53.41977239210699,
+      "rmse_degradation": 51.271668237350575,
+      "mae_pass": false,
+      "rmse_pass": false,
+      "approved": false,
+      "decision": "REJECT",
+      "production_version": "1",
+      "candidate_run_id": "30ce2a68074149ba9588b605afdf640c",
+      "production_run_id": "8f7e40f18ad448f0934977e3bdb4cb07",
+      "candidate_metrics": {
+        "mae": 45741.95400777024,
+        "rmse": 53864.327331287575
+      },
+      "production_metrics": {
+        "mae": 840.5392378010869,
+        "rmse": 1030.468878221089
+      },
+      "evaluation_dataset_hash": "f2623331b0296101d97bfb3553f095acd2abf50326790ba4c9cea5ed68866fea",
+      "evaluation_records": 100
+    },
+    "result": {
+      "decision": "REJECT",
+      "candidate_version": "2",
+      "production_version": "1"
+    },
+    "final": {
+      "dag_run_id": "controlled-reject-integration",
+      "batch_id": "controlled-reject-batch",
+      "training_decision": "TRAIN",
+      "candidate_version": "2",
+      "production_version": "1",
+      "promotion_decision": "REJECT",
+      "final_status": "REJECTED"
+    },
+    "champion_before": "1",
+    "champion_after": "1",
+    "champion_run_id_unchanged": true,
+    "candidate_version": "2",
+    "candidate_tag": "REJECT",
+    "champion_preserved": true
+  },
+  "integration_confirmed": true
+}

@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "non_root": true,
+    "mlflow_version": true,
+    "git_commit": true,
+    "postgres_connection": true,
+    "postgres_read_only": true,
+    "four_model_versions": true,
+    "champion_version_4": true,
+    "champion_run_id": true,
+    "minio_connection": true,
+    "minio_objects_preserved": true,
+    "minio_bytes_preserved": true,
+    "minio_object_read": true
+  },
+  "checks_passed": 12,
+  "database": "mlflowdb",
+  "schema_revision": "bf29a5ff90ea",
+  "registered_versions": 4,
+  "champion_version": "4",
+  "champion_run_id": "dd2c997827df46e8b8b2e2fea9012727",
+  "minio_objects": 140,
+  "minio_bytes": 231695279,
+  "preflight_confirmed": true
+}
+MLFLOW_PRODUCTION_PREFLIGHT: SUCCESS

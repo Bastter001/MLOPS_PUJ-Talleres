@@ -1,0 +1,28 @@
+{
+  "scenario": "users-10-20261129T135559Z",
+  "requests": 708,
+  "failures": 0,
+  "success_rate_percent": 100.0,
+  "requests_per_second": 3.9980489532003185,
+  "average_latency_ms": 512.5856191369752,
+  "p50_ms": 420.0,
+  "p95_ms": 1200.0,
+  "p99_ms": 1700.0,
+  "maximum_latency_ms": 2270.0748560018837,
+  "prometheus_requests_delta": 714.0,
+  "database_requests_delta": 714,
+  "audit_errors_delta": 0.0,
+  "server_errors_delta": 0.0,
+  "fastapi_unchanged": true,
+  "locust_exit_code": 0,
+  "checks": {
+    "success_rate": true,
+    "p95": true,
+    "p99": true,
+    "audit_errors": true,
+    "server_errors": true,
+    "fastapi_unchanged": true,
+    "requests_reconciled": false
+  },
+  "accepted": false
+}

@@ -1,0 +1,28 @@
+{
+  "model": {
+    "model_name": "proyecto3-real-estate-price",
+    "alias": "champion",
+    "version": "1",
+    "mlflow_run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+    "refresh_interval_seconds": 30,
+    "git_commit": "6077c29abbc7aad11fa215f3c99db5a860823f0b"
+  },
+  "input": {
+    "bed": 3,
+    "bath": 2,
+    "acre_lot": 0.23,
+    "house_size": 1837,
+    "state": "Texas",
+    "city": "Houston",
+    "zip_code": "77001"
+  },
+  "prediction": {
+    "inference_id": "26df8da8-9c4f-4a02-aa50-e858d9e9dc62",
+    "prediction": 265070.6957301996,
+    "model_name": "proyecto3-real-estate-price",
+    "model_version": "1",
+    "mlflow_run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+    "latency_ms": 156.387,
+    "status": "SUCCESS"
+  }
+}

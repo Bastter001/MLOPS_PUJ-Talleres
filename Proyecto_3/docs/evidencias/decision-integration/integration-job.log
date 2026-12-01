@@ -1,0 +1,258 @@
+===== NETWORK ISOLATION =====
+{
+  "checks": {
+    "validation_database": true,
+    "validation_user": true,
+    "validation_mlflow": true,
+    "production_postgres_dns_resolved": true,
+    "production_postgres_blocked": true,
+    "production_postgres_ip_10.43.234.156_blocked": true,
+    "production_mlflow_dns_resolved": true,
+    "production_mlflow_blocked": true,
+    "production_mlflow_ip_10.43.233.107_blocked": true,
+    "production_data_api_dns_resolved": true,
+    "production_data_api_blocked": true,
+    "production_data_api_ip_10.43.246.134_blocked": true,
+    "production_fastapi_dns_resolved": true,
+    "production_fastapi_blocked": true,
+    "production_fastapi_ip_10.43.231.144_blocked": true,
+    "production_minio_dns_resolved": true,
+    "production_minio_blocked": true,
+    "production_minio_ip_10.43.58.20_blocked": true
+  },
+  "isolation_confirmed": true
+}
+VALIDATION_ISOLATION: SUCCESS
+===== UNIT TESTS =====
+test_ingestion_retries (test_dag.DAGTests.test_ingestion_retries) ... ok
+test_max_active_runs (test_dag.DAGTests.test_max_active_runs) ... ok
+test_promotion_branch (test_dag.DAGTests.test_promotion_branch) ... ok
+test_task_count (test_dag.DAGTests.test_task_count) ... ok
+test_terminal_join (test_dag.DAGTests.test_terminal_join) ... ok
+test_training_branch (test_dag.DAGTests.test_training_branch) ... ok
+test_data_drift (test_decision.DecisionTests.test_data_drift) ... ok
+test_data_growth (test_decision.DecisionTests.test_data_growth) ... ok
+test_initial_training (test_decision.DecisionTests.test_initial_training) ... ok
+test_insufficient_data (test_decision.DecisionTests.test_insufficient_data) ... ok
+test_insufficient_recent_records (test_decision.DecisionTests.test_insufficient_recent_records) ... ok
+test_invalid_quality_ratio (test_decision.DecisionTests.test_invalid_quality_ratio) ... ok
+test_mae_degradation (test_decision.DecisionTests.test_mae_degradation) ... ok
+test_new_categories (test_decision.DecisionTests.test_new_categories) ... ok
+test_no_trigger (test_decision.DecisionTests.test_no_trigger) ... ok
+test_quality_failure (test_decision.DecisionTests.test_quality_failure) ... ok
+test_binary_distribution_shift (test_discrete_drift.DiscreteDriftTests.test_binary_distribution_shift) ... ok
+test_binary_distribution_stable (test_discrete_drift.DiscreteDriftTests.test_binary_distribution_stable) ... ok
+test_unseen_discrete_values (test_discrete_drift.DiscreteDriftTests.test_unseen_discrete_values) ... ok
+test_categorical_identical (test_drift.DriftTests.test_categorical_identical) ... ok
+test_categorical_shift (test_drift.DriftTests.test_categorical_shift) ... ok
+test_categories_not_double_counted (test_drift.DriftTests.test_categories_not_double_counted) ... ok
+test_constant_distribution_shift (test_drift.DriftTests.test_constant_distribution_shift) ... ok
+test_identical_distributions (test_drift.DriftTests.test_identical_distributions) ... ok
+test_missing_numeric_values (test_drift.DriftTests.test_missing_numeric_values) ... ok
+test_new_categories (test_drift.DriftTests.test_new_categories) ... ok
+test_shifted_distribution (test_drift.DriftTests.test_shifted_distribution) ... ok
+test_fresh_test_records (test_incremental.IncrementalTests.test_fresh_test_records) ... ok
+test_historical_duplicates_excluded (test_incremental.IncrementalTests.test_historical_duplicates_excluded) ... ok
+test_incremental_sizes (test_incremental.IncrementalTests.test_incremental_sizes) ... ok
+test_insufficient_recent_data (test_incremental.IncrementalTests.test_insufficient_recent_data) ... ok
+test_no_historical_test_leakage (test_incremental.IncrementalTests.test_no_historical_test_leakage) ... ok
+test_no_novel_records (test_incremental.IncrementalTests.test_no_novel_records) ... ok
+test_existing_raw_recovered (test_ingestion_recovery.IngestionRecoveryTests.test_existing_raw_recovered) ... ok
+test_http_error_not_recovered (test_ingestion_recovery.IngestionRecoveryTests.test_http_error_not_recovered) ... ok
+test_linked_duplicate_recovered (test_ingestion_recovery.IngestionRecoveryTests.test_linked_duplicate_recovered) ... ok
+test_unresolved_execution_blocks_api (test_ingestion_recovery.IngestionRecoveryTests.test_unresolved_execution_blocks_api) ... ok
+test_invalid_terminal_state_is_blocked (test_pipeline_branches.FinalizationTests.test_invalid_terminal_state_is_blocked) ... ok
+2026-11-30T20:29:22.306405Z [info     ] PIPELINE_RESULT: {"dag_run_id": "controlled-finalization-test", "batch_id": "controlled-test-batch", "training_decision": "SKIP_TRAINING", "candidate_version": null, "production_version": "4", "promotion_decision": null, "final_status": "SKIPPED_TRAINING"} [src.pipeline_tasks] loc=pipeline_tasks.py:1233
+2026-11-30T20:29:22.307120Z [info     ] PIPELINE_RESULT: {"dag_run_id": "controlled-finalization-test", "batch_id": "controlled-test-batch", "training_decision": "TRAIN", "candidate_version": null, "production_version": "4", "promotion_decision": null, "final_status": "REJECTED"} [src.pipeline_tasks] loc=pipeline_tasks.py:1233
+2026-11-30T20:29:22.307704Z [info     ] PIPELINE_RESULT: {"dag_run_id": "controlled-finalization-test", "batch_id": "controlled-test-batch", "training_decision": "TRAIN", "candidate_version": null, "production_version": "4", "promotion_decision": null, "final_status": "PROMOTED"} [src.pipeline_tasks] loc=pipeline_tasks.py:1233
+test_valid_terminal_states (test_pipeline_branches.FinalizationTests.test_valid_terminal_states) ... ok
+test_approved_candidate_selects_promotion (test_pipeline_branches.PromotionBranchTests.test_approved_candidate_selects_promotion) ... ok
+test_insufficient_mae_selects_rejection (test_pipeline_branches.PromotionBranchTests.test_insufficient_mae_selects_rejection) ... ok
+test_rmse_degradation_selects_rejection (test_pipeline_branches.PromotionBranchTests.test_rmse_degradation_selects_rejection) ... ok
+test_active_candidate_cannot_be_rejected (test_pipeline_branches.RejectionSafetyTests.test_active_candidate_cannot_be_rejected) ... ok
+test_approved_candidate_cannot_be_rejected (test_pipeline_branches.RejectionSafetyTests.test_approved_candidate_cannot_be_rejected) ... ok
+test_changed_production_blocks_rejection (test_pipeline_branches.RejectionSafetyTests.test_changed_production_blocks_rejection) ... ok
+2026-11-30T20:29:22.326080Z [info     ] MODEL_REJECTED: 5              [src.pipeline_tasks] loc=pipeline_tasks.py:1173
+test_rejected_candidate_preserves_champion (test_pipeline_branches.RejectionSafetyTests.test_rejected_candidate_preserves_champion) ... ok
+test_unapproved_candidate_cannot_be_promoted (test_pipeline_branches.RejectionSafetyTests.test_unapproved_candidate_cannot_be_promoted) ... ok
+2026-11-30T20:29:22.329791Z [info     ] TRAINING_DECISION: {'decision': 'TRAIN', 'reasons': [{'code': 'DATA_DRIFT', 'columns': ['price'], 'threshold': 0.25}], 'policy_version': '1.0', 'accumulated_records': 101000, 'new_records': 1000, 'valid_ratio': 1.0} [src.pipeline_tasks] loc=pipeline_tasks.py:561
+test_drift_selects_training (test_pipeline_branches.TrainingBranchTests.test_drift_selects_training) ... ok
+2026-11-30T20:29:22.336431Z [info     ] TRAINING_DECISION: {'decision': 'SKIP_TRAINING', 'reasons': [{'code': 'DUPLICATE_BATCH'}], 'policy_version': '1.0', 'accumulated_records': 101000, 'new_records': 0, 'valid_ratio': 1.0} [src.pipeline_tasks] loc=pipeline_tasks.py:561
+test_duplicate_batch_selects_skip (test_pipeline_branches.TrainingBranchTests.test_duplicate_batch_selects_skip) ... ok
+2026-11-30T20:29:22.338325Z [info     ] TRAINING_DECISION: {'decision': 'SKIP_TRAINING', 'reasons': [{'code': 'NO_RETRAINING_TRIGGER'}], 'policy_version': '1.0', 'accumulated_records': 101000, 'new_records': 1000, 'valid_ratio': 1.0} [src.pipeline_tasks] loc=pipeline_tasks.py:561
+test_no_trigger_selects_skip (test_pipeline_branches.TrainingBranchTests.test_no_trigger_selects_skip) ... ok
+test_skip_finishes_history (test_pipeline_branches.TrainingBranchTests.test_skip_finishes_history) ... ok
+2026-11-30T20:29:22.339263Z [info     ] SKIP_TRAINING: SUCCESS         [src.pipeline_tasks] loc=pipeline_tasks.py:580
+test_training_without_authorization_is_blocked (test_pipeline_branches.TrainingBranchTests.test_training_without_authorization_is_blocked) ... ok
+test_duplicate_record (test_quality.QualityTests.test_duplicate_record) ... ok
+test_identifier (test_quality.QualityTests.test_identifier) ... ok
+test_infinite_number (test_quality.QualityTests.test_infinite_number) ... ok
+test_invalid_date (test_quality.QualityTests.test_invalid_date) ... ok
+test_invalid_identifier (test_quality.QualityTests.test_invalid_identifier) ... ok
+test_invalid_price (test_quality.QualityTests.test_invalid_price) ... ok
+test_missing_predictor (test_quality.QualityTests.test_missing_predictor) ... ok
+test_negative_number (test_quality.QualityTests.test_negative_number) ... ok
+test_normalized_duplicates (test_quality.QualityTests.test_normalized_duplicates) ... ok
+test_schema_error (test_quality.QualityTests.test_schema_error) ... ok
+test_valid_record (test_quality.QualityTests.test_valid_record) ... ok
+test_approved_candidate (test_registry.PromotionTests.test_approved_candidate) ... ok
+test_insufficient_mae_improvement (test_registry.PromotionTests.test_insufficient_mae_improvement) ... ok
+test_invalid_reference (test_registry.PromotionTests.test_invalid_reference) ... ok
+test_nonfinite_metric (test_registry.PromotionTests.test_nonfinite_metric) ... ok
+test_real_group8_candidate (test_registry.PromotionTests.test_real_group8_candidate) ... ok
+test_rmse_degradation (test_registry.PromotionTests.test_rmse_degradation) ... ok
+test_threshold_boundary (test_registry.PromotionTests.test_threshold_boundary) ... ok
+test_boolean_rejected (test_semantic_schema.SemanticSchemaTests.test_boolean_rejected) ... ok
+test_categorical_list_rejected (test_semantic_schema.SemanticSchemaTests.test_categorical_list_rejected) ... ok
+test_compatible_numeric_types (test_semantic_schema.SemanticSchemaTests.test_compatible_numeric_types) ... ok
+test_missing_predictor_allowed (test_semantic_schema.SemanticSchemaTests.test_missing_predictor_allowed) ... ok
+test_numeric_identifier_allowed (test_semantic_schema.SemanticSchemaTests.test_numeric_identifier_allowed) ... ok
+test_numeric_object_rejected (test_semantic_schema.SemanticSchemaTests.test_numeric_object_rejected) ... ok
+test_negative_prediction (test_serving_validation.ServingValidationTests.test_negative_prediction) ... ok
+test_nonfinite_predictions (test_serving_validation.ServingValidationTests.test_nonfinite_predictions) ... ok
+test_unexpected_shape (test_serving_validation.ServingValidationTests.test_unexpected_shape) ... ok
+test_valid_predictions (test_serving_validation.ServingValidationTests.test_valid_predictions) ... ok
+test_dummy (test_training.TrainingTests.test_dummy) ... ok
+test_metrics (test_training.TrainingTests.test_metrics) ... ok
+test_partitions (test_training.TrainingTests.test_partitions) ... ok
+test_random_forest (test_training.TrainingTests.test_random_forest) ... ok
+test_reproducibility (test_training.TrainingTests.test_reproducibility) ... ok
+test_unknown_categories (test_training.TrainingTests.test_unknown_categories) ... ok
+test_empty_batch (test_validation.SchemaTests.test_empty_batch) ... ok
+test_invalid_json (test_validation.SchemaTests.test_invalid_json) ... ok
+test_json_list (test_validation.SchemaTests.test_json_list) ... ok
+test_json_wrapper (test_validation.SchemaTests.test_json_wrapper) ... ok
+test_missing_price (test_validation.SchemaTests.test_missing_price) ... ok
+
+----------------------------------------------------------------------
+Ran 91 tests in 4.052s
+
+OK
+===== BRANCH INTEGRATION =====
+ENVIRONMENT_SAFETY_CHECK: SUCCESS
+EMPTY_VALIDATION_ENVIRONMENT: SUCCESS
+2026/11/30 20:29:30 INFO mlflow.tracking.fluent: Experiment with name 'controlled-branch-validation' does not exist. Creating a new experiment.
+[31m2026/11/30 20:29:47 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.[0m
+🏃 View run controlled-champion at: http://validation-mlflow:5000/#/experiments/1/runs/8f7e40f18ad448f0934977e3bdb4cb07
+🧪 View experiment at: http://validation-mlflow:5000/#/experiments/1
+Successfully registered model 'proyecto3-validation-price'.
+2026/11/30 20:29:48 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: proyecto3-validation-price, version 1
+Created version '1' of model 'proyecto3-validation-price'.
+[31m2026/11/30 20:29:53 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.[0m
+🏃 View run controlled-candidate at: http://validation-mlflow:5000/#/experiments/1/runs/30ce2a68074149ba9588b605afdf640c
+🧪 View experiment at: http://validation-mlflow:5000/#/experiments/1
+Registered model 'proyecto3-validation-price' already exists. Creating a new version of this model...
+2026/11/30 20:29:54 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: proyecto3-validation-price, version 2
+Created version '2' of model 'proyecto3-validation-price'.
+CONTROLLED_MODELS_REGISTERED: SUCCESS
+SKIP_TRAINING_INTEGRATION: SUCCESS
+REJECTION_INTEGRATION: SUCCESS
+===== INTEGRATION RESULTS =====
+{
+  "environment": {
+    "database": "proyecto3_validation",
+    "user": "proyecto3_training",
+    "policy_sha256": "acb7b5a23c134158bf10550eb49364365b9bafcad59c20ab7c1088dcbde07c0a",
+    "git_commit": "270215480d050e07f442e88b46b527807af4a170",
+    "source_group": 8,
+    "data_origin": "CONTROLLED_SYNTHETIC"
+  },
+  "trained_models": {
+    "champion": {
+      "registered": {
+        "model_name": "proyecto3-validation-price",
+        "model_version": "1",
+        "run_id": "8f7e40f18ad448f0934977e3bdb4cb07",
+        "model_id": "m-c24c0805afd64ada8d448badc918b888",
+        "dataset_hash": "45b13d81ee43a847e3725c64eab3cc7bd098189635958495bdc00ba2bbcd72bc",
+        "status": "READY"
+      },
+      "metrics": {
+        "mae": 840.5392378010869,
+        "rmse": 1030.468878221089
+      },
+      "test_dataset_hash": "f2623331b0296101d97bfb3553f095acd2abf50326790ba4c9cea5ed68866fea"
+    },
+    "candidate": {
+      "registered": {
+        "model_name": "proyecto3-validation-price",
+        "model_version": "2",
+        "run_id": "30ce2a68074149ba9588b605afdf640c",
+        "model_id": "m-d996ee560a6f441a839cc5f6a7963999",
+        "dataset_hash": "45b13d81ee43a847e3725c64eab3cc7bd098189635958495bdc00ba2bbcd72bc",
+        "status": "READY"
+      },
+      "metrics": {
+        "mae": 45741.95400777024,
+        "rmse": 53864.327331287575
+      },
+      "test_dataset_hash": "f2623331b0296101d97bfb3553f095acd2abf50326790ba4c9cea5ed68866fea"
+    }
+  },
+  "skip_training": {
+    "branch": "skip_training",
+    "result": {
+      "dag_run_id": "controlled-skip-integration",
+      "batch_id": "controlled-skip-batch",
+      "training_decision": "SKIP_TRAINING",
+      "candidate_version": null,
+      "production_version": "1",
+      "promotion_decision": null,
+      "final_status": "SKIPPED_TRAINING"
+    },
+    "reasons": [
+      {
+        "code": "NO_RETRAINING_TRIGGER"
+      }
+    ],
+    "accumulated_records": 2200,
+    "new_records": 200,
+    "champion_preserved": true
+  },
+  "rejection": {
+    "branch": "reject_model",
+    "comparison": {
+      "mae_improvement": -53.41977239210699,
+      "rmse_degradation": 51.271668237350575,
+      "mae_pass": false,
+      "rmse_pass": false,
+      "approved": false,
+      "decision": "REJECT",
+      "production_version": "1",
+      "candidate_run_id": "30ce2a68074149ba9588b605afdf640c",
+      "production_run_id": "8f7e40f18ad448f0934977e3bdb4cb07",
+      "candidate_metrics": {
+        "mae": 45741.95400777024,
+        "rmse": 53864.327331287575
+      },
+      "production_metrics": {
+        "mae": 840.5392378010869,
+        "rmse": 1030.468878221089
+      },
+      "evaluation_dataset_hash": "f2623331b0296101d97bfb3553f095acd2abf50326790ba4c9cea5ed68866fea",
+      "evaluation_records": 100
+    },
+    "result": {
+      "decision": "REJECT",
+      "candidate_version": "2",
+      "production_version": "1"
+    },
+    "final": {
+      "dag_run_id": "controlled-reject-integration",
+      "batch_id": "controlled-reject-batch",
+      "training_decision": "TRAIN",
+      "candidate_version": "2",
+      "production_version": "1",
+      "promotion_decision": "REJECT",
+      "final_status": "REJECTED"
+    },
+    "champion_before": "1",
+    "champion_after": "1",
+    "champion_run_id_unchanged": true,
+    "candidate_version": "2",
+    "candidate_tag": "REJECT",
+    "champion_preserved": true
+  },
+  "integration_confirmed": true
+}
+DECISION_BRANCH_INTEGRATION: SUCCESS

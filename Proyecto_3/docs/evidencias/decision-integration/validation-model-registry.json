@@ -1,0 +1,74 @@
+{
+  "model_name": "proyecto3-validation-price",
+  "champion_version": "1",
+  "champion_run_id": "8f7e40f18ad448f0934977e3bdb4cb07",
+  "versions": [
+    {
+      "version": "1",
+      "run_id": "8f7e40f18ad448f0934977e3bdb4cb07",
+      "status": "READY",
+      "source": "models:/m-c24c0805afd64ada8d448badc918b888",
+      "tags": {
+        "logged_model_id": "m-c24c0805afd64ada8d448badc918b888",
+        "source_group": "8",
+        "dataset_hash": "45b13d81ee43a847e3725c64eab3cc7bd098189635958495bdc00ba2bbcd72bc",
+        "candidate_run_id": "8f7e40f18ad448f0934977e3bdb4cb07"
+      },
+      "metrics": {
+        "mae": 840.5392378010869,
+        "rmse": 1030.468878221089
+      },
+      "params": {
+        "algorithm": "LinearRegression",
+        "train_records": "300",
+        "test_records": "100"
+      },
+      "run_tags": {
+        "mlflow.user": "airflow",
+        "mlflow.source.name": "/integration/validate_branches.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.runName": "controlled-champion",
+        "source_group": "8",
+        "data_origin": "CONTROLLED_SYNTHETIC",
+        "dataset_hash": "45b13d81ee43a847e3725c64eab3cc7bd098189635958495bdc00ba2bbcd72bc",
+        "test_dataset_hash": "f2623331b0296101d97bfb3553f095acd2abf50326790ba4c9cea5ed68866fea",
+        "policy_version": "1.0",
+        "git_commit": "270215480d050e07f442e88b46b527807af4a170"
+      }
+    },
+    {
+      "version": "2",
+      "run_id": "30ce2a68074149ba9588b605afdf640c",
+      "status": "READY",
+      "source": "models:/m-d996ee560a6f441a839cc5f6a7963999",
+      "tags": {
+        "logged_model_id": "m-d996ee560a6f441a839cc5f6a7963999",
+        "source_group": "8",
+        "dataset_hash": "45b13d81ee43a847e3725c64eab3cc7bd098189635958495bdc00ba2bbcd72bc",
+        "candidate_run_id": "30ce2a68074149ba9588b605afdf640c",
+        "promotion_decision": "REJECT"
+      },
+      "metrics": {
+        "mae": 45741.95400777024,
+        "rmse": 53864.327331287575
+      },
+      "params": {
+        "algorithm": "DummyRegressor",
+        "train_records": "300",
+        "test_records": "100"
+      },
+      "run_tags": {
+        "mlflow.user": "airflow",
+        "mlflow.source.name": "/integration/validate_branches.py",
+        "mlflow.source.type": "LOCAL",
+        "mlflow.runName": "controlled-candidate",
+        "source_group": "8",
+        "data_origin": "CONTROLLED_SYNTHETIC",
+        "dataset_hash": "45b13d81ee43a847e3725c64eab3cc7bd098189635958495bdc00ba2bbcd72bc",
+        "test_dataset_hash": "f2623331b0296101d97bfb3553f095acd2abf50326790ba4c9cea5ed68866fea",
+        "policy_version": "1.0",
+        "git_commit": "270215480d050e07f442e88b46b527807af4a170"
+      }
+    }
+  ]
+}

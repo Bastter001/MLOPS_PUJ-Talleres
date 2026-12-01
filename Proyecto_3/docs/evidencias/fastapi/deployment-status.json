@@ -1,0 +1,26 @@
+{
+  "availableReplicas": 1,
+  "conditions": [
+    {
+      "lastTransitionTime": "2026-11-28T23:50:53Z",
+      "lastUpdateTime": "2026-11-28T23:50:53Z",
+      "message": "Deployment has minimum availability.",
+      "reason": "MinimumReplicasAvailable",
+      "status": "True",
+      "type": "Available"
+    },
+    {
+      "lastTransitionTime": "2026-11-28T23:50:22Z",
+      "lastUpdateTime": "2026-11-28T23:50:53Z",
+      "message": "ReplicaSet \"inference-api-75c8595dd\" has successfully progressed.",
+      "reason": "NewReplicaSetAvailable",
+      "status": "True",
+      "type": "Progressing"
+    }
+  ],
+  "observedGeneration": 1,
+  "readyReplicas": 1,
+  "replicas": 1,
+  "terminatingReplicas": 0,
+  "updatedReplicas": 1
+}

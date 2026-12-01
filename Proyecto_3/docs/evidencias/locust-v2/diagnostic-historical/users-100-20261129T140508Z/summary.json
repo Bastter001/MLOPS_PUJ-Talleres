@@ -1,0 +1,52 @@
+{
+  "scenario": "users-100-20261129T140508Z",
+  "requests": 1898,
+  "failures": 1828,
+  "successful_requests": 70,
+  "success_rate_percent": 3.6880927291886194,
+  "requests_per_second": 9.917880849618017,
+  "average_latency_ms": 7621.8863066778495,
+  "p50_ms": 5000.0,
+  "p95_ms": 15000.0,
+  "p99_ms": 15000.0,
+  "maximum_latency_ms": 15627.106743864715,
+  "failure_categories": {
+    "overload": 0,
+    "server_errors": 6,
+    "transport_errors": 1822,
+    "invalid_response": 0,
+    "other_errors": 0
+  },
+  "prometheus_requests_delta": null,
+  "prometheus_success_delta": null,
+  "audit_errors_delta": null,
+  "overload_delta": null,
+  "database_requests_delta": 517,
+  "database_success_delta": 517,
+  "database_overload_delta": 0,
+  "fastapi_unchanged": false,
+  "process_unchanged": false,
+  "locust_exit_code": 1,
+  "issues": [],
+  "performance_checks": {
+    "success_rate": false,
+    "p95": false,
+    "p99": false
+  },
+  "stability_checks": {
+    "requests_generated": true,
+    "process_unchanged": false,
+    "audit_errors": false,
+    "scrape_up_at_boundaries": false,
+    "no_uncontrolled_failures": false,
+    "failures_classified": true,
+    "requests_reconciled": false,
+    "successful_requests_reconciled": false,
+    "overload_reconciled": false,
+    "locust_exit_consistent": true,
+    "evidence_readable": true
+  },
+  "performance_accepted": false,
+  "stability_accepted": false,
+  "accepted": false
+}

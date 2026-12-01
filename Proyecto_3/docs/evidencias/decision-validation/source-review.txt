@@ -1,0 +1,1598 @@
+
+===== airflow/tests/test_decision.py =====
+import unittest
+
+from src.decision import decide_training
+
+
+POLICY = {
+    "policy_version": "1.0",
+    "data_quality": {
+        "minimum_valid_ratio": 0.80,
+        "minimum_recent_records": 100
+    },
+    "initial_training": {
+        "minimum_accumulated_records": 1000
+    },
+    "retraining": {
+        "minimum_data_growth_ratio": 0.20,
+        "psi_threshold": 0.25,
+        "new_category_ratio_threshold": 0.05,
+        "mae_degradation_threshold": 0.10
+    }
+}
+
+
+class DecisionTests(unittest.TestCase):
+
+    def evaluate(self, **overrides):
+
+        arguments = {
+            "policy": POLICY,
+            "quality_report": {
+                "valid_ratio": 1.0
+            },
+            "accumulated_records": 75000,
+            "production_exists": True,
+            "production_training_records": 73784,
+            "new_records": 1216
+        }
+
+        arguments.update(overrides)
+
+        return decide_training(
+            **arguments
+        )
+
+    def test_initial_training(self):
+
+        result = self.evaluate(
+            production_exists=False
+        )
+
+        self.assertEqual(
+            result["decision"], "TRAIN"
+        )
+
+    def test_quality_failure(self):
+
+        result = self.evaluate(
+            quality_report={
+                "valid_ratio": 0.60
+            }
+        )
+
+        self.assertEqual(
+            result["decision"], "SKIP_TRAINING"
+        )
+
+    def test_insufficient_data(self):
+
+        result = self.evaluate(
+            accumulated_records=500,
+            new_records=500
+        )
+
+        self.assertEqual(
+            result["decision"], "SKIP_TRAINING"
+        )
+
+    def test_no_trigger(self):
+
+        result = self.evaluate()
+
+        self.assertEqual(
+            result["decision"], "SKIP_TRAINING"
+        )
+
+    def test_data_growth(self):
+
+        result = self.evaluate(
+            accumulated_records=90000,
+            new_records=16216
+        )
+
+        self.assertEqual(
+            result["decision"], "TRAIN"
+        )
+
+    def test_data_drift(self):
+
+        result = self.evaluate(
+            drift_report={
+                "drift_detected": True,
+                "significant_drift_columns": [
+                    "house_size"
+                ]
+            }
+        )
+
+        self.assertEqual(
+            result["decision"], "TRAIN"
+        )
+
+    def test_new_categories(self):
+
+        result = self.evaluate(
+            category_report={
+                "new_category_ratio": 0.08
+            }
+        )
+
+        self.assertEqual(
+            result["decision"], "TRAIN"
+        )
+
+    def test_mae_degradation(self):
+
+        result = self.evaluate(
+            performance_report={
+                "mae_degradation": 0.15
+            }
+        )
+
+        self.assertEqual(
+            result["decision"], "TRAIN"
+        )
+
+    def test_insufficient_recent_records(self):
+
+        result = self.evaluate(
+            new_records=50
+        )
+
+        self.assertEqual(
+            result["decision"], "SKIP_TRAINING"
+        )
+
+    def test_invalid_quality_ratio(self):
+
+        with self.assertRaises(ValueError):
+
+            self.evaluate(
+                quality_report={
+                    "valid_ratio": float("nan")
+                }
+            )
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+===== airflow/tests/test_registry.py =====
+import unittest
+
+from src.registry import evaluate_promotion
+
+
+POLICY = {
+    "promotion": {
+        "minimum_mae_improvement": 0.03,
+        "maximum_rmse_degradation": 0.01
+    }
+}
+
+REFERENCE = {
+    "mae": 50000,
+    "rmse": 65000
+}
+
+
+class PromotionTests(unittest.TestCase):
+
+    def test_approved_candidate(self):
+
+        result = evaluate_promotion(
+            {"mae": 45000, "rmse": 60000},
+            REFERENCE,
+            POLICY
+        )
+
+        self.assertTrue(result["approved"])
+
+    def test_insufficient_mae_improvement(self):
+
+        result = evaluate_promotion(
+            {"mae": 49500, "rmse": 60000},
+            REFERENCE,
+            POLICY
+        )
+
+        self.assertFalse(result["approved"])
+
+    def test_rmse_degradation(self):
+
+        result = evaluate_promotion(
+            {"mae": 45000, "rmse": 67000},
+            REFERENCE,
+            POLICY
+        )
+
+        self.assertFalse(result["approved"])
+
+    def test_threshold_boundary(self):
+
+        result = evaluate_promotion(
+            {"mae": 48500, "rmse": 65650},
+            REFERENCE,
+            POLICY
+        )
+
+        self.assertTrue(result["approved"])
+
+    def test_invalid_reference(self):
+
+        with self.assertRaises(ValueError):
+
+            evaluate_promotion(
+                {"mae": 100, "rmse": 200},
+                {"mae": 0, "rmse": 300},
+                POLICY
+            )
+
+    def test_nonfinite_metric(self):
+
+        with self.assertRaises(ValueError):
+
+            evaluate_promotion(
+                {
+                    "mae": float("nan"),
+                    "rmse": 200
+                },
+                REFERENCE,
+                POLICY
+            )
+
+    def test_real_group8_candidate(self):
+
+        result = evaluate_promotion(
+            {
+                "mae": 44163.69177579315,
+                "rmse": 55759.74027503247
+            },
+            {
+                "mae": 52404.241235995665,
+                "rmse": 66847.37503309417
+            },
+            POLICY
+        )
+
+        self.assertTrue(result["approved"])
+
+        self.assertAlmostEqual(
+            result["mae_improvement"],
+            0.15724966655069528
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+===== airflow/tests/test_dag.py =====
+import runpy
+import unittest
+
+from pathlib import Path
+
+
+class DAGTests(unittest.TestCase):
+
+    @classmethod
+    def setUpClass(cls):
+
+        path = Path(
+            "/opt/airflow/dags/real_estate_mlops.py"
+        )
+
+        cls.dag = runpy.run_path(
+            str(path)
+        )["dag"]
+
+    def test_task_count(self):
+
+        self.assertEqual(
+            len(self.dag.tasks),
+            19
+        )
+
+    def test_training_branch(self):
+
+        task = self.dag.get_task(
+            "decide_training"
+        )
+
+        self.assertEqual(
+            task.downstream_task_ids,
+            {
+                "train_candidate_model",
+                "skip_training"
+            }
+        )
+
+    def test_promotion_branch(self):
+
+        task = self.dag.get_task(
+            "decide_promotion"
+        )
+
+        self.assertEqual(
+            task.downstream_task_ids,
+            {
+                "promote_model",
+                "reject_model"
+            }
+        )
+
+    def test_terminal_join(self):
+
+        task = self.dag.get_task(
+            "notify_or_log_result"
+        )
+
+        self.assertEqual(
+            task.upstream_task_ids,
+            {
+                "skip_training",
+                "promote_model",
+                "reject_model"
+            }
+        )
+
+        self.assertEqual(
+            task.trigger_rule,
+            "none_failed_min_one_success"
+        )
+
+    def test_ingestion_retries(self):
+
+        task = self.dag.get_task(
+            "fetch_batch_from_api"
+        )
+
+        self.assertEqual(
+            task.retries,
+            0
+        )
+
+    def test_max_active_runs(self):
+
+        self.assertEqual(
+            self.dag.max_active_runs,
+            1
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+===== airflow/src/decision.py =====
+import math
+
+
+def decide_training(
+    policy,
+    quality_report,
+    accumulated_records,
+    production_exists,
+    production_training_records=None,
+    new_records=0,
+    drift_report=None,
+    category_report=None,
+    performance_report=None
+):
+
+    quality_policy = policy["data_quality"]
+
+    retraining = policy["retraining"]
+
+    initial = policy["initial_training"]
+
+    minimum_ratio = quality_policy[
+        "minimum_valid_ratio"
+    ]
+
+    valid_ratio = float(
+        quality_report["valid_ratio"]
+    )
+
+    reasons = []
+
+    def result(decision):
+
+        return {
+            "decision": decision,
+            "reasons": reasons,
+            "policy_version": policy[
+                "policy_version"
+            ],
+            "accumulated_records":
+                accumulated_records,
+            "new_records": new_records,
+            "valid_ratio": valid_ratio
+        }
+
+    if (
+        not math.isfinite(valid_ratio)
+        or not 0 <= valid_ratio <= 1
+    ):
+
+        raise ValueError(
+            "Invalid quality ratio"
+        )
+
+    if (
+        accumulated_records < 0
+        or new_records < 0
+        or new_records > accumulated_records
+    ):
+
+        raise ValueError(
+            "Invalid dataset counts"
+        )
+
+    if valid_ratio < minimum_ratio:
+
+        reasons.append({
+            "code": "QUALITY_GATE_FAILED",
+            "observed": valid_ratio,
+            "threshold": minimum_ratio
+        })
+
+        return result("SKIP_TRAINING")
+
+    if accumulated_records < initial[
+        "minimum_accumulated_records"
+    ]:
+
+        reasons.append({
+            "code": "INSUFFICIENT_ACCUMULATED_DATA",
+            "observed": accumulated_records,
+            "threshold": initial[
+                "minimum_accumulated_records"
+            ]
+        })
+
+        return result("SKIP_TRAINING")
+
+    if not production_exists:
+
+        reasons.append({
+            "code": "NO_PRODUCTION_MODEL"
+        })
+
+        return result("TRAIN")
+
+    minimum_recent = quality_policy[
+        "minimum_recent_records"
+    ]
+
+    if new_records < minimum_recent:
+
+        reasons.append({
+            "code": "INSUFFICIENT_RECENT_DATA",
+            "observed": new_records,
+            "threshold": minimum_recent
+        })
+
+        return result("SKIP_TRAINING")
+
+    if (
+        production_training_records is None
+        or production_training_records <= 0
+    ):
+
+        raise ValueError(
+            "Invalid production dataset size"
+        )
+
+    growth = (
+        accumulated_records
+        - production_training_records
+    ) / production_training_records
+
+    if growth >= retraining[
+        "minimum_data_growth_ratio"
+    ]:
+
+        reasons.append({
+            "code": "DATA_GROWTH",
+            "observed": growth,
+            "threshold": retraining[
+                "minimum_data_growth_ratio"
+            ]
+        })
+
+    if drift_report and drift_report.get(
+        "drift_detected"
+    ):
+
+        reasons.append({
+            "code": "DATA_DRIFT",
+            "columns": drift_report[
+                "significant_drift_columns"
+            ],
+            "threshold": retraining[
+                "psi_threshold"
+            ]
+        })
+
+    if category_report:
+
+        category_ratio = category_report[
+            "new_category_ratio"
+        ]
+
+        if category_ratio >= retraining[
+            "new_category_ratio_threshold"
+        ]:
+
+            reasons.append({
+                "code": "NEW_CATEGORIES",
+                "observed": category_ratio,
+                "threshold": retraining[
+                    "new_category_ratio_threshold"
+                ]
+            })
+
+    if performance_report:
+
+        degradation = performance_report.get(
+            "mae_degradation"
+        )
+
+        if (
+            degradation is not None
+            and degradation >= retraining[
+                "mae_degradation_threshold"
+            ]
+        ):
+
+            reasons.append({
+                "code": "MODEL_PERFORMANCE_DEGRADATION",
+                "observed": degradation,
+                "threshold": retraining[
+                    "mae_degradation_threshold"
+                ]
+            })
+
+    if reasons:
+
+        return result("TRAIN")
+
+    reasons.append({
+        "code": "NO_RETRAINING_TRIGGER"
+    })
+
+    return result("SKIP_TRAINING")
+
+===== airflow/src/production.py =====
+import json
+
+import mlflow
+import mlflow.sklearn
+
+from src.database import get_connection
+
+from src.datasets import (
+    load_clean_dataset,
+    dataset_hash
+)
+
+from src.splitting import (
+    split_dataset,
+    partition_hash
+)
+
+from src.registry import (
+    MODEL_NAME,
+    get_client,
+    get_production_version
+)
+
+from src.training import calculate_metrics
+
+from src.features import FEATURES, TARGET
+
+
+def get_production_reference():
+
+    client = get_client()
+
+    version = get_production_version(client)
+
+    if version is None:
+        return None
+
+    run = client.get_run(version.run_id)
+
+    if run.info.status != "FINISHED":
+        raise RuntimeError("Production run not finished")
+
+    if run.data.tags.get("source_group") != "8":
+        raise RuntimeError("Invalid production source group")
+
+    if version.status != "READY":
+        raise RuntimeError("Production model is not READY")
+
+    with get_connection() as conn:
+
+        with conn.cursor() as cur:
+
+            cur.execute("""
+                SELECT DISTINCT batch_id
+                FROM audit.model_datasets
+                WHERE mlflow_run_id = %s
+                ORDER BY batch_id
+            """, (version.run_id,))
+
+            batch_ids = [
+                row[0]
+                for row in cur.fetchall()
+            ]
+
+    if not batch_ids:
+        raise RuntimeError(
+            "Production dataset lineage not found"
+        )
+
+    counts = {
+        role: int(run.data.params[role + "_records"])
+        for role in ("train", "validation", "test")
+    }
+
+    result = {
+        "model_name": MODEL_NAME,
+        "version": str(version.version),
+        "run_id": version.run_id,
+        "model_uri": (
+            f"models:/{MODEL_NAME}/{version.version}"
+        ),
+        "batch_ids": batch_ids,
+        "dataset_hash": run.data.tags["dataset_hash"],
+        "dataset_records": sum(counts.values()),
+        "accumulated_clean_records_at_training": int(
+            run.data.params.get(
+                "accumulated_clean_records_at_training",
+                str(sum(counts.values()))
+            )
+        ),
+        "partition_counts": counts,
+        "train_dataset_hash":
+            run.data.tags["train_dataset_hash"],
+        "validation_dataset_hash":
+            run.data.tags["validation_dataset_hash"],
+        "test_dataset_hash":
+            run.data.tags["test_dataset_hash"],
+        "features": run.data.params["features"].split(","),
+        "historical_test_metrics": {
+            "mae": run.data.metrics["test_mae"],
+            "rmse": run.data.metrics["test_rmse"],
+            "r2": run.data.metrics["test_r2"]
+        }
+    }
+
+    return result
+
+
+def reconstruct_initial_partitions(reference):
+
+    client = get_client()
+
+    import tempfile
+
+    with tempfile.TemporaryDirectory() as directory:
+
+        policy_path = client.download_artifacts(
+            reference["run_id"],
+            "configuration/training_policy.json",
+            directory
+        )
+
+        with open(policy_path, encoding="utf-8") as file:
+            policy = json.load(file)
+
+    df = load_clean_dataset(
+        reference["batch_ids"]
+    )
+
+    if dataset_hash(df) != reference["dataset_hash"]:
+
+        raise RuntimeError(
+            "Production dataset hash mismatch"
+        )
+
+    partitions = split_dataset(df, policy)
+
+    for role, subset in partitions.items():
+
+        expected = reference[
+            role.lower() + "_dataset_hash"
+        ]
+
+        if partition_hash(subset) != expected:
+
+            raise RuntimeError(
+                f"Partition hash mismatch: {role}"
+            )
+
+        expected_count = reference[
+            "partition_counts"
+        ][role.lower()]
+
+        if len(subset) != expected_count:
+
+            raise RuntimeError(
+                f"Partition count mismatch: {role}"
+            )
+
+    return partitions
+
+
+def evaluate_production_on_data(
+    reference,
+    current
+):
+
+    if current.empty:
+        raise ValueError("Empty evaluation dataset")
+
+    model = mlflow.sklearn.load_model(
+        reference["model_uri"]
+    )
+
+    predictions = model.predict(
+        current[reference["features"]]
+    )
+
+    metrics = calculate_metrics(
+        current[TARGET],
+        predictions
+    )
+
+    historical = reference[
+        "historical_test_metrics"
+    ]
+
+    if historical["mae"] <= 0:
+        raise RuntimeError("Invalid historical MAE")
+
+    degradation = (
+        metrics["mae"] - historical["mae"]
+    ) / historical["mae"]
+
+    return {
+        "production_version": reference["version"],
+        "production_run_id": reference["run_id"],
+        "records_evaluated": len(current),
+        "evaluation_dataset_hash": dataset_hash(current),
+        "historical_metrics": historical,
+        "current_metrics": metrics,
+        "mae_degradation": degradation
+    }
+
+
+def reconstruct_incremental_partitions(reference):
+
+    client = get_client()
+
+    import tempfile
+
+    import pandas as pd
+
+    with tempfile.TemporaryDirectory() as directory:
+
+        path = client.download_artifacts(
+            reference["run_id"],
+            "datasets/partition_manifest.csv.gz",
+            directory
+        )
+
+        manifest = pd.read_csv(
+            path,
+            compression="gzip",
+            dtype=str
+        )
+
+    if manifest["row_hash"].duplicated().any():
+
+        raise RuntimeError(
+            "Duplicated hashes in production manifest"
+        )
+
+    expected_roles = {
+        "TRAIN", "VALIDATION", "TEST"
+    }
+
+    if set(manifest["dataset_role"]) != expected_roles:
+
+        raise RuntimeError(
+            "Invalid manifest roles"
+        )
+
+    df = load_clean_dataset(
+        reference["batch_ids"]
+    )
+
+    merged = manifest.merge(
+        df,
+        on=["row_hash", "batch_id"],
+        how="left",
+        validate="one_to_one",
+        indicator=True
+    )
+
+    if not merged["_merge"].eq("both").all():
+
+        raise RuntimeError(
+            "Some manifest records are missing"
+        )
+
+    merged = merged.drop(columns=["_merge"])
+
+    if dataset_hash(merged) != reference["dataset_hash"]:
+
+        raise RuntimeError(
+            "Reconstructed dataset hash mismatch"
+        )
+
+    partitions = {}
+
+    for role in expected_roles:
+
+        subset = merged.loc[
+            merged["dataset_role"] == role
+        ].copy()
+
+        subset = subset.drop(
+            columns=["dataset_role"]
+        )
+
+        if partition_hash(subset) != reference[
+            role.lower() + "_dataset_hash"
+        ]:
+
+            raise RuntimeError(
+                f"Partition hash mismatch: {role}"
+            )
+
+        if len(subset) != reference[
+            "partition_counts"
+        ][role.lower()]:
+
+            raise RuntimeError(
+                f"Partition count mismatch: {role}"
+            )
+
+        partitions[role] = subset
+
+    return partitions
+
+
+def reconstruct_production_partitions(reference):
+
+    client = get_client()
+
+    run = client.get_run(
+        reference["run_id"]
+    )
+
+    phase = run.data.tags.get("phase")
+
+    if phase == "initial_model_comparison":
+
+        return reconstruct_initial_partitions(
+            reference
+        )
+
+    if phase == "incremental_training":
+
+        return reconstruct_incremental_partitions(
+            reference
+        )
+
+    raise RuntimeError(
+        f"Unsupported production training phase: {phase}"
+    )
+
+===== airflow/dags/real_estate_mlops.py =====
+import pendulum
+
+from datetime import timedelta
+
+from airflow.sdk import DAG
+
+from airflow.providers.standard.operators.python import (
+    PythonOperator,
+    BranchPythonOperator
+)
+
+from airflow.providers.standard.operators.empty import (
+    EmptyOperator
+)
+
+from src import pipeline_tasks as tasks
+
+
+with DAG(
+    dag_id="proyecto3_real_estate_mlops",
+
+    description=(
+        "Proyecto Final MLOps Grupo 8 - "
+        "Incremental training and GitOps"
+    ),
+
+    start_date=pendulum.datetime(
+        2026, 11, 26,
+        tz="America/Bogota"
+    ),
+
+    schedule=None,
+
+    catchup=False,
+
+    max_active_runs=1,
+
+    max_active_tasks=1,
+
+    is_paused_upon_creation=True,
+
+    default_args={
+        "owner": "grupo8",
+        "retries": 1,
+        "retry_delay": timedelta(seconds=30),
+        "on_failure_callback":
+            tasks.failure_callback
+    },
+
+    tags=[
+        "proyecto3",
+        "grupo8",
+        "mlops",
+        "real-estate",
+        "incremental"
+    ]
+
+) as dag:
+
+    start = PythonOperator(
+        task_id="start",
+        python_callable=tasks.start_run
+    )
+
+    fetch = PythonOperator(
+        task_id="fetch_batch_from_api",
+        python_callable=tasks.fetch_batch,
+        retries=0,
+        execution_timeout=timedelta(minutes=4)
+    )
+
+    store = PythonOperator(
+        task_id="store_raw_batch",
+        python_callable=tasks.store_raw
+    )
+
+    validate_schema = PythonOperator(
+        task_id="validate_schema",
+        python_callable=tasks.validate_schema_task
+    )
+
+    validate_quality = PythonOperator(
+        task_id="validate_data_quality",
+        python_callable=tasks.validate_quality_task
+    )
+
+    preprocess = PythonOperator(
+        task_id="preprocess_data",
+        python_callable=tasks.preprocess_task,
+        execution_timeout=timedelta(minutes=15)
+    )
+
+    categories = PythonOperator(
+        task_id="detect_new_categories",
+        python_callable=tasks.detect_categories_task,
+        execution_timeout=timedelta(minutes=15)
+    )
+
+    drift = PythonOperator(
+        task_id="detect_data_drift",
+        python_callable=tasks.detect_drift_task,
+        execution_timeout=timedelta(minutes=15)
+    )
+
+    decide = BranchPythonOperator(
+        task_id="decide_training",
+        python_callable=tasks.decide_training_task
+    )
+
+    skip = PythonOperator(
+        task_id="skip_training",
+        python_callable=tasks.skip_training_task
+    )
+
+    train = PythonOperator(
+        task_id="train_candidate_model",
+        python_callable=tasks.train_candidate_task,
+        retries=0,
+        execution_timeout=timedelta(minutes=60)
+    )
+
+    evaluate = PythonOperator(
+        task_id="evaluate_candidate_model",
+        python_callable=tasks.evaluate_candidate_task,
+        execution_timeout=timedelta(minutes=15)
+    )
+
+    register = PythonOperator(
+        task_id="register_candidate_in_mlflow",
+        python_callable=tasks.register_candidate_task,
+        execution_timeout=timedelta(minutes=10)
+    )
+
+    compare = PythonOperator(
+        task_id="compare_with_production",
+        python_callable=tasks.compare_production_task,
+        execution_timeout=timedelta(minutes=15)
+    )
+
+    promotion_decision = BranchPythonOperator(
+        task_id="decide_promotion",
+        python_callable=tasks.decide_promotion_task
+    )
+
+    promote = PythonOperator(
+        task_id="promote_model",
+        python_callable=tasks.promote_model_task,
+        retries=0
+    )
+
+    reject = PythonOperator(
+        task_id="reject_model",
+        python_callable=tasks.reject_model_task,
+        retries=0
+    )
+
+    notify = PythonOperator(
+        task_id="notify_or_log_result",
+        python_callable=tasks.notify_result_task,
+        trigger_rule="none_failed_min_one_success"
+    )
+
+    end = EmptyOperator(
+        task_id="end"
+    )
+
+    (
+        start
+        >> fetch
+        >> store
+        >> validate_schema
+        >> validate_quality
+        >> preprocess
+        >> categories
+        >> drift
+        >> decide
+    )
+
+    decide >> skip
+
+    decide >> train
+
+    (
+        train
+        >> evaluate
+        >> register
+        >> compare
+        >> promotion_decision
+    )
+
+    promotion_decision >> [
+        promote,
+        reject
+    ]
+
+    [skip, promote, reject] >> notify >> end
+===== PIPELINE IMPORTS =====
+import json
+import logging
+import os
+
+from pathlib import Path
+
+import mlflow
+
+from src.serving_validation import validate_registered_model
+
+from src import settings
+
+from src.database import get_connection
+
+from src.audit import (
+    initialize_run,
+    update_run,
+    finish_run,
+    save_validation,
+    get_run_history,
+    record_failure
+)
+
+from src.ingestion import (
+    fetch_and_preserve_batch,
+    verify_raw_batch
+)
+
+from src.validation import inspect_schema
+
+from src.batch_analysis import inspect_batch_quality
+
+from src.preprocessing import process_stored_batch
+
+from src.datasets import (
+    load_clean_dataset,
+    dataset_hash
+)
+
+from src.production import (
+    get_production_reference,
+    reconstruct_production_partitions,
+    evaluate_production_on_data
+)
+
+from src.drift import (
+    detect_new_categories,
+    detect_data_drift
+)
+
+from src.decision import decide_training
+
+from src.retraining import (
+    train_incremental_candidate,
+    compare_candidate_with_production
+)
+
+from src.incremental import build_incremental_partitions
+
+from src.registry import (
+    MODEL_NAME,
+    MODEL_ALIAS,
+    get_client,
+    get_production_version,
+    register_candidate
+)
+
+
+logger = logging.getLogger(__name__)
+
+
+def policy():
+
+    path = Path(
+        "/opt/airflow/proyecto3-config/"
+        "training_policy.json"
+    )
+
+    with path.open() as file:
+        result = json.load(file)
+
+    if result["source_group"] != 8:
+        raise RuntimeError("Invalid source group")
+
+    return result
+
+
+def pull(context, task_id):
+
+    result = context["ti"].xcom_pull(
+        task_ids=task_id
+    )
+
+    if result is None:
+        raise RuntimeError(
+            f"Missing task result: {task_id}"
+        )
+
+    return result
+
+
+def get_batch_id(context):
+
+    return pull(
+        context,
+        "store_raw_batch"
+    )["batch_id"]
+
+
+def accumulated_count():
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+
+            cur.execute("""
+                SELECT COUNT(*)
+                FROM clean_data.properties
+            """)
+
+            return cur.fetchone()[0]
+
+
+def failure_callback(context):
+
+    try:
+
+        record_failure(
+            context["run_id"],
+            context.get("exception")
+            or "Airflow task failed"
+===== TRAINING AND SKIP =====
+def decide_training_task(**context):
+
+    processed = pull(
+        context,
+        "preprocess_data"
+    )
+
+    categories = pull(
+        context,
+        "detect_new_categories"
+    )
+
+    analysis = pull(
+        context,
+        "detect_data_drift"
+    )
+
+    reference = categories["reference"]
+
+    new_records = processed.get(
+        "clean_records_for_batch", 0
+    )
+
+    if (
+        processed.get("duplicate_batch")
+        or processed.get("quality_gate_failed")
+    ):
+        new_records = 0
+
+    result = decide_training(
+        policy=policy(),
+        quality_report=processed,
+        accumulated_records=accumulated_count(),
+        production_exists=True,
+        production_training_records=reference[
+            "accumulated_clean_records_at_training"
+        ],
+        new_records=new_records,
+        drift_report=analysis["drift"],
+        category_report=categories["report"],
+        performance_report=analysis["performance"]
+    )
+
+    if processed.get("duplicate_batch"):
+
+        result["decision"] = "SKIP_TRAINING"
+
+        result["reasons"] = [{
+            "code": "DUPLICATE_BATCH"
+        }]
+
+    save_validation(
+        context["run_id"],
+        get_batch_id(context),
+        "TRAINING_DECISION",
+        result["decision"],
+        result
+    )
+
+    update_run(
+        context["run_id"],
+        accumulated_records=result[
+            "accumulated_records"
+        ],
+        training_decision=result["decision"],
+        training_reason=json.dumps(
+            result["reasons"],
+            allow_nan=False
+        ),
+        production_version=reference["version"]
+    )
+
+    logger.info(
+        "TRAINING_DECISION: %s",
+        result
+    )
+
+    if result["decision"] == "TRAIN":
+
+        return "train_candidate_model"
+
+    return "skip_training"
+
+
+def skip_training_task(**context):
+
+    finish_run(
+        context["run_id"],
+        "SKIPPED_TRAINING"
+    )
+
+    logger.info("SKIP_TRAINING: SUCCESS")
+
+
+def get_training_decision(context):
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+
+            cur.execute("""
+                SELECT details
+                FROM audit.validation_reports
+                WHERE dag_run_id = %s
+                  AND validation_type =
+                      'TRAINING_DECISION'
+            """, (context["run_id"],))
+
+            row = cur.fetchone()
+
+    if row is None:
+
+        raise RuntimeError(
+            "Training decision not found"
+        )
+
+    return row[0]
+
+
+def train_candidate_task(**context):
+
+    decision = get_training_decision(
+        context
+    )
+
+    if decision["decision"] != "TRAIN":
+
+        raise RuntimeError(
+            "Training not authorized"
+        )
+
+    reference = pull(
+        context,
+        "detect_new_categories"
+    )["reference"]
+
+    historical, current = load_analysis_data(
+        context,
+        reference
+    )
+
+    result, partitions = (
+        train_incremental_candidate(
+            historical_partitions=historical,
+            current=current,
+            production_reference=reference,
+            policy=policy(),
+            training_decision=decision
+        )
+    )
+
+    candidate = result["candidate"]
+
+===== PROMOTION DECISION =====
+        ],
+        performance_change=comparison
+    )
+
+    with mlflow.start_run(
+        run_id=candidate["run_id"]
+    ):
+
+        mlflow.log_dict(
+            comparison,
+            "reports/production_comparison.json"
+        )
+
+        mlflow.log_metrics({
+            "production_mae":
+                comparison["production_metrics"]["mae"],
+            "production_rmse":
+                comparison["production_metrics"]["rmse"],
+            "production_mae_improvement":
+                comparison["mae_improvement"],
+            "production_rmse_degradation":
+                comparison["rmse_degradation"]
+        })
+
+    logger.info(
+        "PRODUCTION_COMPARISON: %s",
+        comparison
+    )
+
+    return comparison
+
+
+def decide_promotion_task(**context):
+
+    comparison = pull(
+        context,
+        "compare_with_production"
+    )
+
+    if comparison["approved"]:
+
+        return "promote_model"
+
+    return "reject_model"
+
+
+def promote_model_task(**context):
+
+    registered = pull(
+        context,
+        "register_candidate_in_mlflow"
+    )
+
+    comparison = pull(
+        context,
+        "compare_with_production"
+    )
+
+    candidate_version = registered[
+        "model_version"
+    ]
+
+    previous_version = comparison[
+        "production_version"
+    ]
+
+    if not comparison["approved"]:
+
+        raise RuntimeError(
+            "Promotion not authorized"
+        )
+===== REJECT AND FINALIZATION =====
+def reject_model_task(**context):
+
+    registered = pull(
+        context,
+        "register_candidate_in_mlflow"
+    )
+
+    comparison = pull(
+        context,
+        "compare_with_production"
+    )
+
+    if comparison["approved"]:
+
+        raise RuntimeError(
+            "Approved candidate cannot be rejected"
+        )
+
+    client = get_client()
+
+    with get_connection() as conn:
+        with conn.cursor() as cur:
+
+            cur.execute(
+                "SELECT pg_advisory_xact_lock(83009)"
+            )
+
+            current = get_production_version(
+                client
+            )
+
+            if (
+                current is None
+                or str(current.version) != comparison[
+                    "production_version"
+                ]
+            ):
+
+                raise RuntimeError(
+                    "Production changed during comparison"
+                )
+
+            if str(current.version) == registered[
+                "model_version"
+            ]:
+
+                raise RuntimeError(
+                    "Candidate already active"
+                )
+
+            client.set_model_version_tag(
+                MODEL_NAME,
+                registered["model_version"],
+                "promotion_decision",
+                "REJECT"
+            )
+
+            update_run(
+                context["run_id"],
+                candidate_version=registered[
+                    "model_version"
+                ],
+                production_version=str(
+                    current.version
+                ),
+                promotion_decision="REJECT",
+                promotion_reason=json.dumps(
+                    comparison,
+                    allow_nan=False
+                )
+            )
+
+            finish_run(
+                context["run_id"],
+                "REJECTED"
+            )
+
+    logger.info(
+        "MODEL_REJECTED: %s",
+        registered["model_version"]
+    )
+
+    return {
+        "decision": "REJECT",
+        "candidate_version": registered[
+            "model_version"
+        ],
+        "production_version": str(
+            current.version
+        )
+    }
+
+
+def notify_result_task(**context):
+
+    history = get_run_history(
+        context["run_id"]
+    )
+
+    if history is None:
+
+        raise RuntimeError(
+            "Execution history not found"
+        )
+
+    allowed = {
+        "SKIPPED_TRAINING",
+        "PROMOTED",
+        "REJECTED"
+    }
+
+    status = history["final_status"]
+
+    if status not in allowed:
+
+        raise RuntimeError(
+            f"Unexpected terminal status: {status}"
+        )
+
+    result = {
+        "dag_run_id": context["run_id"],
+        "batch_id": history["batch_id"],
+        "training_decision": history[
+            "training_decision"
+        ],
+        "candidate_version": history[
+            "candidate_version"
+        ],
+        "production_version": history[
+            "production_version"
+        ],
+        "promotion_decision": history[
+            "promotion_decision"
+        ],
+        "final_status": status
+    }
+
+    logger.info(
+        "PIPELINE_RESULT: %s",
+        json.dumps(result)
+    )
+
+    return result
+===== PROMOTION POLICY IMPLEMENTATION =====
+airflow/src/training.py:506:            "minimum_mae_improvement"
+airflow/src/training.py:510:            "maximum_rmse_degradation"
+airflow/src/registry.py:98:            "minimum_mae_improvement"
+airflow/src/registry.py:104:            "maximum_rmse_degradation"

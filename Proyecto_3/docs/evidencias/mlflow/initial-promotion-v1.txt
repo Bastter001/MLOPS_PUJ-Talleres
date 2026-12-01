@@ -1,0 +1,71 @@
+===== UNIT TESTS =====
+test_duplicate_record (test_quality.QualityTests.test_duplicate_record) ... ok
+test_identifier (test_quality.QualityTests.test_identifier) ... ok
+test_infinite_number (test_quality.QualityTests.test_infinite_number) ... ok
+test_invalid_date (test_quality.QualityTests.test_invalid_date) ... ok
+test_invalid_identifier (test_quality.QualityTests.test_invalid_identifier) ... ok
+test_invalid_price (test_quality.QualityTests.test_invalid_price) ... ok
+test_missing_predictor (test_quality.QualityTests.test_missing_predictor) ... ok
+test_negative_number (test_quality.QualityTests.test_negative_number) ... ok
+test_normalized_duplicates (test_quality.QualityTests.test_normalized_duplicates) ... ok
+test_schema_error (test_quality.QualityTests.test_schema_error) ... ok
+test_valid_record (test_quality.QualityTests.test_valid_record) ... ok
+test_approved_candidate (test_registry.PromotionTests.test_approved_candidate) ... ok
+test_insufficient_mae_improvement (test_registry.PromotionTests.test_insufficient_mae_improvement) ... ok
+test_invalid_reference (test_registry.PromotionTests.test_invalid_reference) ... ok
+test_nonfinite_metric (test_registry.PromotionTests.test_nonfinite_metric) ... ok
+test_real_group8_candidate (test_registry.PromotionTests.test_real_group8_candidate) ... ok
+test_rmse_degradation (test_registry.PromotionTests.test_rmse_degradation) ... ok
+test_threshold_boundary (test_registry.PromotionTests.test_threshold_boundary) ... ok
+test_dummy (test_training.TrainingTests.test_dummy) ... ok
+test_metrics (test_training.TrainingTests.test_metrics) ... ok
+test_partitions (test_training.TrainingTests.test_partitions) ... ok
+test_random_forest (test_training.TrainingTests.test_random_forest) ... ok
+test_reproducibility (test_training.TrainingTests.test_reproducibility) ... ok
+test_unknown_categories (test_training.TrainingTests.test_unknown_categories) ... ok
+test_empty_batch (test_validation.SchemaTests.test_empty_batch) ... ok
+test_invalid_json (test_validation.SchemaTests.test_invalid_json) ... ok
+test_json_list (test_validation.SchemaTests.test_json_list) ... ok
+test_json_wrapper (test_validation.SchemaTests.test_json_wrapper) ... ok
+test_missing_price (test_validation.SchemaTests.test_missing_price) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.167s
+
+OK
+===== INITIAL PROMOTION =====
+LOGGED_MODEL_INSPECTION: SUCCESS
+ARTIFACT_LOCATION: mlflow-artifacts:/5/models/m-a437cbaa0a6e4bdbaaebb1255d1aed44/artifacts
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00, 9664.29it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00, 34.67it/s]  Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00,  7.39it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00,  7.39it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00,  7.39it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 10.27it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 10.27it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 10.27it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:20<00:00, 10.27it/s]Downloading artifacts: 100%|██████████| 7/7 [00:26<00:00,  5.40s/it]Downloading artifacts: 100%|██████████| 7/7 [00:26<00:00,  5.40s/it]Downloading artifacts: 100%|██████████| 7/7 [00:26<00:00,  3.79s/it]
+PREDICTIONS: [265070.6957301996, 258359.89673320533, 225489.2111770604]
+UNKNOWN_CATEGORIES: OK
+MODEL_SERIALIZATION_VALIDATION: SUCCESS
+===== PROMOTION COMPARISON =====
+{
+  "mae_improvement": 0.14807599832875495,
+  "rmse_degradation": -0.16224844116603032,
+  "mae_pass": true,
+  "rmse_pass": true,
+  "approved": true,
+  "decision": "PROMOTE",
+  "comparison_type": "INITIAL_BASELINE",
+  "candidate_run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+  "reference_run_id": "38a0b6cf773b4cd78a6c251968116094",
+  "dataset_role": "TEST",
+  "dataset_hash": "98d763bb6990e2ea05ae61832c9117cacd2119304ff72f5a7ca9a96efa689fe5",
+  "candidate_metrics": {
+    "mae": 44033.090681151916,
+    "rmse": 55320.30944973866
+  },
+  "reference_metrics": {
+    "mae": 51686.64176002891,
+    "rmse": 66034.26620505084
+  }
+}
+Successfully registered model 'proyecto3-real-estate-price'.
+2026/11/28 23:06:29 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: proyecto3-real-estate-price, version 1
+Created version '1' of model 'proyecto3-real-estate-price'.
+REGISTERED_CANDIDATE: {"model_name": "proyecto3-real-estate-price", "model_version": "1", "run_id": "b6c6ebb084ad45568ef24b4909b62a96", "model_id": "m-a437cbaa0a6e4bdbaaebb1255d1aed44", "dataset_hash": "892849a0600b072d3da95e8a8263d339bfc1715d438d45ab68576ea41b306977", "status": "READY"}
+Downloading artifacts:   0%|          | 0/7 [00:00<?, ?it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00,  6.42it/s]Downloading artifacts:  14%|█▍        | 1/7 [00:00<00:00,  6.42it/s]Downloading artifacts:  29%|██▊       | 2/7 [00:00<00:00,  6.42it/s]Downloading artifacts:  43%|████▎     | 3/7 [00:00<00:00,  6.42it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 16.13it/s]Downloading artifacts:  57%|█████▋    | 4/7 [00:00<00:00, 16.13it/s]Downloading artifacts:  71%|███████▏  | 5/7 [00:00<00:00, 16.13it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:00<00:00, 16.13it/s]Downloading artifacts:  86%|████████▌ | 6/7 [00:10<00:00, 16.13it/s]Downloading artifacts: 100%|██████████| 7/7 [00:21<00:00,  3.79s/it]Downloading artifacts: 100%|██████████| 7/7 [00:21<00:00,  3.79s/it]Downloading artifacts: 100%|██████████| 7/7 [00:21<00:00,  3.04s/it]
+MODEL_PROMOTED: 1
+INITIAL_PROMOTION_WORKFLOW: SUCCESS

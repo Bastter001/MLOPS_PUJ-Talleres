@@ -1,0 +1,176 @@
+{
+    "apiVersion": "argoproj.io/v1alpha1",
+    "kind": "Application",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"argoproj.io/v1alpha1\",\"kind\":\"Application\",\"metadata\":{\"annotations\":{},\"name\":\"proyecto3-inference-api\",\"namespace\":\"argocd\"},\"spec\":{\"destination\":{\"namespace\":\"mlops\",\"server\":\"https://kubernetes.default.svc\"},\"project\":\"default\",\"source\":{\"path\":\"Proyecto_3/gitops/manifests/inference-api\",\"repoURL\":\"https://github.com/Bastter001/MLOPS_PUJ-Talleres.git\",\"targetRevision\":\"main\"},\"syncPolicy\":{\"automated\":{\"prune\":false,\"selfHeal\":true},\"syncOptions\":[\"CreateNamespace=true\",\"PruneLast=true\"]}}}\n"
+        },
+        "creationTimestamp": "2026-11-28T23:50:21Z",
+        "generation": 330,
+        "name": "proyecto3-inference-api",
+        "namespace": "argocd",
+        "resourceVersion": "3237775",
+        "uid": "9bd7e7d1-93ad-4362-901f-77f8e234dffc"
+    },
+    "spec": {
+        "destination": {
+            "namespace": "mlops",
+            "server": "https://kubernetes.default.svc"
+        },
+        "project": "default",
+        "source": {
+            "path": "Proyecto_3/gitops/manifests/inference-api",
+            "repoURL": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+            "targetRevision": "main"
+        },
+        "syncPolicy": {
+            "automated": {
+                "prune": false,
+                "selfHeal": true
+            },
+            "syncOptions": [
+                "CreateNamespace=true",
+                "PruneLast=true"
+            ]
+        }
+    },
+    "status": {
+        "controllerNamespace": "argocd",
+        "health": {
+            "lastTransitionTime": "2026-11-29T15:39:04Z",
+            "status": "Healthy"
+        },
+        "history": [
+            {
+                "deployStartedAt": "2026-11-28T23:50:21Z",
+                "deployedAt": "2026-11-28T23:50:22Z",
+                "id": 0,
+                "initiatedBy": {
+                    "automated": true
+                },
+                "revision": "9f82432306ae86e3ae4b9c504ac9eaf379e41556",
+                "source": {
+                    "path": "Proyecto_3/gitops/manifests/inference-api",
+                    "repoURL": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+                    "targetRevision": "main"
+                }
+            },
+            {
+                "deployStartedAt": "2026-11-29T15:37:59Z",
+                "deployedAt": "2026-11-29T15:38:00Z",
+                "id": 1,
+                "initiatedBy": {
+                    "automated": true
+                },
+                "revision": "bb3910125f9eef3429bfecc6930f298135b500ef",
+                "source": {
+                    "path": "Proyecto_3/gitops/manifests/inference-api",
+                    "repoURL": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+                    "targetRevision": "main"
+                }
+            }
+        ],
+        "operationState": {
+            "finishedAt": "2026-11-29T15:38:00Z",
+            "message": "successfully synced (all tasks run)",
+            "operation": {
+                "initiatedBy": {
+                    "automated": true
+                },
+                "retry": {
+                    "limit": 5
+                },
+                "sync": {
+                    "revision": "bb3910125f9eef3429bfecc6930f298135b500ef",
+                    "source": {
+                        "path": "Proyecto_3/gitops/manifests/inference-api",
+                        "repoURL": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+                        "targetRevision": "main"
+                    },
+                    "syncOptions": [
+                        "CreateNamespace=true",
+                        "PruneLast=true"
+                    ]
+                }
+            },
+            "phase": "Succeeded",
+            "startedAt": "2026-11-29T15:37:59Z",
+            "syncResult": {
+                "resources": [
+                    {
+                        "group": "",
+                        "hookPhase": "Running",
+                        "kind": "Service",
+                        "message": "service/inference-api unchanged",
+                        "name": "inference-api",
+                        "namespace": "mlops",
+                        "status": "Synced",
+                        "syncPhase": "Sync",
+                        "version": "v1"
+                    },
+                    {
+                        "group": "apps",
+                        "hookPhase": "Running",
+                        "images": [
+                            "bastter/mlops-fastapi@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690"
+                        ],
+                        "kind": "Deployment",
+                        "message": "deployment.apps/inference-api configured",
+                        "name": "inference-api",
+                        "namespace": "mlops",
+                        "status": "Synced",
+                        "syncPhase": "Sync",
+                        "version": "v1"
+                    }
+                ],
+                "revision": "bb3910125f9eef3429bfecc6930f298135b500ef",
+                "source": {
+                    "path": "Proyecto_3/gitops/manifests/inference-api",
+                    "repoURL": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+                    "targetRevision": "main"
+                }
+            }
+        },
+        "reconciledAt": "2026-11-29T15:40:01Z",
+        "resourceHealthSource": "appTree",
+        "resources": [
+            {
+                "kind": "Service",
+                "name": "inference-api",
+                "namespace": "mlops",
+                "status": "Synced",
+                "version": "v1"
+            },
+            {
+                "group": "apps",
+                "kind": "Deployment",
+                "name": "inference-api",
+                "namespace": "mlops",
+                "status": "Synced",
+                "version": "v1"
+            }
+        ],
+        "sourceHydrator": {},
+        "sourceType": "Kustomize",
+        "summary": {
+            "images": [
+                "bastter/mlops-fastapi@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690"
+            ]
+        },
+        "sync": {
+            "comparedTo": {
+                "destination": {
+                    "namespace": "mlops",
+                    "server": "https://kubernetes.default.svc"
+                },
+                "source": {
+                    "path": "Proyecto_3/gitops/manifests/inference-api",
+                    "repoURL": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+                    "targetRevision": "main"
+                }
+            },
+            "revision": "bb3910125f9eef3429bfecc6930f298135b500ef",
+            "status": "Synced"
+        }
+    }
+}

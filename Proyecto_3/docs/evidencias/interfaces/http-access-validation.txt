@@ -1,0 +1,11 @@
+SERVICE         URL                                           HTTP
+ArgoCD          https://127.0.0.1:8080/                       200
+Airflow         http://127.0.0.1:8081/                        200
+MLflow          http://127.0.0.1:5000/health                  200
+FastAPI         http://127.0.0.1:8001/health                  200
+Streamlit       http://127.0.0.1:8501/_stcore/health          200
+Prometheus      http://127.0.0.1:9090/-/ready                 200
+Grafana         http://127.0.0.1:3000/api/health              200
+Locust          http://127.0.0.1:8089/                        200
+MinIO           http://127.0.0.1:9001/                        200
+DataAPI         http://127.0.0.1:8000/health                  200

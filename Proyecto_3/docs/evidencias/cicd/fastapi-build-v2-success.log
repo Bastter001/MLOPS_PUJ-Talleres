@@ -1,0 +1,1443 @@
+build-fastapi	Set up job	﻿2026-11-29T15:16:11.4047748Z Current runner version: '2.338.2'
+build-fastapi	Set up job	2026-11-29T15:16:11.4064043Z ##[group]Runner Image Provisioner
+build-fastapi	Set up job	2026-11-29T15:16:11.4064655Z Hosted Compute Agent
+build-fastapi	Set up job	2026-11-29T15:16:11.4065001Z Version: 20261111.635
+build-fastapi	Set up job	2026-11-29T15:16:11.4065403Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build-fastapi	Set up job	2026-11-29T15:16:11.4065817Z Build Date: 2026-11-11T01:49:01Z
+build-fastapi	Set up job	2026-11-29T15:16:11.4066294Z Worker ID: {3dd2f06e-d144-47ca-94ea-b57844201c60}
+build-fastapi	Set up job	2026-11-29T15:16:11.4066843Z Region: eastus2
+build-fastapi	Set up job	2026-11-29T15:16:11.4067175Z Cloud: Azure
+build-fastapi	Set up job	2026-11-29T15:16:11.4067527Z ##[endgroup]
+build-fastapi	Set up job	2026-11-29T15:16:11.4068443Z ##[group]Operating System
+build-fastapi	Set up job	2026-11-29T15:16:11.4068888Z Ubuntu
+build-fastapi	Set up job	2026-11-29T15:16:11.4069211Z 26.04.1
+build-fastapi	Set up job	2026-11-29T15:16:11.4069518Z LTS
+build-fastapi	Set up job	2026-11-29T15:16:11.4069859Z ##[endgroup]
+build-fastapi	Set up job	2026-11-29T15:16:11.4070238Z ##[group]Runner Image
+build-fastapi	Set up job	2026-11-29T15:16:11.4070611Z Image: ubuntu-26.04
+build-fastapi	Set up job	2026-11-29T15:16:11.4070960Z Version: 20261122.9.1
+build-fastapi	Set up job	2026-11-29T15:16:11.4071546Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build-fastapi	Set up job	2026-11-29T15:16:11.4072768Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build-fastapi	Set up job	2026-11-29T15:16:11.4073345Z ##[endgroup]
+build-fastapi	Set up job	2026-11-29T15:16:11.4073997Z ##[group]GITHUB_TOKEN Permissions
+build-fastapi	Set up job	2026-11-29T15:16:11.4075264Z Contents: read
+build-fastapi	Set up job	2026-11-29T15:16:11.4075664Z Metadata: read
+build-fastapi	Set up job	2026-11-29T15:16:11.4076027Z ##[endgroup]
+build-fastapi	Set up job	2026-11-29T15:16:11.4077565Z Secret source: Actions
+build-fastapi	Set up job	2026-11-29T15:16:11.4078160Z Cache mode: write
+build-fastapi	Set up job	2026-11-29T15:16:11.4078605Z Prepare workflow directory
+build-fastapi	Set up job	2026-11-29T15:16:11.4283483Z Prepare all required actions
+build-fastapi	Set up job	2026-11-29T15:16:11.4313450Z Getting action download info
+build-fastapi	Set up job	2026-11-29T15:16:11.6006289Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build-fastapi	Set up job	2026-11-29T15:16:11.6587678Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+build-fastapi	Set up job	2026-11-29T15:16:11.8870691Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+build-fastapi	Set up job	2026-11-29T15:16:12.1284143Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+build-fastapi	Set up job	2026-11-29T15:16:12.4085371Z Complete job name: build-fastapi
+build-fastapi	Checkout repository	﻿2026-11-29T15:16:12.4582017Z ##[group]Run actions/checkout@v4
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4582577Z with:
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4582974Z   repository: Bastter001/MLOPS_PUJ-Talleres
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4585004Z   token: ***
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4585297Z   ssh-strict: true
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4585646Z   ssh-user: git
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4585984Z   persist-credentials: true
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4586381Z   clean: true
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4586819Z   sparse-checkout-cone-mode: true
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4587156Z   fetch-depth: 1
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4587498Z   fetch-tags: false
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4587835Z   show-progress: true
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4588214Z   lfs: false
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4588512Z   submodules: false
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4588830Z   set-safe-directory: true
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4589239Z   allow-unsafe-pr-checkout: false
+build-fastapi	Checkout repository	2026-11-29T15:16:12.4589694Z ##[endgroup]
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6232208Z Syncing repository: Bastter001/MLOPS_PUJ-Talleres
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6234032Z ##[group]Getting Git version info
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6234692Z Working directory is '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6235755Z [command]/usr/bin/git version
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6236188Z git version 2.56.1
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6243779Z ##[endgroup]
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6252557Z Temporarily overriding HOME='/home/runner/work/_temp/56a79ec5-4a0c-4761-9420-2b4f1ef2035d' before making global git config changes
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6253686Z Adding repository directory to the temporary git global config as a safe directory
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6255832Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6303034Z Deleting the contents of '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6305458Z ##[group]Initializing the repository
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6308371Z [command]/usr/bin/git init /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6381704Z hint: Using 'master' as the name for the initial branch. This default branch name
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6389023Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6390328Z hint: to use in all of your new repositories, which will suppress this warning,
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6391214Z hint: call:
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6392139Z hint:
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6392809Z hint: 	git config --global init.defaultBranch <name>
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6393418Z hint:
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6394095Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6395086Z hint: 'development'. The just-created branch can be renamed via this command:
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6395853Z hint:
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6396304Z hint: 	git branch -m <name>
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6396953Z hint:
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6397633Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6398774Z Initialized empty Git repository in /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres/.git/
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6400622Z [command]/usr/bin/git remote add origin https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6437741Z ##[endgroup]
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6438682Z ##[group]Disabling automatic garbage collection
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6439662Z [command]/usr/bin/git config --local gc.auto 0
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6468532Z ##[endgroup]
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6469441Z ##[group]Setting up auth
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6473381Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6529063Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6876173Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-fastapi	Checkout repository	2026-11-29T15:16:12.6904113Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-fastapi	Checkout repository	2026-11-29T15:16:12.7111055Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-fastapi	Checkout repository	2026-11-29T15:16:12.7136493Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-fastapi	Checkout repository	2026-11-29T15:16:12.7338948Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build-fastapi	Checkout repository	2026-11-29T15:16:12.7368679Z ##[endgroup]
+build-fastapi	Checkout repository	2026-11-29T15:16:12.7369350Z ##[group]Fetching the repository
+build-fastapi	Checkout repository	2026-11-29T15:16:12.7374117Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8fb2a287bb3862cd39d68fc615e73ef8ae890ef9:refs/remotes/origin/main
+build-fastapi	Checkout repository	2026-11-29T15:16:16.8942766Z From https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-fastapi	Checkout repository	2026-11-29T15:16:16.8943410Z  * [new ref]         8fb2a287bb3862cd39d68fc615e73ef8ae890ef9 -> origin/main
+build-fastapi	Checkout repository	2026-11-29T15:16:16.8964085Z ##[endgroup]
+build-fastapi	Checkout repository	2026-11-29T15:16:16.8964532Z ##[group]Determining the checkout info
+build-fastapi	Checkout repository	2026-11-29T15:16:16.8986113Z ##[endgroup]
+build-fastapi	Checkout repository	2026-11-29T15:16:16.8986399Z [command]/usr/bin/git sparse-checkout disable
+build-fastapi	Checkout repository	2026-11-29T15:16:16.9026375Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build-fastapi	Checkout repository	2026-11-29T15:16:16.9050578Z ##[group]Checking out the ref
+build-fastapi	Checkout repository	2026-11-29T15:16:16.9052971Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build-fastapi	Checkout repository	2026-11-29T15:16:17.9280000Z Updating files:  34% (368/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.0197293Z Updating files:  35% (371/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.1081761Z Updating files:  36% (381/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.1906448Z Updating files:  37% (392/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.2624591Z Updating files:  38% (403/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.3457252Z Updating files:  39% (413/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.4019427Z Updating files:  40% (424/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.4697268Z Updating files:  41% (434/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.5461167Z Updating files:  42% (445/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.6177072Z Updating files:  43% (455/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.6911580Z Updating files:  44% (466/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.7795068Z Updating files:  45% (477/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.8539909Z Updating files:  46% (487/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.9114432Z Updating files:  47% (498/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:18.9541291Z Updating files:  48% (508/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.0348879Z Updating files:  49% (519/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.1283517Z Updating files:  50% (529/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.2137449Z Updating files:  51% (540/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.2839969Z Updating files:  52% (551/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.3470068Z Updating files:  53% (561/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.4324842Z Updating files:  54% (572/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.5352433Z Updating files:  55% (582/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.6208077Z Updating files:  56% (593/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.6929484Z Updating files:  57% (604/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.7661053Z Updating files:  58% (614/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.8225372Z Updating files:  59% (625/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.8611884Z Updating files:  60% (635/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.9033561Z Updating files:  61% (646/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.9126279Z Updating files:  62% (656/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.9399865Z Updating files:  62% (658/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:19.9728810Z Updating files:  63% (667/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0147072Z Updating files:  64% (678/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0149902Z Updating files:  65% (688/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0153988Z Updating files:  66% (699/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0158458Z Updating files:  67% (709/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0163019Z Updating files:  68% (720/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0165964Z Updating files:  69% (731/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0169966Z Updating files:  70% (741/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0173242Z Updating files:  71% (752/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0177168Z Updating files:  72% (762/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0180084Z Updating files:  73% (773/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0183561Z Updating files:  74% (783/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0187131Z Updating files:  75% (794/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0191126Z Updating files:  76% (805/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0194890Z Updating files:  77% (815/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0198096Z Updating files:  78% (826/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0207291Z Updating files:  79% (836/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0212469Z Updating files:  80% (847/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0217537Z Updating files:  81% (857/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0228850Z Updating files:  82% (868/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0233329Z Updating files:  83% (879/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0253836Z Updating files:  84% (889/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0260569Z Updating files:  85% (900/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0266235Z Updating files:  86% (910/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.0996805Z Updating files:  87% (921/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.1910543Z Updating files:  88% (932/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.2774674Z Updating files:  89% (942/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.3439627Z Updating files:  90% (953/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.3948037Z Updating files:  91% (963/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.4653147Z Updating files:  92% (974/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.5568694Z Updating files:  93% (984/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.6353588Z Updating files:  94% (995/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.6821479Z Updating files:  95% (1006/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7459547Z Updating files:  96% (1016/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7469400Z Updating files:  97% (1027/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7485687Z Updating files:  98% (1037/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7488925Z Updating files:  99% (1048/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7489234Z Updating files: 100% (1058/1058)
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7489508Z Updating files: 100% (1058/1058), done.
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7734135Z Switched to a new branch 'main'
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7739993Z branch 'main' set up to track 'origin/main'.
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7838660Z ##[endgroup]
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7877009Z [command]/usr/bin/git log -1 --format=%H
+build-fastapi	Checkout repository	2026-11-29T15:16:20.7898500Z 8fb2a287bb3862cd39d68fc615e73ef8ae890ef9
+build-fastapi	Set up Docker Buildx	﻿2026-11-29T15:16:20.8137261Z ##[group]Run docker/setup-buildx-action@v3
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.8137437Z with:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.8137566Z   driver: docker-container
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.8137700Z   use: true
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.8137814Z   keep-state: false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.8137935Z   cache-binary: true
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.8138057Z   cleanup: true
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.8138174Z   install: false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.8138290Z ##[endgroup]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.9571041Z (node:2197) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.9571477Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.9608426Z ##[group]Docker info
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:20.9616969Z [command]/usr/bin/docker version
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0349926Z Client: Docker Engine - Community
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0350333Z  Version:           29.4.2
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0350593Z  API version:       1.54
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0350806Z  Go version:        go1.26.2
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0351288Z  Git commit:        055a478
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0351603Z  Built:             Fri May  1 10:24:04 2026
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0351864Z  OS/Arch:           linux/amd64
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0352089Z  Context:           default
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0354133Z 
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0354421Z Server: Docker Engine - Community
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0354648Z  Engine:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0354830Z   Version:          29.4.2
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0355060Z   API version:      1.54 (minimum version 1.40)
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0355325Z   Go version:       go1.26.2
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0355530Z   Git commit:       d329809
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0355753Z   Built:            Fri May  1 10:24:04 2026
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0355999Z   OS/Arch:          linux/amd64
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0356218Z   Experimental:     false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0356419Z  containerd:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0356700Z   Version:          v2.4.2
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0356963Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0357224Z  runc:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0357394Z   Version:          1.5.3
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0357592Z   GitCommit:        v1.5.3-0-g46365c62
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0357816Z  docker-init:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0357985Z   Version:          0.19.0
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0358181Z   GitCommit:        de40ad0
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.0391440Z [command]/usr/bin/docker info
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1779420Z Client: Docker Engine - Community
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1779673Z  Version:    29.4.2
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1779806Z  Context:    default
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1779934Z  Debug Mode: false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1780119Z  Plugins:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1780321Z   buildx: Docker Buildx (Docker Inc.)
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1780472Z     Version:  v0.39.1
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1780790Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1781165Z   compose: Docker Compose (Docker Inc.)
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1781667Z     Version:  v5.1.3
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1782044Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1782275Z 
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1782474Z Server:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1782717Z  Containers: 0
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1783065Z   Running: 0
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1783425Z   Paused: 0
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1783709Z   Stopped: 0
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1783960Z  Images: 6
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1784137Z  Server Version: 29.4.2
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1784351Z  Storage Driver: overlayfs
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1784576Z   driver-type: io.containerd.snapshotter.v1
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1784842Z  Logging Driver: json-file
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1785049Z  Cgroup Driver: systemd
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1785239Z  Cgroup Version: 2
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1785399Z  Plugins:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1785552Z   Volume: local
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1785688Z   Network: bridge host ipvlan macvlan null overlay
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1785915Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1786120Z  CDI spec directories:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1786560Z   /etc/cdi
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1786802Z   /var/run/cdi
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1787156Z  Swarm: inactive
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1787306Z  Runtimes: io.containerd.runc.v2 runc
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1787457Z  Default Runtime: runc
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1787608Z  Init Binary: docker-init
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1787910Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1788102Z  runc version: v1.5.3-0-g46365c62
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1788244Z  init version: de40ad0
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1788365Z  Security Options:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1788483Z   apparmor
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1788641Z   seccomp
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1788764Z    Profile: builtin
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1788878Z   cgroupns
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1788992Z  Kernel Version: 7.0.0-1020-azure
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1789140Z  Operating System: Ubuntu 26.04.1 LTS
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1789283Z  OSType: linux
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1789397Z  Architecture: x86_64
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1789514Z  CPUs: 4
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1789691Z  Total Memory: 15.61GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1789829Z  Name: runnervm3lb7s
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1789962Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1790121Z  Docker Root Dir: /var/lib/docker
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1790256Z  Debug Mode: false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1790374Z  Username: githubactions
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1790504Z  Experimental: false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1790629Z  Insecure Registries:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1793065Z   ::1/128
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1793271Z   127.0.0.0/8
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1793410Z  Live Restore Enabled: false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1793562Z  Firewall Backend: iptables
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1793647Z 
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.1811624Z ##[endgroup]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2313531Z ##[group]Buildx version
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2328118Z [command]/usr/bin/docker buildx version
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2715812Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2748393Z ##[endgroup]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2876446Z ##[group]Inspecting default docker context
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2995009Z [
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2995227Z   {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2995395Z     "Name": "default",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2995634Z     "Metadata": {},
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2995823Z     "Endpoints": {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2996007Z       "docker": {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2996238Z         "Host": "unix:///var/run/docker.sock",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2996541Z         "SkipTLSVerify": false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2996914Z       }
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2997091Z     },
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2997267Z     "TLSMaterial": {},
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2997463Z     "Storage": {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2997651Z       "MetadataPath": "<IN MEMORY>",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2997912Z       "TLSPath": "<IN MEMORY>"
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2998116Z     }
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2998268Z   }
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2998487Z ]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2998925Z ##[endgroup]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.2999298Z ##[group]Creating a new builder instance
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.4162543Z [command]/usr/bin/docker buildx create --name builder-a798e313-27e2-461d-a04f-21a81c754d88 --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.4705324Z builder-a798e313-27e2-461d-a04f-21a81c754d88
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.4741367Z ##[endgroup]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.4741619Z ##[group]Booting builder
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.4761392Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-a798e313-27e2-461d-a04f-21a81c754d88
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.5185964Z #1 [internal] booting buildkit
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:21.6694264Z #1 pulling image moby/buildkit:buildx-stable-1
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:24.2729271Z #1 pulling image moby/buildkit:buildx-stable-1 2.8s done
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:25.0212104Z #1 creating container buildx_buildkit_builder-a798e313-27e2-461d-a04f-21a81c754d880
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2080253Z #1 creating container buildx_buildkit_builder-a798e313-27e2-461d-a04f-21a81c754d880 8.2s done
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2311863Z #1 DONE 11.7s
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2588433Z Name:          builder-a798e313-27e2-461d-a04f-21a81c754d88
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2591504Z Driver:        docker-container
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2591844Z Last Activity: 2026-11-29 15:16:21 +0000 UTC
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2592219Z 
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2592296Z Nodes:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2592554Z Name:                  builder-a798e313-27e2-461d-a04f-21a81c754d880
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2592864Z Endpoint:              unix:///var/run/docker.sock
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2593127Z Status:                running
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2593601Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2594055Z BuildKit version:      v0.35.1
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2594381Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/amd64/v4, linux/386
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2594726Z Labels:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2594897Z  org.mobyproject.buildkit.worker.executor:         oci
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2595122Z  org.mobyproject.buildkit.worker.hostname:         63c8ddb3c883
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2595355Z  org.mobyproject.buildkit.worker.network:          host
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2595583Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2595822Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2596050Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2596239Z GC Policy rule#0:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2596362Z  All:            false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2596565Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2596979Z  Keep Duration:  48h0m0s
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2597111Z  Max Used Space: 488.3MiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2597240Z GC Policy rule#1:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2597354Z  All:            false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2597484Z  Keep Duration:  1440h0m0s
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2597615Z  Reserved Space: 9.313GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2597744Z  Max Used Space: 93.13GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2597871Z  Min Free Space: 27.01GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2597998Z GC Policy rule#2:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2598112Z  All:            false
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2598235Z  Reserved Space: 9.313GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2598360Z  Max Used Space: 93.13GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2598488Z  Min Free Space: 27.01GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2598615Z GC Policy rule#3:
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2598728Z  All:            true
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2598851Z  Reserved Space: 9.313GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2598975Z  Max Used Space: 93.13GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2599099Z  Min Free Space: 27.01GiB
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.2637879Z ##[endgroup]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3335289Z ##[group]Inspect builder
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3369812Z {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3369978Z   "nodes": [
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3370145Z     {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3370400Z       "name": "builder-a798e313-27e2-461d-a04f-21a81c754d880",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3370726Z       "endpoint": "unix:///var/run/docker.sock",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3370984Z       "status": "running",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3371579Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3371907Z       "buildkit": "v0.35.1",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3372123Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3372421Z       "features": {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3372599Z         "Automatically load images to the Docker Engine image store": true,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3372803Z         "Cache export": true,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3372987Z         "Direct push": true,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3373202Z         "Docker exporter": true,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3373409Z         "Multi-platform build": true,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3373619Z         "OCI exporter": true
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3373803Z       },
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3373964Z       "labels": {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3374183Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3374523Z         "org.mobyproject.buildkit.worker.hostname": "63c8ddb3c883",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3374861Z         "org.mobyproject.buildkit.worker.network": "host",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3375219Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3375867Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3376380Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3376826Z       },
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3376996Z       "gcPolicy": [
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3377181Z         {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3377342Z           "all": false,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3377517Z           "filter": [
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3377814Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3378110Z           ],
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3378304Z           "keepDuration": "48h0m0s",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3378539Z           "maxUsedSpace": "488.3MiB"
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3378768Z         },
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3378924Z         {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3379031Z           "all": false,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3379164Z           "keepDuration": "1440h0m0s",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3379327Z           "reservedSpace": "9.313GiB",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3379498Z           "maxUsedSpace": "93.13GiB",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3379652Z           "minFreeSpace": "27.01GiB"
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3379786Z         },
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3379891Z         {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3379997Z           "all": false,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3380131Z           "reservedSpace": "9.313GiB",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3380277Z           "maxUsedSpace": "93.13GiB",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3380421Z           "minFreeSpace": "27.01GiB"
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3380556Z         },
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3380657Z         {
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3380765Z           "all": true,
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3380891Z           "reservedSpace": "9.313GiB",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3381051Z           "maxUsedSpace": "93.13GiB",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3381192Z           "minFreeSpace": "27.01GiB"
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3381339Z         }
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3381442Z       ]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3381544Z     }
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3381657Z   ],
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3381812Z   "name": "builder-a798e313-27e2-461d-a04f-21a81c754d88",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3382026Z   "driver": "docker-container",
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3382194Z   "lastActivity": "2026-11-29T15:16:21.000Z"
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3382343Z }
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3382639Z ##[endgroup]
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3382866Z ##[group]BuildKit version
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3383042Z builder-a798e313-27e2-461d-a04f-21a81c754d880: v0.35.1
+build-fastapi	Set up Docker Buildx	2026-11-29T15:16:33.3383305Z ##[endgroup]
+build-fastapi	Login to DockerHub	﻿2026-11-29T15:16:33.3511275Z ##[group]Run docker/login-action@v3
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.3511433Z with:
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.3511733Z   username: ***
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.3511886Z   password: ***
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.3512001Z   logout: true
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.3512115Z ##[endgroup]
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.5295451Z Logging into docker.io...
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.5307641Z (node:2680) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.5308124Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-fastapi	Login to DockerHub	2026-11-29T15:16:33.6810379Z Login Succeeded!
+build-fastapi	Build and publish FastAPI	﻿2026-11-29T15:16:33.6995188Z ##[group]Run docker/build-push-action@v6
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6995478Z with:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6995678Z   context: ./Proyecto_3/fastapi
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6995896Z   file: ./Proyecto_3/fastapi/Dockerfile
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6996176Z   platforms: linux/amd64
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6996369Z   push: true
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6996735Z   build-args: GIT_SHA=8fb2a287bb3862cd39d68fc615e73ef8ae890ef9
+build-fastapi	Build and publish FastAPI	
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6997070Z   tags: ***/mlops-fastapi:8fb2a287bb3862cd39d68fc615e73ef8ae890ef9
+build-fastapi	Build and publish FastAPI	
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6997346Z   cache-from: type=gha,scope=proyecto3-fastapi
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6997692Z   cache-to: type=gha,mode=max,scope=proyecto3-fastapi
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6997927Z   load: false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6998122Z   no-cache: false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6998319Z   pull: false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6999604Z   github-token: ***
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.6999834Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8377301Z (node:2701) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8378019Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8388798Z ##[group]GitHub Actions runtime token ACs
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8392609Z refs/heads/main: read/write
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8393164Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8393396Z ##[group]Docker info
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8422853Z [command]/usr/bin/docker version
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8590673Z Client: Docker Engine - Community
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8591282Z  Version:           29.4.2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8591721Z  API version:       1.54
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8592472Z  Go version:        go1.26.2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8592809Z  Git commit:        055a478
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8593116Z  Built:             Fri May  1 10:24:04 2026
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8593388Z  OS/Arch:           linux/amd64
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8593629Z  Context:           default
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8593816Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8594031Z Server: Docker Engine - Community
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8594317Z  Engine:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8594542Z   Version:          29.4.2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8594790Z   API version:      1.54 (minimum version 1.40)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8595051Z   Go version:       go1.26.2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8595293Z   Git commit:       d329809
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8595530Z   Built:            Fri May  1 10:24:04 2026
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8595784Z   OS/Arch:          linux/amd64
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8596025Z   Experimental:     false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8596262Z  containerd:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8596482Z   Version:          v2.4.2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8596876Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8597151Z  runc:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8597370Z   Version:          1.5.3
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8597613Z   GitCommit:        v1.5.3-0-g46365c62
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8597860Z  docker-init:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8598076Z   Version:          0.19.0
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8598311Z   GitCommit:        de40ad0
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.8626115Z [command]/usr/bin/docker info
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9058350Z Client: Docker Engine - Community
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9058959Z  Version:    29.4.2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9059279Z  Context:    default
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9059553Z  Debug Mode: false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9059805Z  Plugins:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9060071Z   buildx: Docker Buildx (Docker Inc.)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9060442Z     Version:  v0.39.1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9060813Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9061199Z   compose: Docker Compose (Docker Inc.)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9061549Z     Version:  v5.1.3
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9061872Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9062158Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9062349Z Server:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9062591Z  Containers: 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9062837Z   Running: 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9063077Z   Paused: 0
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9063324Z   Stopped: 0
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9063564Z  Images: 7
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9063807Z  Server Version: 29.4.2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9064101Z  Storage Driver: overlayfs
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9064862Z   driver-type: io.containerd.snapshotter.v1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9065248Z  Logging Driver: json-file
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9065573Z  Cgroup Driver: systemd
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9065854Z  Cgroup Version: 2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9066109Z  Plugins:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9066390Z   Volume: local
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9067075Z   Network: bridge host ipvlan macvlan null overlay
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9067559Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9068789Z  CDI spec directories:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9069073Z   /etc/cdi
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9069309Z   /var/run/cdi
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9069597Z  Swarm: inactive
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9069898Z  Runtimes: io.containerd.runc.v2 runc
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9070212Z  Default Runtime: runc
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9070519Z  Init Binary: docker-init
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9070861Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9071737Z  runc version: v1.5.3-0-g46365c62
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9072387Z  init version: de40ad0
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9072665Z  Security Options:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9072937Z   apparmor
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9073181Z   seccomp
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9073423Z    Profile: builtin
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9073679Z   cgroupns
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9073933Z  Kernel Version: 7.0.0-1020-azure
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9074246Z  Operating System: Ubuntu 26.04.1 LTS
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9074553Z  OSType: linux
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9074847Z  Architecture: x86_64
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9075109Z  CPUs: 4
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9075368Z  Total Memory: 15.61GiB
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9075638Z  Name: runnervm3lb7s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9075918Z  ID: a6d3115e-9d26-40a8-b55a-6b18da56de28
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9076241Z  Docker Root Dir: /var/lib/docker
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9076534Z  Debug Mode: false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9077265Z  Username: ***
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9077529Z  Experimental: false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9077842Z  Insecure Registries:
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9078175Z   ::1/128
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9078421Z   127.0.0.0/8
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9078685Z  Live Restore Enabled: false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9079027Z  Firewall Backend: iptables
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9079243Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9079716Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9080148Z ##[group]Proxy configuration
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9080500Z No proxy configuration found
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9080943Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9628167Z ##[group]Buildx version
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:33.9642090Z [command]/usr/bin/docker buildx version
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0048002Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0076112Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0088569Z ##[group]Builder info
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0859876Z {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0860279Z   "nodes": [
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0860481Z     {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0860766Z       "name": "builder-a798e313-27e2-461d-a04f-21a81c754d880",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0861173Z       "endpoint": "unix:///var/run/docker.sock",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0861439Z       "status": "running",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0861956Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0862454Z       "buildkit": "v0.35.1",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0862793Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0863147Z       "features": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0863422Z         "Automatically load images to the Docker Engine image store": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0863749Z         "Cache export": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0863996Z         "Direct push": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0864213Z         "Docker exporter": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0864475Z         "Multi-platform build": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0864712Z         "OCI exporter": true
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0864913Z       },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0865081Z       "labels": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0865320Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0865692Z         "org.mobyproject.buildkit.worker.hostname": "63c8ddb3c883",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0866530Z         "org.mobyproject.buildkit.worker.network": "host",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0867029Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0867431Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0867820Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0868131Z       },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0868305Z       "gcPolicy": [
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0868497Z         {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0868663Z           "all": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0868853Z           "filter": [
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0869145Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0869484Z           ],
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0869673Z           "keepDuration": "48h0m0s",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0869937Z           "maxUsedSpace": "488.3MiB"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0870168Z         },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0870326Z         {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0870698Z           "all": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0870909Z           "keepDuration": "1440h0m0s",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0871142Z           "reservedSpace": "9.313GiB",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0871380Z           "maxUsedSpace": "93.13GiB",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0871648Z           "minFreeSpace": "27.01GiB"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0871870Z         },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0872032Z         {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0872201Z           "all": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0872401Z           "reservedSpace": "9.313GiB",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0872654Z           "maxUsedSpace": "93.13GiB",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0872890Z           "minFreeSpace": "27.01GiB"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0873119Z         },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0873280Z         {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0873449Z           "all": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0873673Z           "reservedSpace": "9.313GiB",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0873913Z           "maxUsedSpace": "93.13GiB",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0874149Z           "minFreeSpace": "27.01GiB"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0874353Z         }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0874524Z       ]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0874693Z     }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0874871Z   ],
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0875093Z   "name": "builder-a798e313-27e2-461d-a04f-21a81c754d88",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0875435Z   "driver": "docker-container",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0875684Z   "lastActivity": "2026-11-29T15:16:21.000Z"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0875926Z }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.0876437Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.2096852Z [command]/usr/bin/docker buildx build --build-arg GIT_SHA=8fb2a287bb3862cd39d68fc615e73ef8ae890ef9 --cache-from type=gha,scope=proyecto3-fastapi --cache-to type=gha,mode=max,scope=proyecto3-fastapi --file ./Proyecto_3/fastapi/Dockerfile --iidfile /home/runner/work/_temp/docker-actions-toolkit-xBJCyb/build-iidfile-4a139a7e60.txt --platform linux/amd64 --attest type=provenance,mode=max,builder-id=https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46277447242/attempts/1 --tag ***/mlops-fastapi:8fb2a287bb3862cd39d68fc615e73ef8ae890ef9 --metadata-file /home/runner/work/_temp/docker-actions-toolkit-xBJCyb/build-metadata-06a2505d7b.json --push ./Proyecto_3/fastapi
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4905602Z #0 building with "builder-a798e313-27e2-461d-a04f-21a81c754d88" instance using docker-container driver
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4905998Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4906079Z #1 [internal] load build definition from Dockerfile
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4906270Z #1 transferring dockerfile: 918B done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4906419Z #1 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4906488Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4906579Z #2 [auth] library/python:pull token for registry-1.docker.io
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4906920Z #2 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4906987Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.4907088Z #3 [internal] load metadata for docker.io/library/python:3.13-slim
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.6546227Z #3 DONE 0.4s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7888008Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7888176Z #4 [internal] load .dockerignore
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7888534Z #4 transferring context: 127B done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7888777Z #4 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7888886Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7888979Z #5 [internal] load build context
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7889221Z #5 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7889519Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7889845Z #6 [1/8] FROM docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7890555Z #6 resolve docker.io/library/python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7890943Z #6 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7891007Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7891097Z #7 importing cache manifest from gha:4677366570798305545
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.7891346Z #7 DONE 0.1s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.9021590Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.9022364Z #5 [internal] load build context
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.9023603Z #5 transferring context: 43.07kB done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.9023859Z #5 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.9023966Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.9024048Z #8 [2/8] WORKDIR /app
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:34.9024432Z #8 sha256:c088b11f575c53e71a48f8de0cfa600db1494dca79ea344a688fef8f5db5adde 248B / 248B 0.0s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.0212377Z #8 sha256:1c6537fc154d698a01b154301569d61083fb3ccbaff144aa2f9eae196817734a 93B / 93B 0.1s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.0213658Z #8 sha256:0a69011ed158588d2bf9488e89d3d989cc15d52fd68278803ba5dc62d6497a9a 1.29MB / 1.29MB 0.1s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.0214464Z #8 sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 4.19MB / 11.92MB 0.2s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.1680183Z #8 sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 11.92MB / 11.92MB 0.3s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.1680770Z #8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 22.02MB / 29.84MB 0.2s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.3049339Z #8 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.4s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.4572623Z #8 sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 11.92MB / 11.92MB 0.4s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.4573240Z #8 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.7275068Z #8 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.4s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.7275516Z #8 DONE 0.9s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.9277548Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.9278100Z #8 [2/8] WORKDIR /app
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.9278497Z #8 extracting sha256:0a69011ed158588d2bf9488e89d3d989cc15d52fd68278803ba5dc62d6497a9a 0.0s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.9278835Z #8 extracting sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.9930029Z #8 extracting sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 0.2s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:35.9930335Z #8 DONE 1.2s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.1657911Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.1658179Z #8 [2/8] WORKDIR /app
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.1658577Z #8 extracting sha256:c088b11f575c53e71a48f8de0cfa600db1494dca79ea344a688fef8f5db5adde done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.1659124Z #8 extracting sha256:1c6537fc154d698a01b154301569d61083fb3ccbaff144aa2f9eae196817734a 0.0s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.1659475Z #8 DONE 1.2s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.1659575Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.1659696Z #9 [3/8] COPY requirements.txt .
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.7649734Z #9 DONE 0.7s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.9160242Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:36.9160850Z #10 [4/8] RUN pip install --no-cache-dir -r requirements.txt     && pip check
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.5954454Z #10 0.830 Collecting fastapi==0.115.12 (from -r requirements.txt (line 1))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.7131156Z #10 0.867   Downloading fastapi-0.115.12-py3-none-any.whl.metadata (27 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.7131932Z #10 0.885 Collecting uvicorn==0.34.3 (from -r requirements.txt (line 2))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.7132242Z #10 0.894   Downloading uvicorn-0.34.3-py3-none-any.whl.metadata (6.5 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.7132624Z #10 0.947 Collecting pydantic==2.11.7 (from -r requirements.txt (line 3))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.8611675Z #10 0.957   Downloading pydantic-2.11.7-py3-none-any.whl.metadata (67 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.8612026Z #10 0.978 Collecting mlflow==3.5.1 (from -r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.8612279Z #10 0.985   Downloading mlflow-3.5.1-py3-none-any.whl.metadata (30 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.8612921Z #10 1.028 Collecting scikit-learn==1.8.0 (from -r requirements.txt (line 5))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.8613321Z #10 1.037   Downloading scikit_learn-1.8.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (11 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.8613655Z #10 1.095 Collecting pandas==2.3.3 (from -r requirements.txt (line 6))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.9707422Z #10 1.104   Downloading pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:37.9708269Z #10 1.205 Collecting numpy==2.4.6 (from -r requirements.txt (line 7))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.0794710Z #10 1.213   Downloading numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.0795303Z #10 1.268 Collecting scipy==1.17.1 (from -r requirements.txt (line 8))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.0795842Z #10 1.275   Downloading scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.0797105Z #10 1.314 Collecting psycopg2-binary==2.9.12 (from -r requirements.txt (line 9))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1818845Z #10 1.322   Downloading psycopg2_binary-2.9.12-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1820025Z #10 1.334 Collecting prometheus-client==0.22.1 (from -r requirements.txt (line 10))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1820735Z #10 1.341   Downloading prometheus_client-0.22.1-py3-none-any.whl.metadata (1.9 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1821085Z #10 1.367 Collecting anyio==4.16.0 (from -r requirements.txt (line 11))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1821337Z #10 1.374   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1821659Z #10 1.390 Collecting starlette==0.46.2 (from -r requirements.txt (line 12))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1821922Z #10 1.398   Downloading starlette-0.46.2-py3-none-any.whl.metadata (6.2 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1822169Z #10 1.410 Collecting httpx==0.28.1 (from -r requirements.txt (line 13))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.1822499Z #10 1.416   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.3746297Z #10 1.431 Collecting typing-extensions>=4.8.0 (from fastapi==0.115.12->-r requirements.txt (line 1))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.3746893Z #10 1.437   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.3747208Z #10 1.451 Collecting annotated-types>=0.6.0 (from pydantic==2.11.7->-r requirements.txt (line 3))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.3747524Z #10 1.458   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.5688403Z #10 1.803 Collecting pydantic-core==2.33.2 (from pydantic==2.11.7->-r requirements.txt (line 3))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6693167Z #10 1.811   Downloading pydantic_core-2.33.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6693653Z #10 1.821 Collecting typing-inspection>=0.4.0 (from pydantic==2.11.7->-r requirements.txt (line 3))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6694025Z #10 1.828   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6694480Z #10 1.839 Collecting idna>=2.8 (from anyio==4.16.0->-r requirements.txt (line 11))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6694730Z #10 1.845   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6694984Z #10 1.866 Collecting click>=7.0 (from uvicorn==0.34.3->-r requirements.txt (line 2))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6695327Z #10 1.873   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6695572Z #10 1.882 Collecting h11>=0.8 (from uvicorn==0.34.3->-r requirements.txt (line 2))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6695819Z #10 1.889   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.6696152Z #10 1.904 Collecting mlflow-skinny==3.5.1 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8403137Z #10 1.912   Downloading mlflow_skinny-3.5.1-py3-none-any.whl.metadata (31 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8403678Z #10 1.924 Collecting mlflow-tracing==3.5.1 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8404199Z #10 1.932   Downloading mlflow_tracing-3.5.1-py3-none-any.whl.metadata (19 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8404977Z #10 1.945 Collecting Flask-CORS<7 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8405389Z #10 1.952   Downloading flask_cors-6.0.5-py3-none-any.whl.metadata (5.4 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8405653Z #10 1.964 Collecting Flask<4 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8405904Z #10 1.972   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8406286Z #10 1.985 Collecting alembic!=1.10.0,<2 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8406564Z #10 1.992   Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:38.8407032Z #10 2.074 Collecting cryptography<47,>=43.0.0 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.0031727Z #10 2.081   Downloading cryptography-46.0.7-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (5.7 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.0032719Z #10 2.094 Collecting docker<8,>=4.0.0 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.0033338Z #10 2.101   Downloading docker-7.2.0-py3-none-any.whl.metadata (3.8 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.0034001Z #10 2.113 Collecting graphene<4 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.0034448Z #10 2.142   Downloading graphene-3.4.3-py2.py3-none-any.whl.metadata (6.9 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.0034882Z #10 2.154 Collecting gunicorn<24 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.0035296Z #10 2.160   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.0035717Z #10 2.237 Collecting matplotlib<4 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.2135142Z #10 2.247   Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.2136065Z #10 2.294 Collecting pyarrow<22,>=4.0.0 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.2136573Z #10 2.304   Downloading pyarrow-21.0.0-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.2137173Z #10 2.448 Collecting sqlalchemy<3,>=1.4.0 (from mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3168312Z #10 2.455   Downloading sqlalchemy-2.1.9-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3168898Z #10 2.471 Collecting joblib>=1.3.0 (from scikit-learn==1.8.0->-r requirements.txt (line 5))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3169320Z #10 2.479   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3169780Z #10 2.488 Collecting threadpoolctl>=3.2.0 (from scikit-learn==1.8.0->-r requirements.txt (line 5))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3170214Z #10 2.495   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3170662Z #10 2.506 Collecting python-dateutil>=2.8.2 (from pandas==2.3.3->-r requirements.txt (line 6))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3171098Z #10 2.513   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3171519Z #10 2.533 Collecting pytz>=2020.1 (from pandas==2.3.3->-r requirements.txt (line 6))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3171931Z #10 2.540   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.3172327Z #10 2.551 Collecting tzdata>=2022.7 (from pandas==2.3.3->-r requirements.txt (line 6))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4322813Z #10 2.558   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4323315Z #10 2.573 Collecting certifi (from httpx==0.28.1->-r requirements.txt (line 13))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4323752Z #10 2.582   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4324297Z #10 2.593 Collecting httpcore==1.* (from httpx==0.28.1->-r requirements.txt (line 13))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4324737Z #10 2.610   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4325248Z #10 2.623 Collecting cachetools<7,>=5.0.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4325867Z #10 2.630   Downloading cachetools-6.2.6-py3-none-any.whl.metadata (5.6 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4326178Z #10 2.642 Collecting cloudpickle<4 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4326829Z #10 2.649   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.4327324Z #10 2.667 Collecting databricks-sdk<1,>=0.20.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5384261Z #10 2.674   Downloading databricks_sdk-0.171.0-py3-none-any.whl.metadata (44 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5384861Z #10 2.690 Collecting gitpython<4,>=3.1.9 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5385331Z #10 2.697   Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5385664Z #10 2.712 Collecting importlib_metadata!=4.7.0,<9,>=3.7.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5386181Z #10 2.719   Downloading importlib_metadata-8.9.0-py3-none-any.whl.metadata (4.5 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5386523Z #10 2.733 Collecting opentelemetry-api<3,>=1.9.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5387166Z #10 2.740   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5387567Z #10 2.752 Collecting opentelemetry-proto<3,>=1.9.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5387977Z #10 2.759   Downloading opentelemetry_proto-1.45.2-py3-none-any.whl.metadata (2.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.5388314Z #10 2.773 Collecting opentelemetry-sdk<3,>=1.9.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.6414027Z #10 2.779   Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl.metadata (1.6 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.6414910Z #10 2.790 Collecting packaging<26 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.6415734Z #10 2.797   Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.6416398Z #10 2.866 Collecting protobuf<7,>=3.12.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.6416971Z #10 2.876   Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7431628Z #10 2.887 Collecting python-dotenv<2,>=0.19.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7432435Z #10 2.894   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7433163Z #10 2.915 Collecting pyyaml<7,>=5.1 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7433770Z #10 2.923   Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7434187Z #10 2.936 Collecting requests<3,>=2.17.3 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7434576Z #10 2.943   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7434899Z #10 2.953 Collecting sqlparse<1,>=0.4.0 (from mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7435276Z #10 2.959   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.7435558Z #10 2.978 Collecting Mako (from alembic!=1.10.0,<2->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.8539793Z #10 2.984   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.8540309Z #10 3.034 Collecting cffi>=2.0.0 (from cryptography<47,>=43.0.0->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.8540826Z #10 3.041   Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.8541300Z #10 3.064 Collecting google-auth~=2.0 (from databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.8541850Z #10 3.070   Downloading google_auth-2.63.1-py3-none-any.whl.metadata (6.0 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.8542330Z #10 3.088 Collecting urllib3<3,>=1.26 (from databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.9729998Z #10 3.095   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.9730752Z #10 3.107 Collecting blinker>=1.9.0 (from Flask<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.9731275Z #10 3.116   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.9731565Z #10 3.127 Collecting itsdangerous>=2.2.0 (from Flask<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.9731869Z #10 3.134   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.9732156Z #10 3.144 Collecting jinja2>=3.1.2 (from Flask<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.9732601Z #10 3.151   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:39.9732878Z #10 3.207 Collecting markupsafe>=2.1.1 (from Flask<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0737169Z #10 3.214   Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0737748Z #10 3.226 Collecting werkzeug>=3.1.0 (from Flask<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0738200Z #10 3.234   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0738777Z #10 3.246 Collecting gitdb<5,>=4.0.1 (from gitpython<4,>=3.1.9->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0739217Z #10 3.253   Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0739780Z #10 3.263 Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython<4,>=3.1.9->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0740232Z #10 3.271   Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0740808Z #10 3.283 Collecting pyasn1-modules>=0.2.1 (from google-auth~=2.0->databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0741312Z #10 3.290   Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.0741746Z #10 3.308 Collecting graphql-core<3.3,>=3.1 (from graphene<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1895987Z #10 3.316   Downloading graphql_core-3.2.14-py3-none-any.whl.metadata (11 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1897012Z #10 3.326 Collecting graphql-relay<3.3,>=3.1 (from graphene<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1897370Z #10 3.332   Downloading graphql_relay-3.2.0-py3-none-any.whl.metadata (12 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1897799Z #10 3.334 Collecting python-dateutil>=2.8.2 (from pandas==2.3.3->-r requirements.txt (line 6))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1898152Z #10 3.342   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1898616Z #10 3.358 Collecting zipp>=3.20 (from importlib_metadata!=4.7.0,<9,>=3.7.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1898958Z #10 3.365   Downloading zipp-4.1.2-py3-none-any.whl.metadata (3.6 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1899315Z #10 3.397 Collecting contourpy>=1.0.1 (from matplotlib<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1899681Z #10 3.406   Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.1900119Z #10 3.424 Collecting cycler>=0.10 (from matplotlib<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.3519899Z #10 3.430   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.3520369Z #10 3.496 Collecting fonttools>=4.28.2 (from matplotlib<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.3521024Z #10 3.510   Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.3521418Z #10 3.586 Collecting kiwisolver>=1.3.1 (from matplotlib<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.4830516Z #10 3.597   Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.4831194Z #10 3.717 Collecting pillow>=9 (from matplotlib<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.6173398Z #10 3.724   Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.6174181Z #10 3.739 Collecting pyparsing>=3 (from matplotlib<4->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.6174709Z #10 3.746   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.6175484Z #10 3.763 Collecting opentelemetry-semantic-conventions==0.66b2 (from opentelemetry-sdk<3,>=1.9.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.6175954Z #10 3.769   Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl.metadata (2.4 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.6176374Z #10 3.784 Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas==2.3.3->-r requirements.txt (line 6))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.6176845Z #10 3.790   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.6177203Z #10 3.851 Collecting charset_normalizer<4,>=2 (from requests<3,>=2.17.3->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7211317Z #10 3.858   Downloading charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7212139Z #10 3.875 Collecting pycparser (from cffi>=2.0.0->cryptography<47,>=43.0.0->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7212674Z #10 3.882   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7213203Z #10 3.900 Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth~=2.0->databricks-sdk<1,>=0.20.0->mlflow-skinny==3.5.1->mlflow==3.5.1->-r requirements.txt (line 4))
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7213710Z #10 3.907   Downloading pyasn1-0.6.5-py3-none-any.whl.metadata (8.4 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7214049Z #10 3.922 Downloading fastapi-0.115.12-py3-none-any.whl (95 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7214375Z #10 3.928 Downloading pydantic-2.11.7-py3-none-any.whl (444 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7214686Z #10 3.941 Downloading starlette-0.46.2-py3-none-any.whl (72 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7214995Z #10 3.948 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.7215302Z #10 3.955 Downloading uvicorn-0.34.3-py3-none-any.whl (62 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.8237308Z #10 3.965 Downloading mlflow-3.5.1-py3-none-any.whl (8.8 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.8239498Z #10 4.005    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.8/8.8 MB 220.8 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:40.8240004Z #10 4.014 Downloading scikit_learn-1.8.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (8.9 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.0155481Z #10 4.058    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.9/8.9 MB 202.8 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.0156976Z #10 4.068 Downloading pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.3 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.0157807Z #10 4.130    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.3/12.3 MB 199.2 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.0158142Z #10 4.137 Downloading numpy-2.4.6-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.1731811Z #10 4.250    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 152.8 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.1732152Z #10 4.257 Downloading scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.2 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3413767Z #10 4.474    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.2/35.2 MB 163.4 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3414646Z #10 4.481 Downloading psycopg2_binary-2.9.12-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3415367Z #10 4.515    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 125.2 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3415823Z #10 4.522 Downloading prometheus_client-0.22.1-py3-none-any.whl (58 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3416222Z #10 4.529 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3416588Z #10 4.536 Downloading mlflow_skinny-3.5.1-py3-none-any.whl (2.3 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3417209Z #10 4.552    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 138.5 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3417598Z #10 4.560 Downloading mlflow_tracing-3.5.1-py3-none-any.whl (1.3 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3418057Z #10 4.566    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 296.2 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.3418579Z #10 4.576 Downloading pydantic_core-2.33.2-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4466837Z #10 4.581    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 399.1 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4468150Z #10 4.589 Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4468391Z #10 4.595 Downloading cachetools-6.2.6-py3-none-any.whl (11 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4468610Z #10 4.602 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4468831Z #10 4.609 Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4469095Z #10 4.615 Downloading cryptography-46.0.7-cp311-abi3-manylinux_2_34_x86_64.whl (4.5 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4469429Z #10 4.648    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 136.5 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4469662Z #10 4.655 Downloading databricks_sdk-0.171.0-py3-none-any.whl (1.3 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4469942Z #10 4.668    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 132.6 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4470159Z #10 4.674 Downloading docker-7.2.0-py3-none-any.whl (148 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.4470403Z #10 4.681 Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5856249Z #10 4.688 Downloading flask_cors-6.0.5-py3-none-any.whl (16 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5858139Z #10 4.694 Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5858491Z #10 4.701 Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5858817Z #10 4.707 Downloading google_auth-2.63.1-py3-none-any.whl (271 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5859153Z #10 4.714 Downloading graphene-3.4.3-py2.py3-none-any.whl (114 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5859480Z #10 4.720 Downloading graphql_core-3.2.14-py3-none-any.whl (279 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5859805Z #10 4.730 Downloading graphql_relay-3.2.0-py3-none-any.whl (16 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5860122Z #10 4.736 Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5860434Z #10 4.743 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5860764Z #10 4.750 Downloading importlib_metadata-8.9.0-py3-none-any.whl (27 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.5861194Z #10 4.757 Downloading matplotlib-3.11.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.7912559Z #10 4.820    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 163.9 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.7912853Z #10 4.826 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.7913111Z #10 4.838 Downloading opentelemetry_proto-1.45.2-py3-none-any.whl (72 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.7913369Z #10 4.844 Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl (141 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.7913649Z #10 4.851 Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl (206 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.7913926Z #10 4.858 Downloading packaging-25.0-py3-none-any.whl (66 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.7914175Z #10 4.865 Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.7914464Z #10 4.875 Downloading pyarrow-21.0.0-cp313-cp313-manylinux_2_28_x86_64.whl (42.8 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9493713Z #10 5.083    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.8/42.8 MB 206.6 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9494228Z #10 5.090 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9494686Z #10 5.097 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9495278Z #10 5.104 Downloading pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (838 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9495963Z #10 5.106    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 838.5/838.5 kB 1.5 GB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9496345Z #10 5.112 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9497055Z #10 5.119 Downloading charset_normalizer-3.5.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (256 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9497382Z #10 5.127 Downloading idna-3.20-py3-none-any.whl (69 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9497581Z #10 5.133 Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9498099Z #10 5.139 Downloading sqlalchemy-2.1.9-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.7 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9498483Z #10 5.164    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 222.7 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9498704Z #10 5.171 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9498937Z #10 5.177 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:41.9499168Z #10 5.184 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0513247Z #10 5.190 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0513650Z #10 5.197 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0513982Z #10 5.204 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0514269Z #10 5.211 Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0514634Z #10 5.221 Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0514930Z #10 5.228 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0515213Z #10 5.234 Downloading fonttools-4.69.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0515624Z #10 5.279    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 154.7 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.0515847Z #10 5.286 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1579388Z #10 5.292 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1580043Z #10 5.299 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1580527Z #10 5.306 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1580851Z #10 5.314 Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1581340Z #10 5.335    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 65.7 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1581931Z #10 5.342 Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1582328Z #10 5.348 Downloading pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1582733Z #10 5.364    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 528.2 MB/s  0:00:00
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1582968Z #10 5.370 Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1583190Z #10 5.377 Downloading pyasn1-0.6.5-py3-none-any.whl (84 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1583454Z #10 5.384 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.1583695Z #10 5.392 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.3676896Z #10 5.403 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.3677301Z #10 5.410 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.3677855Z #10 5.417 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.3678108Z #10 5.424 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.3678331Z #10 5.431 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.3678538Z #10 5.438 Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.3678734Z #10 5.445 Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.3678934Z #10 5.451 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:42.5972612Z #10 5.831 Installing collected packages: pytz, zipp, urllib3, tzdata, typing-extensions, threadpoolctl, sqlparse, smmap, six, pyyaml, python-dotenv, pyparsing, pycparser, pyasn1, pyarrow, psycopg2-binary, protobuf, prometheus-client, pillow, packaging, numpy, markupsafe, kiwisolver, itsdangerous, idna, h11, graphql-core, fonttools, cycler, cloudpickle, click, charset_normalizer, certifi, cachetools, blinker, annotated-types, werkzeug, uvicorn, typing-inspection, sqlalchemy, scipy, requests, python-dateutil, pydantic-core, pyasn1-modules, opentelemetry-proto, opentelemetry-api, Mako, joblib, jinja2, importlib_metadata, httpcore, gunicorn, graphql-relay, gitdb, contourpy, cffi, anyio, starlette, scikit-learn, pydantic, pandas, opentelemetry-semantic-conventions, matplotlib, httpx, graphene, gitpython, Flask, docker, cryptography, alembic, opentelemetry-sdk, google-auth, Flask-CORS, fastapi, databricks-sdk, mlflow-tracing, mlflow-skinny, mlflow
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:57.5572823Z #10 20.79 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:57.7131173Z #10 20.80 Successfully installed Flask-3.1.3 Flask-CORS-6.0.5 Mako-1.4.3 alembic-1.20.1 annotated-types-0.8.0 anyio-4.16.0 blinker-1.9.0 cachetools-6.2.6 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 contourpy-1.4.0 cryptography-46.0.7 cycler-0.12.1 databricks-sdk-0.171.0 docker-7.2.0 fastapi-0.115.12 fonttools-4.69.1 gitdb-4.0.12 gitpython-3.2.1 google-auth-2.63.1 graphene-3.4.3 graphql-core-3.2.14 graphql-relay-3.2.0 gunicorn-23.0.0 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.20 importlib_metadata-8.9.0 itsdangerous-2.2.0 jinja2-3.1.6 joblib-1.6.0 kiwisolver-1.5.1 markupsafe-3.0.4 matplotlib-3.11.2 mlflow-3.5.1 mlflow-skinny-3.5.1 mlflow-tracing-3.5.1 numpy-2.4.6 opentelemetry-api-1.45.2 opentelemetry-proto-1.45.2 opentelemetry-sdk-1.45.2 opentelemetry-semantic-conventions-0.66b2 packaging-25.0 pandas-2.3.3 pillow-13.0.0 prometheus-client-0.22.1 protobuf-6.33.6 psycopg2-binary-2.9.12 pyarrow-21.0.0 pyasn1-0.6.5 pyasn1-modules-0.4.2 pycparser-3.12 pydantic-2.11.7 pydantic-core-2.33.2 pyparsing-3.3.3 python-dateutil-2.9.0.post0 python-dotenv-1.2.4 pytz-2026.6 pyyaml-6.0.4 requests-2.34.2 scikit-learn-1.8.0 scipy-1.17.1 six-1.17.0 smmap-5.0.3 sqlalchemy-2.1.9 sqlparse-0.6.1 starlette-0.46.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.0 uvicorn-0.34.3 werkzeug-3.1.9 zipp-4.1.2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:57.7136985Z #10 20.80 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:57.7138509Z #10 20.80 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:57.7138744Z #10 20.80 [notice] A new release of pip is available: 26.2.2 -> 26.3
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:57.7139075Z #10 20.80 [notice] To update, run: pip install --upgrade pip
+build-fastapi	Build and publish FastAPI	2026-11-29T15:16:58.2915134Z #10 21.53 No broken requirements found.
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.5854454Z #10 DONE 25.8s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.7367165Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.7367680Z #11 [5/8] RUN groupadd --gid 10001 appuser     && useradd --uid 10001        --gid 10001        --create-home appuser
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.7747639Z #11 DONE 0.2s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.9405400Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.9406059Z #12 [6/8] COPY --chown=10001:10001 src /app/src
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.9406539Z #12 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.9407224Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.9407499Z #13 [7/8] COPY --chown=10001:10001 tests /app/tests
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.9407794Z #13 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.9407901Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:02.9408168Z #14 [8/8] RUN python -m unittest discover     -s /app/tests -p 'test_*.py' -v     && python -m compileall -q /app/src
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.3760005Z #14 1.422 test_capacity (test_concurrency.AdmissionTests.test_capacity) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.3760503Z #14 1.475 test_concurrent_limit (test_concurrency.AdmissionTests.test_concurrent_limit) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4908619Z #14 1.586 test_release_after_error (test_concurrency.AdmissionTests.test_release_after_error) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4909399Z #14 1.587 test_waiting_request (test_concurrency.AdmissionTests.test_waiting_request) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4910201Z #14 1.639 test_connection_released (test_database_pool.DatabasePoolTests.test_connection_released) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4910943Z #14 1.640 test_failed_rollback_discards_connection (test_database_pool.DatabasePoolTests.test_failed_rollback_discards_connection) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4911595Z #14 1.640 test_getconn_failure_releases_slot (test_database_pool.DatabasePoolTests.test_getconn_failure_releases_slot) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4912206Z #14 1.641 test_pool_timeout (test_database_pool.DatabasePoolTests.test_pool_timeout) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4912853Z #14 1.641 test_putconn_failure_releases_slot (test_database_pool.DatabasePoolTests.test_putconn_failure_releases_slot) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4913861Z #14 1.642 test_rollback_and_release (test_database_pool.DatabasePoolTests.test_rollback_and_release) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4914815Z #14 1.642 test_audit_failure_returns_503 (test_http_integration.HTTPIntegrationTests.test_audit_failure_returns_503) ... ERROR:src.app:Inference audit failed
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4915519Z #14 1.658 Traceback (most recent call last):
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4915800Z #14 1.658   File "/app/src/app.py", line 413, in execute_prediction
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4916045Z #14 1.658     inference_id = save_inference(
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4916367Z #14 1.658         input_data=data,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4916589Z #14 1.658     ...<5 lines>...
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4916965Z #14 1.658         mlflow_run_id=snapshot.run_id
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4917133Z #14 1.658     )
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4917347Z #14 1.658   File "/usr/local/lib/python3.13/unittest/mock.py", line 1169, in __call__
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4917618Z #14 1.658     return self._mock_call(*args, **kwargs)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4917793Z #14 1.658            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4918004Z #14 1.658   File "/usr/local/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4918321Z #14 1.658     return self._execute_mock_call(*args, **kwargs)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4918508Z #14 1.658            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4918747Z #14 1.658   File "/usr/local/lib/python3.13/unittest/mock.py", line 1234, in _execute_mock_call
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4919076Z #14 1.658     raise effect
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4919608Z #14 1.658 RuntimeError: DB unavailable
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4920018Z #14 1.660 INFO:httpx:HTTP Request: POST http://test/predict "HTTP/1.1 503 Service Unavailable"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4920369Z #14 1.660 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4920851Z #14 1.661 test_health (test_http_integration.HTTPIntegrationTests.test_health) ... INFO:httpx:HTTP Request: GET http://test/health "HTTP/1.1 200 OK"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4921373Z #14 1.663 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4921815Z #14 1.664 test_health_during_saturation (test_http_integration.HTTPIntegrationTests.test_health_during_saturation) ... INFO:httpx:HTTP Request: GET http://test/health "HTTP/1.1 200 OK"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4922308Z #14 1.666 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4922709Z #14 1.667 test_invalid_input_is_audited (test_http_integration.HTTPIntegrationTests.test_invalid_input_is_audited) ... INFO:httpx:HTTP Request: POST http://test/predict "HTTP/1.1 422 Unprocessable Entity"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4923202Z #14 1.672 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4924031Z #14 1.672 test_metrics_available (test_http_integration.HTTPIntegrationTests.test_metrics_available) ... INFO:httpx:HTTP Request: GET http://test/metrics "HTTP/1.1 200 OK"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4924633Z #14 1.676 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.4925127Z #14 1.676 test_overload_is_audited (test_http_integration.HTTPIntegrationTests.test_overload_is_audited) ... INFO:httpx:HTTP Request: POST http://test/predict "HTTP/1.1 429 Too Many Requests"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6850163Z #14 1.702 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6851038Z #14 1.702 test_readiness (test_http_integration.HTTPIntegrationTests.test_readiness) ... INFO:httpx:HTTP Request: GET http://test/ready "HTTP/1.1 200 OK"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6851672Z #14 1.706 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6852324Z #14 1.706 test_successful_prediction (test_http_integration.HTTPIntegrationTests.test_successful_prediction) ... INFO:httpx:HTTP Request: POST http://test/predict "HTTP/1.1 200 OK"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6852918Z #14 1.712 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6853448Z #14 1.712 test_alias_changes_during_download (test_model_manager.ModelManagerTests.test_alias_changes_during_download) ... INFO:src.model_manager:Downloading model version 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6854123Z #14 1.713 INFO:src.model_manager:MODEL_ACTIVATED: 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6854429Z #14 1.713 INFO:src.model_manager:Downloading model version 2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6854691Z #14 1.714 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6855135Z #14 1.714 test_dynamic_update (test_model_manager.ModelManagerTests.test_dynamic_update) ... INFO:src.model_manager:Downloading model version 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6855490Z #14 1.714 INFO:src.model_manager:MODEL_ACTIVATED: 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6855682Z #14 1.714 INFO:src.model_manager:Downloading model version 2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6855871Z #14 1.714 INFO:src.model_manager:MODEL_ACTIVATED: 2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6856052Z #14 1.714 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6856372Z #14 1.714 test_failed_reload_keeps_previous (test_model_manager.ModelManagerTests.test_failed_reload_keeps_previous) ... INFO:src.model_manager:Downloading model version 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6856899Z #14 1.715 INFO:src.model_manager:MODEL_ACTIVATED: 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6857090Z #14 1.715 INFO:src.model_manager:Downloading model version 2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6857327Z #14 1.715 ERROR:src.model_manager:Model refresh failed; previous model retained
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6857548Z #14 1.715 Traceback (most recent call last):
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6857742Z #14 1.715   File "/app/src/model_manager.py", line 126, in _refresh
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6857931Z #14 1.715     candidate = self.loader(uri)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6858147Z #14 1.715   File "/usr/local/lib/python3.13/unittest/mock.py", line 1169, in __call__
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6858377Z #14 1.715     return self._mock_call(*args, **kwargs)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6858548Z #14 1.715            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6858757Z #14 1.715   File "/usr/local/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6858991Z #14 1.715     return self._execute_mock_call(*args, **kwargs)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6859180Z #14 1.715            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6859789Z #14 1.715   File "/usr/local/lib/python3.13/unittest/mock.py", line 1234, in _execute_mock_call
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6860014Z #14 1.715     raise effect
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6860151Z #14 1.715 RuntimeError: Download failed
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6860298Z #14 1.715 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6860567Z #14 1.715 test_initial_load (test_model_manager.ModelManagerTests.test_initial_load) ... INFO:src.model_manager:Downloading model version 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6860885Z #14 1.716 INFO:src.model_manager:MODEL_ACTIVATED: 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6861037Z #14 1.716 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6861375Z #14 1.716 test_invalid_prediction_keeps_previous (test_model_manager.ModelManagerTests.test_invalid_prediction_keeps_previous) ... INFO:src.model_manager:Downloading model version 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6861760Z #14 1.716 INFO:src.model_manager:MODEL_ACTIVATED: 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6861950Z #14 1.716 INFO:src.model_manager:Downloading model version 2
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6862279Z #14 1.717 ERROR:src.model_manager:Model refresh failed; previous model retained
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6862495Z #14 1.717 Traceback (most recent call last):
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6862681Z #14 1.717   File "/app/src/model_manager.py", line 129, in _refresh
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6862868Z #14 1.717     self.validate_model(candidate)
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6863018Z #14 1.717     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6863207Z #14 1.717   File "/app/src/model_manager.py", line 247, in validate_model
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6863399Z #14 1.717     raise ValueError(
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6863545Z #14 1.717         "Non-finite model output"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6863688Z #14 1.717     )
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6863817Z #14 1.717 ValueError: Non-finite model output
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6863967Z #14 1.717 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6864178Z #14 1.717 test_no_model_available (test_model_manager.ModelManagerTests.test_no_model_available) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6864626Z #14 1.717 test_same_version_not_reloaded (test_model_manager.ModelManagerTests.test_same_version_not_reloaded) ... INFO:src.model_manager:Downloading model version 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6864985Z #14 1.717 INFO:src.model_manager:MODEL_ACTIVATED: 1
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6865143Z #14 1.717 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6865315Z #14 1.717 test_infinite_input (test_schemas.SchemaTests.test_infinite_input) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6865602Z #14 1.717 test_negative_bedrooms (test_schemas.SchemaTests.test_negative_bedrooms) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6865880Z #14 1.717 test_unknown_field (test_schemas.SchemaTests.test_unknown_field) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6866152Z #14 1.718 test_valid_property (test_schemas.SchemaTests.test_valid_property) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6866422Z #14 1.718 test_zero_house_size (test_schemas.SchemaTests.test_zero_house_size) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6866851Z #14 1.718 test_zip_normalization (test_schemas.SchemaTests.test_zip_normalization) ... ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6867341Z #14 1.718 test_pipeline_parallelism (test_serving_parallelism.ServingParallelismTests.test_pipeline_parallelism) ... INFO:src.model_manager:Inference parallelism configured: {'regressor__n_jobs': 1}
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6867753Z #14 1.718 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6868110Z #14 1.718 test_prediction_equivalence (test_serving_parallelism.ServingParallelismTests.test_prediction_equivalence) ... INFO:src.model_manager:Inference parallelism configured: {'n_jobs': 1}
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6868499Z #14 1.744 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6868866Z #14 1.744 test_random_forest_parallelism (test_serving_parallelism.ServingParallelismTests.test_random_forest_parallelism) ... INFO:src.model_manager:Inference parallelism configured: {'n_jobs': 1}
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6869258Z #14 1.744 ok
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6869363Z #14 1.744 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6869519Z #14 1.744 ----------------------------------------------------------------------
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6869715Z #14 1.744 Ran 34 tests in 0.323s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6869846Z #14 1.744 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.6869951Z #14 1.744 OK
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:04.8560403Z #14 DONE 2.1s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:05.0082447Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:05.0082913Z #15 exporting to image
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:05.0083273Z #15 exporting layers
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.0503492Z #15 exporting layers 16.2s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2959258Z #15 ...
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2959412Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2961415Z #16 [auth] ***/mlops-fastapi:pull,push token for registry-1.docker.io
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2961650Z #16 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2961721Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2961777Z #15 exporting to image
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2962029Z #15 exporting manifest sha256:4d6faed9b096007d25447a35c3a56ebfde69a6aab8cd1f9e140ee59ed5181676 done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2962387Z #15 exporting config sha256:2ec722dcaf0ae48c158c29419e287802c8d9391acfef82a97db9ecb889bd449c done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2962760Z #15 exporting attestation manifest sha256:05aa21086234d98f8e51f9e714a08380874f925992ad4a4de0593540c4d3c958 done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2963130Z #15 exporting manifest list sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690 done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2963624Z #15 pushing layers
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2963740Z #15 ...
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2963804Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2963870Z #17 exporting to GitHub Actions Cache
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2964031Z #17 preparing build cache for export done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2964191Z #17 sending cache export
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.2964408Z #17 writing layer sha256:2d021cf0b20e38cc68a45af182dc591e5769b52ad5a5973e6ecaa34570331628
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.3506710Z #17 writing layer sha256:2d021cf0b20e38cc68a45af182dc591e5769b52ad5a5973e6ecaa34570331628 0.2s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.5333191Z #17 writing layer sha256:601aeec69db891521b794c1109c3173870db8ec2e9cce6b4645572ca5cca3955 0.1s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.7164248Z #17 writing layer sha256:c9337a6e85f2ee5da1eb0460abf8d8a82631dd9e9d3d3efc110a71896ab45f6f 0.1s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:21.8882965Z #17 writing layer sha256:d1dbc42ca0ebfad4e431a019789518db3007dc7dd31b32b2711a9f8beeea0731
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:26.4959639Z #17 ...
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:26.4959976Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:26.4960108Z #15 exporting to image
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:26.4960338Z #15 pushing layers 5.4s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:26.4961173Z #15 pushing manifest for docker.io/***/mlops-fastapi:8fb2a287bb3862cd39d68fc615e73ef8ae890ef9@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:28.6459127Z #15 pushing manifest for docker.io/***/mlops-fastapi:8fb2a287bb3862cd39d68fc615e73ef8ae890ef9@sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690 2.1s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:28.6459575Z #15 DONE 23.8s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:28.6459649Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:28.6459717Z #17 exporting to GitHub Actions Cache
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:31.8117127Z #17 writing layer sha256:d1dbc42ca0ebfad4e431a019789518db3007dc7dd31b32b2711a9f8beeea0731 10.1s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:31.9834602Z #17 writing layer sha256:de959ea9771c3ae89d7dee1fc227ce060cd37b7fcc9345a5f6ffe714eff3bcd4 0.1s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.1359235Z #17 writing layer sha256:ec6464a7b0807a1e30970ea6401fec236becca7cf3d4b508ea743416608444e2 0.1s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3115867Z #17 sending cache export 11.2s done
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3116188Z #17 DONE 11.2s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3306540Z 
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3306914Z #18 resolving provenance for metadata file
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3307196Z #18 DONE 0.0s
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3380519Z ##[group]ImageID
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3380827Z sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3381417Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3381733Z ##[group]Digest
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3382014Z sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3397677Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3417357Z ##[group]Metadata
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3417566Z {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3417743Z   "buildx.build.provenance": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3417982Z     "builder": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3418356Z       "id": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46277447242/attempts/1"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3418805Z     },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3419050Z     "buildType": "https://mobyproject.org/buildkit@v1",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3419582Z     "materials": [
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3419783Z       {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3420056Z         "uri": "pkg:docker/python@3.13-slim?platform=linux%2Famd64",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3420359Z         "digest": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3420677Z           "sha256": "168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3421036Z         }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3421240Z       }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3421395Z     ],
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3421586Z     "invocation": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3421791Z       "configSource": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3421998Z         "entryPoint": "Dockerfile"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3422231Z       },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3422425Z       "parameters": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3422626Z         "frontend": "dockerfile.v0",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3422867Z         "args": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3423136Z           "build-arg:GIT_SHA": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3423640Z         },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3423810Z         "locals": [
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3424000Z           {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3424197Z             "name": "context"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3424395Z           },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3424618Z           {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3424810Z             "name": "dockerfile"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3425009Z           }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3425185Z         ],
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3425348Z         "root": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3425550Z           "configSource": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3425782Z             "path": "Dockerfile"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3425981Z           },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3426165Z           "request": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3426364Z             "args": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3426792Z               "build-arg:GIT_SHA": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3427137Z               "vcs:localdir:context": "Proyecto_3/fastapi",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3427455Z               "vcs:localdir:dockerfile": "Proyecto_3/fastapi",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3427782Z               "vcs:revision": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3428151Z               "vcs:source": "https://github.com/Bastter001/MLOPS_PUJ-Talleres"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3428462Z             }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3428620Z           }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3428798Z         },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3428984Z         "compatibilityVersion": 30
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3429126Z       },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3429247Z       "environment": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3429381Z         "dockerfileVersion": "1.29.0",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3429529Z         "github_actor": "Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3429696Z         "github_actor_id": "163361931",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3429867Z         "github_event_name": "push",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3430015Z         "github_event_payload": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3430196Z           "after": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3430382Z           "base_ref": null,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3430561Z           "before": "1ab6d8d7b51286fb0f3ad49bfcf15bfdeda2523d",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3430757Z           "commits": [
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3430875Z             {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3431000Z               "author": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3431149Z                 "email": "daniel.arguellor@outlook.com",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3431659Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3431879Z                 "username": "Bastter001"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3432035Z               },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3432168Z               "committer": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3432331Z                 "email": "daniel.arguellor@outlook.com",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3432603Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3432809Z                 "username": "Bastter001"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3432977Z               },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3433111Z               "distinct": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3433304Z               "id": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3433571Z               "message": "Corrige dependencia HTTPX para pruebas de integracion FastAPI",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3433958Z               "timestamp": "2026-11-29T10:17:23-05:00",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3434148Z               "tree_id": "51ed84d436ee90459be4dd89e15f59586cc0dafc",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3434450Z               "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/8fb2a287bb3862cd39d68fc615e73ef8ae890ef9"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3434711Z             }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3434818Z           ],
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3435035Z           "compare": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/compare/1ab6d8d7b512...8fb2a287bb38",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3435288Z           "created": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3435419Z           "deleted": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3435550Z           "forced": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3435691Z           "head_commit": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3435820Z             "author": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3435967Z               "email": "daniel.arguellor@outlook.com",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3436293Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3436489Z               "username": "Bastter001"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3436760Z             },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3436953Z             "committer": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3437098Z               "email": "daniel.arguellor@outlook.com",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3437322Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3437520Z               "username": "Bastter001"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3437732Z             },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3437932Z             "distinct": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3438191Z             "id": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3438501Z             "message": "Corrige dependencia HTTPX para pruebas de integracion FastAPI",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3438870Z             "timestamp": "2026-11-29T10:17:23-05:00",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3439202Z             "tree_id": "51ed84d436ee90459be4dd89e15f59586cc0dafc",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3439701Z             "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/8fb2a287bb3862cd39d68fc615e73ef8ae890ef9"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3440126Z           },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3440292Z           "pusher": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3440542Z             "email": "163361931+Bastter001@users.noreply.github.com",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3440825Z             "name": "Bastter001"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3441026Z           },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3441201Z           "ref": "refs/heads/main",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3441420Z           "repository": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3441631Z             "allow_forking": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3442014Z             "archive_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/{archive_format}{/ref}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3442418Z             "archived": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3442783Z             "assignees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/assignees{/user}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3443319Z             "blobs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/blobs{/sha}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3443859Z             "branches_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/branches{/branch}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3444329Z             "clone_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3444865Z             "collaborators_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/collaborators{/collaborator}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3445468Z             "comments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/comments{/number}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3445994Z             "commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/commits{/sha}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3446539Z             "compare_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/compare/{base}...{head}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3447271Z             "contents_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contents/{+path}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3447892Z             "contributors_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contributors",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3448420Z             "created_at": 1787151375,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3448646Z             "default_branch": "main",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3449006Z             "deployments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/deployments",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3449745Z             "description": "Repositorio creado para  el desarrollo y ejecución de las soluciones de talleres de la asignatura MLOPS",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3450211Z             "disabled": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3450558Z             "downloads_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/downloads",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3451035Z             "events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/events",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3451386Z             "fork": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3451588Z             "forks": 0,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3451777Z             "forks_count": 0,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3452201Z             "forks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/forks",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3452598Z             "full_name": "Bastter001/MLOPS_PUJ-Talleres",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3453040Z             "git_commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/commits{/sha}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3453595Z             "git_refs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/refs{/sha}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3454125Z             "git_tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/tags{/sha}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3454565Z             "git_url": "git://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3454876Z             "has_discussions": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3455106Z             "has_downloads": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3455325Z             "has_issues": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3455529Z             "has_pages": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3455741Z             "has_projects": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3455978Z             "has_pull_requests": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3456202Z             "has_wiki": true,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3456407Z             "homepage": null,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3456852Z             "hooks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/hooks",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3457269Z             "html_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3457568Z             "id": 1339706369,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3457773Z             "is_template": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3458195Z             "issue_comment_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/comments{/number}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3458713Z             "issue_events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/events{/number}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3459059Z             "issues_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues{/number}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3459373Z             "keys_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/keys{/key_id}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3459693Z             "labels_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/labels{/name}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3459931Z             "language": "Python",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3460151Z             "languages_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/languages",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3460380Z             "license": null,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3460514Z             "master_branch": "main",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3460732Z             "merges_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/merges",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3461053Z             "milestones_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/milestones{/number}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3461301Z             "mirror_url": null,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3461444Z             "name": "MLOPS_PUJ-Talleres",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3461607Z             "node_id": "R_kgDOT9pMAQ",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3461900Z             "notifications_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/notifications{?since,all,participating}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3462296Z             "open_issues": 0,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3462438Z             "open_issues_count": 0,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3462575Z             "owner": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3462771Z               "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3463016Z               "email": "163361931+Bastter001@users.noreply.github.com",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3463261Z               "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3463518Z               "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3463793Z               "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3464069Z               "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3464350Z               "gravatar_id": "",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3464519Z               "html_url": "https://github.com/Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3464689Z               "id": 163361931,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3464828Z               "login": "Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3464972Z               "name": "Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3465117Z               "node_id": "U_kgDOCby0iw",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3465321Z               "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3465595Z               "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3465857Z               "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3466049Z               "site_admin": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3466258Z               "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3466539Z               "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3466925Z               "type": "User",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3467091Z               "url": "https://api.github.com/users/Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3467277Z               "user_view_type": "public"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3467419Z             },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3467537Z             "private": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3467684Z             "pull_request_creation_policy": "all",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3467929Z             "pulls_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/pulls{/number}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3468165Z             "pushed_at": 1795965367,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3468394Z             "releases_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/releases{/id}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3468626Z             "size": 199930,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3468797Z             "ssh_url": "git@github.com:Bastter001/MLOPS_PUJ-Talleres.git",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3468988Z             "stargazers": 0,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3469126Z             "stargazers_count": 0,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3469356Z             "stargazers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/stargazers",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3469681Z             "statuses_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/statuses/{sha}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3470008Z             "subscribers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscribers",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3470342Z             "subscription_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscription",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3470622Z             "svn_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3470874Z             "tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/tags",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3471163Z             "teams_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/teams",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3471401Z             "topics": [],
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3471618Z             "trees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/trees{/sha}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3471955Z             "updated_at": "2026-11-11T01:27:39Z",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3472165Z             "url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3472368Z             "visibility": "public",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3472511Z             "watchers": 0,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3472643Z             "watchers_count": 0,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3472798Z             "web_commit_signoff_required": false
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3472949Z           },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3473060Z           "sender": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3473241Z             "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3473508Z             "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3473770Z             "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3474040Z             "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3474396Z             "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3474600Z             "gravatar_id": "",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3474762Z             "html_url": "https://github.com/Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3474926Z             "id": 163361931,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3475062Z             "login": "Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3475205Z             "node_id": "U_kgDOCby0iw",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3475403Z             "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3475674Z             "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3475932Z             "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3476121Z             "site_admin": false,
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3476329Z             "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3476777Z             "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3476999Z             "type": "User",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3477155Z             "url": "https://api.github.com/users/Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3477334Z             "user_view_type": "public"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3477471Z           }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3477579Z         },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3477698Z         "github_job": "build-fastapi",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3477849Z         "github_ref": "refs/heads/main",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3478002Z         "github_ref_name": "main",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3478149Z         "github_ref_protected": "false",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3478298Z         "github_ref_type": "branch",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3478470Z         "github_repository": "Bastter001/MLOPS_PUJ-Talleres",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3478654Z         "github_repository_id": "1339706369",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3478821Z         "github_repository_owner": "Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3479011Z         "github_repository_owner_id": "163361931",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3479177Z         "github_run_attempt": "1",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3479323Z         "github_run_id": "46277447242",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3479471Z         "github_run_number": "3",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3479612Z         "github_runner_arch": "X64",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3479777Z         "github_runner_environment": "github-hosted",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3479949Z         "github_runner_image_os": "ubuntu26",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3480121Z         "github_runner_image_version": "20261122.9.1",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3480301Z         "github_runner_name": "GitHub Actions 1000000016",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3480472Z         "github_runner_os": "Linux",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3480672Z         "github_runner_tracking_id": "github_a0355e0e-5f02-49bf-9f1f-fe07611d3e74",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3480891Z         "github_server_url": "https://github.com",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3481067Z         "github_triggering_actor": "Bastter001",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3481246Z         "github_workflow": "Proyecto 3 - Build FastAPI",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3481633Z         "github_workflow_ref": "Bastter001/MLOPS_PUJ-Talleres/.github/workflows/proyecto3-fastapi.yml@refs/heads/main",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3481949Z         "github_workflow_sha": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3482150Z         "platform": "linux/amd64"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3482286Z       }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3482387Z     }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3482488Z   },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3482782Z   "buildx.build.ref": "builder-a798e313-27e2-461d-a04f-21a81c754d88/builder-a798e313-27e2-461d-a04f-21a81c754d880/f9rqnc7elrytkg8awc6vjhkrl",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3483122Z   "containerimage.descriptor": {
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3483303Z     "mediaType": "application/vnd.oci.image.index.v1+json",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3483561Z     "digest": "sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3483786Z     "size": 856
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3483897Z   },
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3484111Z   "containerimage.digest": "sha256:cc59e77778bd30f4804337c379e70b8263dffae2545ee03c5350f2bfd0d13690",
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3484663Z   "image.name": "***/mlops-fastapi:8fb2a287bb3862cd39d68fc615e73ef8ae890ef9"
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3484864Z }
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3485079Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3485280Z ##[group]Reference
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3485544Z builder-a798e313-27e2-461d-a04f-21a81c754d88/builder-a798e313-27e2-461d-a04f-21a81c754d880/f9rqnc7elrytkg8awc6vjhkrl
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3485907Z ##[endgroup]
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3486107Z ##[group]Check build summary support
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3486337Z Build summary supported!
+build-fastapi	Build and publish FastAPI	2026-11-29T15:17:32.3486564Z ##[endgroup]
+build-fastapi	Post Build and publish FastAPI	﻿2026-11-29T15:17:32.3569908Z Post job cleanup.
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.4933011Z ##[group]Generating build summary
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.4935379Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-hpwlIr/export
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.4942608Z (node:3169) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.4964366Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.6461322Z [command]/usr/bin/docker buildx history export --builder builder-a798e313-27e2-461d-a04f-21a81c754d88 --output /home/runner/work/_temp/docker-actions-toolkit-hpwlIr/export/Bastter001~MLOPS_PUJ-Talleres~F9RQNC.dockerbuild f9rqnc7elrytkg8awc6vjhkrl --finalize
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.7577820Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-hpwlIr/export/Bastter001~MLOPS_PUJ-Talleres~F9RQNC.dockerbuild (60.97 KB)
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.7590466Z Uploading Bastter001~MLOPS_PUJ-Talleres~F9RQNC.dockerbuild to blob storage
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.9683456Z Beginning upload of artifact content to blob storage
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.9733783Z (node:3169) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:32.9738169Z Uploaded bytes 62434
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.0498163Z Finished uploading artifact content to blob storage!
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.0501082Z SHA256 hash of uploaded artifact is 4992b68f09bf9713b557d5d9125d5d4231b757b717a4efe823e3ca609111153f
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.0502180Z Finalizing artifact upload
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3702966Z Artifact successfully finalized (15316222692)
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3703956Z Artifact download URL: https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46277447242/artifacts/15316222692
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3718750Z Writing summary
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3725904Z ##[endgroup]
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3726376Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-xBJCyb
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3729636Z ##[endgroup]
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3729959Z ##[group]Post cache
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3730866Z State not set
+build-fastapi	Post Build and publish FastAPI	2026-11-29T15:17:33.3731202Z ##[endgroup]
+build-fastapi	Post Login to DockerHub	﻿2026-11-29T15:17:33.3858118Z Post job cleanup.
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5604080Z ##[group]Logout from docker.io
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5641918Z (node:3317) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5642440Z [command]/usr/bin/docker logout docker.io
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5643088Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5739698Z Removing login credentials for docker.io
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5762148Z ##[endgroup]
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5762780Z ##[group]Post cache
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5763130Z State not set
+build-fastapi	Post Login to DockerHub	2026-11-29T15:17:33.5763499Z ##[endgroup]
+build-fastapi	Post Set up Docker Buildx	﻿2026-11-29T15:17:33.5952308Z Post job cleanup.
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:33.7426920Z ##[group]Removing builder
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:33.7430260Z (node:3337) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:33.7430805Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:33.8281592Z [command]/usr/bin/docker buildx rm builder-a798e313-27e2-461d-a04f-21a81c754d88
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:36.7198861Z builder-a798e313-27e2-461d-a04f-21a81c754d88 removed
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:36.7239605Z ##[endgroup]
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:36.7240001Z ##[group]Cleaning up certificates
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:36.7241124Z ##[endgroup]
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:36.7241515Z ##[group]Post cache
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:36.7242774Z State not set
+build-fastapi	Post Set up Docker Buildx	2026-11-29T15:17:36.7243047Z ##[endgroup]
+build-fastapi	Post Checkout repository	﻿2026-11-29T15:17:36.7395269Z Post job cleanup.
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.7919155Z [command]/usr/bin/git version
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.7952938Z git version 2.56.1
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.7978468Z Temporarily overriding HOME='/home/runner/work/_temp/674a1a4b-d73d-493d-afdb-25cd04dfe074' before making global git config changes
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.7979178Z Adding repository directory to the temporary git global config as a safe directory
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.7981805Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.8013367Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.8040669Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.8296497Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.8317172Z http.https://github.com/.extraheader
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.8335016Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.8374034Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.8616403Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-fastapi	Post Checkout repository	2026-11-29T15:17:36.8642808Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-fastapi	Complete job	﻿2026-11-29T15:17:36.8954801Z Cleaning up orphan processes
+build-fastapi	Complete job	2026-11-29T15:17:36.9204027Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, docker/build-push-action@v6, docker/login-action@v3, docker/setup-buildx-action@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

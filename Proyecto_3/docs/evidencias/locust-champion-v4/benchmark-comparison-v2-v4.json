@@ -1,0 +1,61 @@
+{
+  "users": 10,
+  "duration": "3m",
+  "source_group": 8,
+  "controlled_experiment": false,
+  "historical_values_rounded": true,
+  "comparison": [
+    {
+      "metric": "requests",
+      "champion_v2": 779,
+      "champion_v4": 735,
+      "absolute_difference": -44,
+      "variation_percent": -5.6483
+    },
+    {
+      "metric": "successful_requests",
+      "champion_v2": 779,
+      "champion_v4": 735,
+      "absolute_difference": -44,
+      "variation_percent": -5.6483
+    },
+    {
+      "metric": "success_rate_percent",
+      "champion_v2": 100,
+      "champion_v4": 100.0,
+      "absolute_difference": 0.0,
+      "variation_percent": 0.0
+    },
+    {
+      "metric": "average_latency_ms",
+      "champion_v2": 262,
+      "champion_v4": 399.669359566099,
+      "absolute_difference": 137.6694,
+      "variation_percent": 52.5456
+    },
+    {
+      "metric": "p95_ms",
+      "champion_v2": 640,
+      "champion_v4": 910.0,
+      "absolute_difference": 270.0,
+      "variation_percent": 42.1875
+    },
+    {
+      "metric": "p99_ms",
+      "champion_v2": 970,
+      "champion_v4": 1100.0,
+      "absolute_difference": 130.0,
+      "variation_percent": 13.4021
+    },
+    {
+      "metric": "requests_per_second",
+      "champion_v2": 4.37,
+      "champion_v4": 4.118007990738728,
+      "absolute_difference": -0.252,
+      "variation_percent": -5.7664
+    }
+  ],
+  "performance_accepted": true,
+  "stability_accepted": true,
+  "accepted": true
+}

@@ -1,0 +1,29 @@
+IMAGE_IDENTITY: SUCCESS
+INFO:src.model_manager:Downloading model version 2
+INFO:src.model_manager:Inference parallelism configured: {'preprocessing__n_jobs': 1, 'model__n_jobs': 1}
+INFO:src.model_manager:MODEL_ACTIVATED: 2
+CHAMPION_V2_LOAD: SUCCESS
+INFO:src.model_manager:Inference parallelism configured: {'preprocessing__n_jobs': 1, 'model__n_jobs': 1}
+ORIGINAL_PREDICTION: 266277.5400425054
+OPTIMIZED_PREDICTION: 266277.5400425054
+PREDICTION_EQUIVALENCE: SUCCESS
+DATABASE_CONCURRENT_CHECKS: 30
+DATABASE_POOL: SUCCESS
+HEALTH: SUCCESS
+INFO:httpx:HTTP Request: GET http://validation/health "HTTP/1.1 200 OK"
+READINESS: SUCCESS
+MODEL_INFO: SUCCESS
+INFO:httpx:HTTP Request: GET http://validation/ready "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://validation/model-info "HTTP/1.1 200 OK"
+PREDICTION_RESULT: {'inference_id': '6d2468f3-29fd-4037-a82e-f1e77a81c319', 'prediction': 266277.5400425054, 'model_name': 'proyecto3-real-estate-price', 'model_version': '2', 'mlflow_run_id': 'd97353de7b0345b9a3c1a5dc43344afa', 'latency_ms': 140.518, 'status': 'SUCCESS'}
+HTTP_PREDICTION: SUCCESS
+INFO:httpx:HTTP Request: POST http://validation/predict "HTTP/1.1 200 OK"
+HTTP_VALIDATION_ERROR: SUCCESS
+HEALTH_DURING_OVERLOAD: SUCCESS
+INFO:httpx:HTTP Request: POST http://validation/predict "HTTP/1.1 422 Unprocessable Entity"
+INFO:httpx:HTTP Request: GET http://validation/health "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://validation/predict "HTTP/1.1 429 Too Many Requests"
+HTTP_CONTROLLED_OVERLOAD: SUCCESS
+INFO:httpx:HTTP Request: GET http://validation/metrics "HTTP/1.1 200 OK"
+METRICS: SUCCESS
+FASTAPI_V2_VALIDATION: SUCCESS

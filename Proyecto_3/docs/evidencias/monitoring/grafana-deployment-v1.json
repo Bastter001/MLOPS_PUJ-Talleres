@@ -1,0 +1,18 @@
+{
+  "name": "grafana",
+  "image": "bastter/mlops-grafana@sha256:67dc97055e7a8fc60b616354a445782047400fdef6881a3014f94202f41218da",
+  "resources": {
+    "limits": {
+      "cpu": "500m",
+      "ephemeral-storage": "1Gi",
+      "memory": "512Mi"
+    },
+    "requests": {
+      "cpu": "100m",
+      "ephemeral-storage": "128Mi",
+      "memory": "128Mi"
+    }
+  },
+  "replicas": 1,
+  "ready_replicas": 1
+}

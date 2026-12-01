@@ -1,0 +1,806 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  labels:
+    environment: validation
+    group: "8"
+    project: proyecto3
+  name: mlops-validation
+---
+apiVersion: v1
+data:
+  check_isolation.py: |
+    import socket
+    import json
+    import time
+
+    import requests
+    from src.database import get_connection
+
+
+    def reachable(host, port, timeout=3):
+        try:
+            with socket.create_connection(
+                (host, port), timeout=timeout
+            ):
+                return True
+        except OSError:
+            return False
+
+
+    checks = {}
+
+    for attempt in range(60):
+        try:
+            with get_connection() as conn:
+                with conn.cursor() as cur:
+                    cur.execute("""
+                        SELECT current_database(),
+                               current_user
+                    """)
+                    database, user = cur.fetchone()
+
+            response = requests.get(
+                "http://validation-mlflow:5000/health",
+                timeout=5
+            )
+
+            response.raise_for_status()
+            break
+
+        except Exception:
+            time.sleep(5)
+
+    else:
+        raise RuntimeError(
+            "Validation services unavailable"
+        )
+
+    checks["validation_database"] = (
+        database == "proyecto3_validation"
+    )
+
+    checks["validation_user"] = (
+        user == "proyecto3_training"
+    )
+
+    checks["validation_mlflow"] = (
+        response.status_code == 200
+    )
+
+    targets = {
+        "production_postgres": (
+            "postgres.mlops.svc.cluster.local", 5432
+        ),
+        "production_mlflow": (
+            "mlflow.mlops.svc.cluster.local", 5000
+        ),
+        "production_data_api": (
+            "data-api.mlops.svc.cluster.local", 80
+        ),
+        "production_fastapi": (
+            "inference-api.mlops.svc.cluster.local", 8000
+        ),
+        "production_minio": (
+            "minio.mlops.svc.cluster.local", 9000
+        )
+    }
+
+    for name, (host, port) in targets.items():
+
+        addresses = socket.getaddrinfo(
+            host, port,
+            type=socket.SOCK_STREAM
+        )
+
+        checks[name + "_dns_resolved"] = bool(addresses)
+
+        checks[name + "_blocked"] = (
+            not reachable(host, port)
+        )
+
+        for address in addresses:
+            ip = address[4][0]
+
+            checks[name + "_ip_" + ip + "_blocked"] = (
+                not reachable(ip, port)
+            )
+
+    report = {
+        "checks": checks,
+        "isolation_confirmed": all(checks.values())
+    }
+
+    print(json.dumps(report, indent=2))
+
+    assert report["isolation_confirmed"], (
+        "Network isolation failed"
+    )
+
+    print("VALIDATION_ISOLATION: SUCCESS")
+kind: ConfigMap
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"
+  name: validation-isolation-script-8bd9kt42cm
+  namespace: mlops-validation
+---
+apiVersion: v1
+data:
+  01-roles.sh: |
+    #!/bin/bash
+    set -euo pipefail
+
+    psql -v ON_ERROR_STOP=1 \
+        --username "$POSTGRES_USER" \
+        --dbname "$POSTGRES_DB" \
+        -v training_password="$VALIDATION_TRAINING_PASSWORD" <<'SQL'
+
+    CREATE ROLE proyecto3_owner NOLOGIN;
+
+    CREATE ROLE proyecto3_training
+    LOGIN PASSWORD :'training_password';
+
+    CREATE ROLE proyecto3_inference NOLOGIN;
+
+    CREATE ROLE proyecto3_reader NOLOGIN;
+
+    GRANT CREATE, CONNECT
+    ON DATABASE proyecto3_validation
+    TO proyecto3_owner;
+
+    GRANT CONNECT
+    ON DATABASE proyecto3_validation
+    TO proyecto3_training;
+
+    SQL
+  02-schema.sql: |
+    \set ON_ERROR_STOP on
+
+    BEGIN;
+
+    SET ROLE proyecto3_owner;
+
+    -- =====================================================
+    -- 1. ESQUEMAS
+    -- =====================================================
+
+    CREATE SCHEMA IF NOT EXISTS raw_data;
+    CREATE SCHEMA IF NOT EXISTS clean_data;
+    CREATE SCHEMA IF NOT EXISTS audit;
+
+    -- =====================================================
+    -- 2. RAW DATA: LOTES ORIGINALES
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS raw_data.batches (
+
+        batch_id TEXT PRIMARY KEY,
+
+        dag_run_id TEXT NOT NULL UNIQUE,
+
+        source_group INTEGER NOT NULL DEFAULT 1,
+
+        received_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        source_batch_date TIMESTAMPTZ,
+
+        raw_payload BYTEA NOT NULL,
+
+        content_type TEXT,
+
+        payload_sha256 VARCHAR(64) NOT NULL UNIQUE,
+
+        record_count INTEGER
+            CHECK (record_count >= 0),
+
+        schema_received JSONB,
+
+        ingestion_status VARCHAR(30)
+            NOT NULL DEFAULT 'RECEIVED',
+
+        processed_at TIMESTAMPTZ
+
+    );
+
+    -- =====================================================
+    -- 3. RAW DATA: INFERENCIAS
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS raw_data.inference_events (
+
+        inference_id UUID PRIMARY KEY
+            DEFAULT gen_random_uuid(),
+
+        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        input_data JSONB NOT NULL,
+
+        prediction DOUBLE PRECISION,
+
+        model_name TEXT,
+
+        model_version TEXT,
+
+        mlflow_run_id TEXT,
+
+        status VARCHAR(30) NOT NULL,
+
+        latency_ms DOUBLE PRECISION,
+
+        error_message TEXT
+
+    );
+
+    -- =====================================================
+    -- 4. CLEAN DATA
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS clean_data.properties (
+
+        property_id BIGINT GENERATED ALWAYS AS IDENTITY
+            PRIMARY KEY,
+
+        batch_id TEXT NOT NULL
+            REFERENCES raw_data.batches(batch_id),
+
+        row_hash VARCHAR(64) NOT NULL UNIQUE,
+
+        brokered_by TEXT,
+
+        status TEXT,
+
+        price DOUBLE PRECISION NOT NULL
+            CHECK (price > 0 AND price < 'Infinity'::float8),
+
+        bed DOUBLE PRECISION,
+
+        bath DOUBLE PRECISION,
+
+        acre_lot DOUBLE PRECISION,
+
+        street TEXT,
+
+        city TEXT,
+
+        state TEXT,
+
+        zip_code TEXT,
+
+        house_size DOUBLE PRECISION,
+
+        prev_sold_date DATE,
+
+        transformation_version TEXT NOT NULL DEFAULT 'v1',
+
+        processed_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+
+    );
+
+    -- =====================================================
+    -- 5. AUDITORIA: HISTORIAL DE ENTRENAMIENTO
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS audit.training_history (
+
+        dag_run_id TEXT PRIMARY KEY,
+
+        batch_id TEXT
+            REFERENCES raw_data.batches(batch_id),
+
+        execution_date TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        records_received INTEGER,
+
+        records_valid INTEGER,
+
+        records_rejected INTEGER,
+
+        accumulated_records INTEGER,
+
+        schema_validation JSONB,
+
+        quality_report JSONB,
+
+        new_categories JSONB,
+
+        drift_report JSONB,
+
+        training_decision VARCHAR(30),
+
+        training_reason TEXT,
+
+        candidate_version TEXT,
+
+        production_version TEXT,
+
+        promotion_decision VARCHAR(30),
+
+        promotion_reason TEXT,
+
+        candidate_metrics JSONB,
+
+        production_metrics JSONB,
+
+        performance_change JSONB,
+
+        mlflow_run_id TEXT,
+
+        git_commit TEXT,
+
+        final_status VARCHAR(30),
+
+        error_message TEXT,
+
+        finished_at TIMESTAMPTZ
+
+    );
+
+    -- =====================================================
+    -- 6. AUDITORIA: REPORTES DE VALIDACION
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS audit.validation_reports (
+
+        report_id BIGINT GENERATED ALWAYS AS IDENTITY
+            PRIMARY KEY,
+
+        dag_run_id TEXT NOT NULL
+            REFERENCES audit.training_history(dag_run_id),
+
+        batch_id TEXT NOT NULL
+            REFERENCES raw_data.batches(batch_id),
+
+        validation_type TEXT NOT NULL,
+
+        validation_status TEXT NOT NULL,
+
+        details JSONB NOT NULL,
+
+        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        UNIQUE (dag_run_id, batch_id, validation_type)
+
+    );
+
+    -- =====================================================
+    -- 7. AUDITORIA: DATASETS UTILIZADOS POR CADA MODELO
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS audit.model_datasets (
+
+        mlflow_run_id TEXT NOT NULL,
+
+        batch_id TEXT NOT NULL
+            REFERENCES raw_data.batches(batch_id),
+
+        dataset_hash VARCHAR(64) NOT NULL,
+
+        dataset_role VARCHAR(20) NOT NULL,
+
+        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        PRIMARY KEY (
+            mlflow_run_id,
+            batch_id,
+            dataset_role
+        ),
+
+        CHECK (
+            dataset_role IN (
+                'TRAIN',
+                'VALIDATION',
+                'TEST'
+            )
+        )
+
+    );
+
+    -- =====================================================
+    -- 8. INDICES
+    -- =====================================================
+
+    CREATE INDEX IF NOT EXISTS idx_clean_properties_batch
+    ON clean_data.properties(batch_id);
+
+    CREATE INDEX IF NOT EXISTS idx_clean_properties_location
+    ON clean_data.properties(state, city);
+
+    CREATE INDEX IF NOT EXISTS idx_training_execution
+    ON audit.training_history(execution_date DESC);
+
+    CREATE INDEX IF NOT EXISTS idx_inference_created
+    ON raw_data.inference_events(created_at DESC);
+
+    CREATE INDEX IF NOT EXISTS idx_inference_model_version
+    ON raw_data.inference_events(model_version);
+
+    CREATE INDEX IF NOT EXISTS idx_validation_run
+    ON audit.validation_reports(dag_run_id);
+
+    -- =====================================================
+    -- 9. PERMISOS
+    -- =====================================================
+
+    GRANT USAGE ON SCHEMA raw_data, clean_data, audit
+    TO proyecto3_training;
+
+    GRANT SELECT, INSERT
+    ON raw_data.batches
+    TO proyecto3_training;
+
+    -- Solo permite actualizar metadatos de procesamiento.
+    -- El payload original no puede ser modificado.
+
+    GRANT UPDATE (
+        ingestion_status,
+        processed_at,
+        record_count,
+        schema_received,
+        source_batch_date
+    )
+    ON raw_data.batches
+    TO proyecto3_training;
+
+    GRANT SELECT, INSERT
+    ON clean_data.properties
+    TO proyecto3_training;
+
+    GRANT SELECT, INSERT, UPDATE
+    ON ALL TABLES IN SCHEMA audit
+    TO proyecto3_training;
+
+    GRANT USAGE, SELECT
+    ON ALL SEQUENCES IN SCHEMA clean_data, audit
+    TO proyecto3_training;
+
+    -- FastAPI registra inferencias.
+
+    GRANT USAGE ON SCHEMA raw_data
+    TO proyecto3_inference;
+
+    GRANT INSERT
+    ON raw_data.inference_events
+    TO proyecto3_inference;
+
+    -- Streamlit consulta historiales.
+
+    GRANT USAGE ON SCHEMA raw_data, audit
+    TO proyecto3_reader;
+
+    GRANT SELECT
+    ON raw_data.inference_events
+    TO proyecto3_reader;
+
+    GRANT SELECT
+    ON ALL TABLES IN SCHEMA audit
+    TO proyecto3_reader;
+
+    RESET ROLE;
+
+    COMMIT;
+  03-group-8.sql: |
+    \set ON_ERROR_STOP on
+
+    BEGIN;
+
+    SET ROLE proyecto3_owner;
+
+    ALTER TABLE raw_data.batches
+    ALTER COLUMN source_group SET DEFAULT 8;
+
+    RESET ROLE;
+
+    COMMIT;
+
+    SELECT column_name, column_default
+    FROM information_schema.columns
+    WHERE table_schema = 'raw_data'
+      AND table_name = 'batches'
+      AND column_name = 'source_group';
+kind: ConfigMap
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"
+  name: validation-postgres-init-5h6f82dkb4
+  namespace: mlops-validation
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: validation-mlflow
+  namespace: mlops-validation
+spec:
+  ports:
+  - port: 5000
+    targetPort: 5000
+  selector:
+    app: validation-mlflow
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: validation-postgres
+  namespace: mlops-validation
+spec:
+  ports:
+  - port: 5432
+    targetPort: 5432
+  selector:
+    app: validation-postgres
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: validation-mlflow
+  namespace: mlops-validation
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: validation-mlflow
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      labels:
+        app: validation-mlflow
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - --host
+        - 0.0.0.0
+        - --port
+        - "5000"
+        - --workers
+        - "1"
+        - --backend-store-uri
+        - sqlite:////validation-data/mlflow.db
+        - --serve-artifacts
+        - --artifacts-destination
+        - /validation-data/artifacts
+        - --allowed-hosts
+        - validation-mlflow,validation-mlflow:5000,localhost,localhost:5000,127.0.0.1,127.0.0.1:5000
+        command:
+        - mlflow
+        - server
+        image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+        livenessProbe:
+          httpGet:
+            httpHeaders:
+            - name: Host
+              value: localhost
+            path: /health
+            port: 5000
+          periodSeconds: 15
+        name: mlflow
+        ports:
+        - containerPort: 5000
+        readinessProbe:
+          httpGet:
+            httpHeaders:
+            - name: Host
+              value: localhost
+            path: /health
+            port: 5000
+          periodSeconds: 5
+        resources:
+          limits:
+            cpu: 500m
+            memory: 1Gi
+          requests:
+            cpu: 100m
+            memory: 256Mi
+        startupProbe:
+          failureThreshold: 36
+          httpGet:
+            httpHeaders:
+            - name: Host
+              value: localhost
+            path: /health
+            port: 5000
+          periodSeconds: 5
+        volumeMounts:
+        - mountPath: /validation-data
+          name: data
+      securityContext:
+        fsGroup: 0
+        runAsNonRoot: true
+        runAsUser: 50000
+      volumes:
+      - emptyDir:
+          sizeLimit: 1Gi
+        name: data
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: validation-postgres
+  namespace: mlops-validation
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: validation-postgres
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      labels:
+        app: validation-postgres
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - env:
+        - name: POSTGRES_DB
+          value: proyecto3_validation
+        - name: POSTGRES_USER
+          value: validation_admin
+        - name: POSTGRES_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: ADMIN_PASSWORD
+              name: validation-db-secret
+        - name: VALIDATION_TRAINING_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: TRAINING_PASSWORD
+              name: validation-db-secret
+        image: postgres:16
+        livenessProbe:
+          exec:
+            command:
+            - pg_isready
+            - -h
+            - 127.0.0.1
+            - -U
+            - validation_admin
+            - -d
+            - proyecto3_validation
+          periodSeconds: 10
+        name: postgres
+        ports:
+        - containerPort: 5432
+        readinessProbe:
+          exec:
+            command:
+            - pg_isready
+            - -h
+            - 127.0.0.1
+            - -U
+            - validation_admin
+            - -d
+            - proyecto3_validation
+          periodSeconds: 5
+        resources:
+          limits:
+            cpu: 500m
+            memory: 512Mi
+          requests:
+            cpu: 100m
+            memory: 256Mi
+        startupProbe:
+          exec:
+            command:
+            - pg_isready
+            - -h
+            - 127.0.0.1
+            - -U
+            - validation_admin
+            - -d
+            - proyecto3_validation
+          failureThreshold: 30
+          periodSeconds: 5
+        volumeMounts:
+        - mountPath: /var/lib/postgresql/data
+          name: data
+        - mountPath: /docker-entrypoint-initdb.d
+          name: initialization
+          readOnly: true
+      volumes:
+      - emptyDir:
+          sizeLimit: 1Gi
+        name: data
+      - configMap:
+          name: validation-postgres-init-5h6f82dkb4
+        name: initialization
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
+  name: proyecto3-validation-isolation-v1
+  namespace: mlops-validation
+spec:
+  activeDeadlineSeconds: 600
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: validation-isolation
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - command:
+        - python
+        - -u
+        - /validation/check_isolation.py
+        env:
+        - name: DATA_API_GROUP
+          value: "8"
+        - name: DATA_API_URL
+          value: http://127.0.0.1:1
+        - name: PROYECTO3_DB_HOST
+          value: validation-postgres
+        - name: PROYECTO3_DB_PORT
+          value: "5432"
+        - name: PROYECTO3_DB_NAME
+          value: proyecto3_validation
+        - name: PROYECTO3_DB_USER
+          value: proyecto3_training
+        - name: PROYECTO3_DB_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: TRAINING_PASSWORD
+              name: validation-db-secret
+        - name: MLFLOW_TRACKING_URI
+          value: http://validation-mlflow:5000
+        - name: REGISTERED_MODEL_NAME
+          value: proyecto3-validation-price
+        - name: MODEL_ALIAS
+          value: champion
+        - name: OMP_NUM_THREADS
+          value: "1"
+        - name: OPENBLAS_NUM_THREADS
+          value: "1"
+        image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+        name: validation
+        resources:
+          limits:
+            cpu: "1"
+            memory: 1Gi
+          requests:
+            cpu: 200m
+            memory: 512Mi
+        volumeMounts:
+        - mountPath: /validation
+          name: script
+          readOnly: true
+      restartPolicy: Never
+      volumes:
+      - configMap:
+          name: validation-isolation-script-8bd9kt42cm
+        name: script
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-2"
+  name: validation-isolation
+  namespace: mlops-validation
+spec:
+  egress:
+  - to:
+    - podSelector: {}
+  - ports:
+    - port: 53
+      protocol: UDP
+    - port: 53
+      protocol: TCP
+    to:
+    - namespaceSelector:
+        matchLabels:
+          kubernetes.io/metadata.name: kube-system
+      podSelector:
+        matchLabels:
+          k8s-app: kube-dns
+  ingress:
+  - from:
+    - podSelector: {}
+  podSelector: {}
+  policyTypes:
+  - Ingress
+  - Egress

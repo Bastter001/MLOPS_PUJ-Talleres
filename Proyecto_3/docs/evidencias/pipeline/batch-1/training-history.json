@@ -1,0 +1,360 @@
+{
+    "batch_id": "g8-e6e75358bde6d2267af2bcb2c92eaeeb3248034fc9db0e4638a873bd20afcf4f",
+    "dag_run_id": "grupo8_incremental_20261129T013937Z",
+    "git_commit": "d4f45cd10829d180b91be963a323d261b177e916",
+    "finished_at": "2026-11-29T01:50:22.593676+00:00",
+    "drift_report": {
+        "drift": {
+            "numeric": {
+                "bed": {
+                    "psi": 1.1166934189604139,
+                    "significant_drift": true
+                },
+                "bath": {
+                    "psi": 1.060850885741019,
+                    "significant_drift": true
+                },
+                "price": {
+                    "psi": 0.33518354634894676,
+                    "significant_drift": true
+                },
+                "acre_lot": {
+                    "psi": 0.13188400947208334,
+                    "significant_drift": false
+                },
+                "house_size": {
+                    "psi": 22.808828518018323,
+                    "significant_drift": true
+                }
+            },
+            "categorical": {
+                "city": {
+                    "jensen_shannon_distance": 0.3790094659517125
+                },
+                "state": {
+                    "jensen_shannon_distance": 0.20197970747025096
+                },
+                "zip_code": {
+                    "jensen_shannon_distance": 0.4734152136658907
+                }
+            },
+            "psi_threshold": 0.25,
+            "drift_detected": true,
+            "current_records": 94551,
+            "reference_records": 51648,
+            "significant_drift_columns": [
+                "bed",
+                "bath",
+                "house_size",
+                "price"
+            ],
+            "unavailable_numeric_columns": [
+            ]
+        },
+        "performance": {
+            "current_metrics": {
+                "r2": 0.19424585210739787,
+                "mae": 51125.76211144181,
+                "mape": 18.928112258241256,
+                "rmse": 63602.2845015307
+            },
+            "mae_degradation": 0.16107593903977,
+            "production_run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+            "records_evaluated": 14183,
+            "historical_metrics": {
+                "r2": 0.2614519237452637,
+                "mae": 44033.090681151916,
+                "rmse": 55320.30944973866
+            },
+            "production_version": "1",
+            "evaluation_dataset_hash": "7e51be60b8c476e8f31b6355c36ad24aed6056dda75d68010b0e68aee274c611"
+        }
+    },
+    "final_status": "PROMOTED",
+    "error_message": null,
+    "mlflow_run_id": "d97353de7b0345b9a3c1a5dc43344afa",
+    "records_valid": 94551,
+    "execution_date": "2026-11-29T01:40:08.32118+00:00",
+    "new_categories": {
+        "columns": {
+            "city": {
+                "affected_ratio": 0.06853444172986008,
+                "affected_records": 6480,
+                "current_categories": 8449,
+                "new_categories_count": 2891,
+                "reference_categories": 6851,
+                "new_categories_sample": [
+                    "Abell",
+                    "Abernathy",
+                    "Accident",
+                    "Accokeek",
+                    "Accord",
+                    "Acme",
+                    "Acra",
+                    "Acton",
+                    "Addis",
+                    "Addison Township",
+                    "Addy",
+                    "Addyston",
+                    "Adelphi",
+                    "Advance",
+                    "Affton",
+                    "Agency",
+                    "Agoura Hills",
+                    "Agra",
+                    "Aguanga",
+                    "Aguilar",
+                    "Ahsahka",
+                    "Aiea",
+                    "Airway Heights",
+                    "Alborn",
+                    "Albright"
+                ]
+            },
+            "state": {
+                "affected_ratio": 0.000010576302736089518,
+                "affected_records": 1,
+                "current_categories": 51,
+                "new_categories_count": 1,
+                "reference_categories": 50,
+                "new_categories_sample": [
+                    "Puerto Rico"
+                ]
+            },
+            "zip_code": {
+                "affected_ratio": 0.1318653425135641,
+                "affected_records": 12468,
+                "current_categories": 14115,
+                "new_categories_count": 4942,
+                "reference_categories": 11353,
+                "new_categories_sample": [
+                    "10301",
+                    "10303",
+                    "10304",
+                    "10306",
+                    "10308",
+                    "10310",
+                    "10312",
+                    "10314",
+                    "10456",
+                    "10459",
+                    "10461",
+                    "10464",
+                    "10465",
+                    "10467",
+                    "10537",
+                    "10543",
+                    "10547",
+                    "10562",
+                    "10566",
+                    "10567",
+                    "10579",
+                    "10591",
+                    "10598",
+                    "10701",
+                    "10704"
+                ]
+            }
+        },
+        "current_records": 94551,
+        "affected_records": 13186,
+        "new_category_ratio": 0.13945912787807638
+    },
+    "quality_report": {
+        "batch_id": "g8-e6e75358bde6d2267af2bcb2c92eaeeb3248034fc9db0e4638a873bd20afcf4f",
+        "outliers": {
+            "bed": {
+                "count": 395,
+                "lower": 0.5,
+                "upper": 4.5
+            },
+            "bath": {
+                "count": 194,
+                "lower": -0.5,
+                "upper": 3.5
+            },
+            "price": {
+                "count": 0,
+                "lower": -41000.0,
+                "upper": 407000.0
+            },
+            "acre_lot": {
+                "count": 12741,
+                "lower": -0.19000000000000006,
+                "upper": 0.6100000000000001
+            },
+            "house_size": {
+                "count": 609,
+                "lower": 506.0,
+                "upper": 1818.0
+            }
+        },
+        "valid_ratio": 1.0,
+        "records_valid": 94551,
+        "duplicate_rows": 0,
+        "inserted_ratio": 1.0,
+        "rejected_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "sha256_verified": true,
+        "records_received": 94551,
+        "records_rejected": 0,
+        "accounted_records": 94551,
+        "inserted_this_run": 94551,
+        "rejection_reasons": {
+        },
+        "accumulated_records": 168335,
+        "source_batch_number": 1,
+        "training_quality_gate": true,
+        "transformation_version": "v1",
+        "clean_records_for_batch": 94551,
+        "existing_hash_conflicts": 0,
+        "nulls_after_normalization": {
+            "bed": 0,
+            "bath": 0,
+            "city": 0,
+            "price": 0,
+            "state": 0,
+            "status": 0,
+            "street": 0,
+            "acre_lot": 0,
+            "zip_code": 0,
+            "house_size": 0,
+            "brokered_by": 0,
+            "prev_sold_date": 0
+        },
+        "existing_hash_conflict_ratio": 0.0
+    },
+    "training_reason": "[{\"code\": \"DATA_GROWTH\", \"observed\": 1.2814566843760165, \"threshold\": 0.2}, {\"code\": \"DATA_DRIFT\", \"columns\": [\"bed\", \"bath\", \"house_size\", \"price\"], \"threshold\": 0.25}, {\"code\": \"NEW_CATEGORIES\", \"observed\": 0.13945912787807638, \"threshold\": 0.05}, {\"code\": \"MODEL_PERFORMANCE_DEGRADATION\", \"observed\": 0.16107593903977, \"threshold\": 0.1}]",
+    "promotion_reason": "{\"approved\": true, \"decision\": \"PROMOTE\", \"mae_pass\": true, \"rmse_pass\": true, \"comparison_type\": \"CANDIDATE_VS_PRODUCTION\", \"mae_improvement\": 0.09019760961347514, \"candidate_run_id\": \"d97353de7b0345b9a3c1a5dc43344afa\", \"rmse_degradation\": -0.08945989761162339, \"candidate_metrics\": {\"r2\": 0.3302052275517623, \"mae\": 47051.50674405706, \"mape\": 10.290838221460826, \"rmse\": 58265.029766570864}, \"production_run_id\": \"b6c6ebb084ad45568ef24b4909b62a96\", \"evaluation_records\": 14183, \"production_metrics\": {\"r2\": 0.1921260623931712, \"mae\": 51716.18281203621, \"mape\": 12.214073785559199, \"rmse\": 63989.52623145293}, \"production_version\": \"1\", \"evaluation_dataset_hash\": \"c35988d0727c73e2bc4fa60af6894aaae9d818f32b34193f92d2d088f903264c\"}",
+    "records_received": 94551,
+    "records_rejected": 0,
+    "candidate_metrics": {
+        "r2": 0.3302052275517623,
+        "mae": 47051.50674405706,
+        "mape": 10.290838221460826,
+        "rmse": 58265.029766570864
+    },
+    "candidate_version": "2",
+    "schema_validation": {
+        "status": "COLUMNS_OK",
+        "columns": [
+            "acre_lot",
+            "bath",
+            "bed",
+            "brokered_by",
+            "city",
+            "house_size",
+            "prev_sold_date",
+            "price",
+            "state",
+            "status",
+            "street",
+            "zip_code"
+        ],
+        "root_keys": [
+            "batch_number",
+            "data",
+            "group_number"
+        ],
+        "root_type": "dict",
+        "record_count": 94551,
+        "records_path": "$.data",
+        "extra_columns": [
+        ],
+        "observed_types": {
+            "bed": [
+                "float"
+            ],
+            "bath": [
+                "float"
+            ],
+            "city": [
+                "str"
+            ],
+            "price": [
+                "float"
+            ],
+            "state": [
+                "str"
+            ],
+            "status": [
+                "str"
+            ],
+            "street": [
+                "float"
+            ],
+            "acre_lot": [
+                "float"
+            ],
+            "zip_code": [
+                "float"
+            ],
+            "house_size": [
+                "float"
+            ],
+            "brokered_by": [
+                "float"
+            ],
+            "prev_sold_date": [
+                "str"
+            ]
+        },
+        "missing_columns": [
+        ],
+        "type_validation": {
+            "compatible": true,
+            "incompatible_types": {
+            }
+        },
+        "missing_by_column": {
+            "bed": 0,
+            "bath": 0,
+            "city": 0,
+            "price": 0,
+            "state": 0,
+            "status": 0,
+            "street": 0,
+            "acre_lot": 0,
+            "zip_code": 0,
+            "house_size": 0,
+            "brokered_by": 0,
+            "prev_sold_date": 0
+        }
+    },
+    "training_decision": "TRAIN",
+    "performance_change": {
+        "approved": true,
+        "decision": "PROMOTE",
+        "mae_pass": true,
+        "rmse_pass": true,
+        "comparison_type": "CANDIDATE_VS_PRODUCTION",
+        "mae_improvement": 0.09019760961347514,
+        "candidate_run_id": "d97353de7b0345b9a3c1a5dc43344afa",
+        "rmse_degradation": -0.08945989761162339,
+        "candidate_metrics": {
+            "r2": 0.3302052275517623,
+            "mae": 47051.50674405706,
+            "mape": 10.290838221460826,
+            "rmse": 58265.029766570864
+        },
+        "production_run_id": "b6c6ebb084ad45568ef24b4909b62a96",
+        "evaluation_records": 14183,
+        "production_metrics": {
+            "r2": 0.1921260623931712,
+            "mae": 51716.18281203621,
+            "mape": 12.214073785559199,
+            "rmse": 63989.52623145293
+        },
+        "production_version": "1",
+        "evaluation_dataset_hash": "c35988d0727c73e2bc4fa60af6894aaae9d818f32b34193f92d2d088f903264c"
+    },
+    "production_metrics": {
+        "r2": 0.1921260623931712,
+        "mae": 51716.18281203621,
+        "mape": 12.214073785559199,
+        "rmse": 63989.52623145293
+    },
+    "production_version": "2",
+    "promotion_decision": "PROMOTE",
+    "accumulated_records": 168335
+}

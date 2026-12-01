@@ -1,0 +1,178 @@
+{
+  "title": "Data API - Proyecto Final MLOps",
+  "version": "v2"
+}
+{
+  "/metrics": {
+    "get": {
+      "summary": "Metrics",
+      "description": "Endpoint that serves Prometheus metrics.",
+      "operationId": "metrics_metrics_get",
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "/health": {
+    "get": {
+      "tags": [
+        "healthcheck"
+      ],
+      "summary": "Get Health",
+      "operationId": "get_health_health_get",
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HealthCheck"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/": {
+    "get": {
+      "summary": "Root",
+      "operationId": "root__get",
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "/data": {
+    "get": {
+      "summary": "Read Data",
+      "operationId": "read_data_data_get",
+      "parameters": [
+        {
+          "name": "group_number",
+          "in": "query",
+          "required": true,
+          "schema": {
+            "type": "integer",
+            "title": "Group Number"
+          }
+        },
+        {
+          "name": "day",
+          "in": "query",
+          "required": false,
+          "schema": {
+            "anyOf": [
+              {
+                "enum": [
+                  "Tuesday",
+                  "Wednesday"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Día de la clase (opcional; compatible con v1)",
+            "title": "Day"
+          },
+          "description": "Día de la clase (opcional; compatible con v1)"
+        }
+      ],
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        },
+        "422": {
+          "description": "Validation Error",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HTTPValidationError"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/restart_data_generation": {
+    "get": {
+      "summary": "Restart Data",
+      "operationId": "restart_data_restart_data_generation_get",
+      "parameters": [
+        {
+          "name": "group_number",
+          "in": "query",
+          "required": true,
+          "schema": {
+            "type": "integer",
+            "title": "Group Number"
+          }
+        },
+        {
+          "name": "day",
+          "in": "query",
+          "required": false,
+          "schema": {
+            "anyOf": [
+              {
+                "enum": [
+                  "Tuesday",
+                  "Wednesday"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Día de la clase (opcional; compatible con v1)",
+            "title": "Day"
+          },
+          "description": "Día de la clase (opcional; compatible con v1)"
+        }
+      ],
+      "responses": {
+        "200": {
+          "description": "Successful Response",
+          "content": {
+            "application/json": {
+              "schema": {}
+            }
+          }
+        },
+        "422": {
+          "description": "Validation Error",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HTTPValidationError"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

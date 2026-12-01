@@ -1,0 +1,27 @@
+[
+  {
+    "pod": "inference-api-75c8595dd-tt9bz",
+    "uid": "f22c876b-86da-4e75-9e7f-69c594cd1627",
+    "containers": [
+      {
+        "name": "fastapi",
+        "ready": true,
+        "restartCount": 2,
+        "state": {
+          "running": {
+            "startedAt": "2026-11-29T14:08:40Z"
+          }
+        },
+        "lastState": {
+          "terminated": {
+            "containerID": "containerd://34187c0334c36e47670613a3633f8db57e8e1c8ef25e24fdbf348d6080a9c23b",
+            "exitCode": 0,
+            "finishedAt": "2026-11-29T14:08:38Z",
+            "reason": "Completed",
+            "startedAt": "2026-11-29T14:06:16Z"
+          }
+        }
+      }
+    ]
+  }
+]

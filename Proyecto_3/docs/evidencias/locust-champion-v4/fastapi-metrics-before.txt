@@ -1,0 +1,111 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 395650.0
+python_gc_objects_collected_total{generation="1"} 66153.0
+python_gc_objects_collected_total{generation="2"} 5571.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 1144.0
+python_gc_collections_total{generation="1"} 104.0
+python_gc_collections_total{generation="2"} 5.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="13",patchlevel="18",version="3.13.18"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 1.570144256e+09
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 2.63651328e+08
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79596669357e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 969.53
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 19.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP inference_requests_total Total inference requests
+# TYPE inference_requests_total counter
+inference_requests_total{status="200"} 3007.0
+inference_requests_total{status="422"} 1.0
+inference_requests_total{status="429"} 4997.0
+# HELP inference_requests_created Total inference requests
+# TYPE inference_requests_created gauge
+inference_requests_created{status="200"} 1.795966880244431e+09
+inference_requests_created{status="422"} 1.7959668802570019e+09
+inference_requests_created{status="429"} 1.795985221882483e+09
+# HELP inference_latency_seconds Inference request latency
+# TYPE inference_latency_seconds histogram
+inference_latency_seconds_bucket{le="0.005"} 0.0
+inference_latency_seconds_bucket{le="0.01"} 1.0
+inference_latency_seconds_bucket{le="0.025"} 1.0
+inference_latency_seconds_bucket{le="0.05"} 1.0
+inference_latency_seconds_bucket{le="0.1"} 152.0
+inference_latency_seconds_bucket{le="0.25"} 527.0
+inference_latency_seconds_bucket{le="0.5"} 755.0
+inference_latency_seconds_bucket{le="1.0"} 863.0
+inference_latency_seconds_bucket{le="2.0"} 7154.0
+inference_latency_seconds_bucket{le="5.0"} 8005.0
+inference_latency_seconds_bucket{le="10.0"} 8005.0
+inference_latency_seconds_bucket{le="+Inf"} 8005.0
+inference_latency_seconds_count 8005.0
+inference_latency_seconds_sum 11628.609474761412
+# HELP inference_latency_seconds_created Inference request latency
+# TYPE inference_latency_seconds_created gauge
+inference_latency_seconds_created 1.7959666973980014e+09
+# HELP model_ready Whether an inference model is loaded
+# TYPE model_ready gauge
+model_ready 1.0
+# HELP loaded_model_info Currently loaded inference model
+# TYPE loaded_model_info gauge
+loaded_model_info{model_name="proyecto3-real-estate-price",model_version="4",run_id="dd2c997827df46e8b8b2e2fea9012727"} 1.0
+# HELP model_reload_total Model reload attempts
+# TYPE model_reload_total counter
+model_reload_total{status="success"} 3.0
+# HELP model_reload_created Model reload attempts
+# TYPE model_reload_created gauge
+model_reload_created{status="success"} 1.7959667424491153e+09
+# HELP inference_audit_errors_total Inference audit persistence errors
+# TYPE inference_audit_errors_total counter
+inference_audit_errors_total 0.0
+# HELP inference_audit_errors_created Inference audit persistence errors
+# TYPE inference_audit_errors_created gauge
+inference_audit_errors_created 1.7959666973981268e+09
+# HELP inference_active Number of admitted inference requests
+# TYPE inference_active gauge
+inference_active 0.0
+# HELP inference_overload_total Inference requests rejected due to overload
+# TYPE inference_overload_total counter
+inference_overload_total 4997.0
+# HELP inference_overload_created Inference requests rejected due to overload
+# TYPE inference_overload_created gauge
+inference_overload_created 1.795966697398156e+09
+# HELP inference_admission_wait_seconds Time spent waiting for inference admission
+# TYPE inference_admission_wait_seconds histogram
+inference_admission_wait_seconds_bucket{le="0.005"} 814.0
+inference_admission_wait_seconds_bucket{le="0.01"} 815.0
+inference_admission_wait_seconds_bucket{le="0.025"} 815.0
+inference_admission_wait_seconds_bucket{le="0.05"} 818.0
+inference_admission_wait_seconds_bucket{le="0.1"} 826.0
+inference_admission_wait_seconds_bucket{le="0.25"} 846.0
+inference_admission_wait_seconds_bucket{le="0.5"} 875.0
+inference_admission_wait_seconds_bucket{le="1.0"} 2872.0
+inference_admission_wait_seconds_bucket{le="2.0"} 8004.0
+inference_admission_wait_seconds_bucket{le="5.0"} 8004.0
+inference_admission_wait_seconds_bucket{le="+Inf"} 8004.0
+inference_admission_wait_seconds_count 8004.0
+inference_admission_wait_seconds_sum 7116.787123128306
+# HELP inference_admission_wait_seconds_created Time spent waiting for inference admission
+# TYPE inference_admission_wait_seconds_created gauge
+inference_admission_wait_seconds_created 1.7959666973981745e+09
+

@@ -1,0 +1,14 @@
+SCRAPE_TARGETS_UP: SUCCESS
+MODEL_READY: SUCCESS
+MODEL_VERSION: SUCCESS
+ACTIVE_MODEL: {"__name__": "loaded_model_info", "instance": "inference-api.mlops.svc.cluster.local:8000", "job": "fastapi", "model_name": "proyecto3-real-estate-price", "model_version": "2", "project": "proyecto3", "run_id": "d97353de7b0345b9a3c1a5dc43344afa", "source_group": "8"}
+INFERENCE_REQUESTS: 8.0
+SUCCESSFUL_INFERENCES: 4.0
+VALIDATION_ERRORS: 4.0
+AUDIT_ERRORS: 0.0
+SUCCESSFUL_MODEL_LOADS: 2.0
+LATENCY_HISTOGRAM: SUCCESS
+FASTAPI_MEMORY_MIB: 266.16
+FASTAPI_CPU_METRICS: SUCCESS
+SCHEDULER_MEMORY_MIB: 363.31
+PROMETHEUS_INTEGRATION: SUCCESS

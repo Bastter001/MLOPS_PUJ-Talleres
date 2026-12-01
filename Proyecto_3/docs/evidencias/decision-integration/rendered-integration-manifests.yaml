@@ -1,0 +1,1528 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  labels:
+    environment: validation
+    group: "8"
+    project: proyecto3
+  name: mlops-validation
+---
+apiVersion: v1
+data:
+  validate_branches.py: |
+    import hashlib
+    import json
+    import os
+
+    from pathlib import Path
+    from types import SimpleNamespace
+
+    import mlflow
+    import mlflow.sklearn
+    import numpy as np
+
+    from sklearn.dummy import DummyRegressor
+    from sklearn.linear_model import LinearRegression
+    from sklearn.metrics import mean_absolute_error
+    from sklearn.metrics import mean_squared_error
+
+    from src import pipeline_tasks as tasks
+    from src.database import get_connection
+    from src.audit import (
+        initialize_run,
+        update_run,
+        get_run_history
+    )
+    from src.registry import (
+        get_client,
+        get_production_version,
+        evaluate_promotion,
+        register_candidate
+    )
+
+
+    EXPECTED_POLICY_HASH = (
+        "acb7b5a23c134158bf10550eb49364365"
+        "b9bafcad59c20ab7c1088dcbde07c0a"
+    )
+
+    EXPECTED_GIT_SHA = (
+        "270215480d050e07f442e88b46b527807af4a170"
+    )
+
+    MODEL_NAME = "proyecto3-validation-price"
+
+    EXPERIMENT_NAME = "controlled-branch-validation"
+
+    RESULTS = {}
+
+
+    def check_environment():
+
+        expected = {
+            "DATA_API_GROUP": "8",
+            "DATA_API_URL": "http://127.0.0.1:1",
+            "PROYECTO3_DB_HOST": "validation-postgres",
+            "PROYECTO3_DB_NAME": "proyecto3_validation",
+            "PROYECTO3_DB_USER": "proyecto3_training",
+            "MLFLOW_TRACKING_URI":
+                "http://validation-mlflow:5000",
+            "REGISTERED_MODEL_NAME": MODEL_NAME,
+            "GIT_COMMIT": EXPECTED_GIT_SHA
+        }
+
+        for key, value in expected.items():
+            assert os.environ.get(key) == value, key
+
+        path = Path(
+            "/opt/airflow/proyecto3-config/"
+            "training_policy.json"
+        )
+
+        actual_hash = hashlib.sha256(
+            path.read_bytes()
+        ).hexdigest()
+
+        assert actual_hash == EXPECTED_POLICY_HASH
+
+        with get_connection() as conn:
+            with conn.cursor() as cur:
+                cur.execute(
+                    "SELECT current_database(), current_user"
+                )
+
+                database, user = cur.fetchone()
+
+                assert database == "proyecto3_validation"
+                assert user == "proyecto3_training"
+
+        RESULTS["environment"] = {
+            "database": database,
+            "user": user,
+            "policy_sha256": actual_hash,
+            "git_commit": EXPECTED_GIT_SHA,
+            "source_group": 8,
+            "data_origin": "CONTROLLED_SYNTHETIC"
+        }
+
+        print("ENVIRONMENT_SAFETY_CHECK: SUCCESS")
+
+
+    def seed_batch(run_id, batch_id, records):
+
+        payload = json.dumps({
+            "group_number": 8,
+            "source": "CONTROLLED_SYNTHETIC",
+            "data": records
+        }, sort_keys=True).encode("utf-8")
+
+        digest = hashlib.sha256(payload).hexdigest()
+
+        initialize_run(run_id, EXPECTED_GIT_SHA)
+
+        with get_connection() as conn:
+            with conn.cursor() as cur:
+
+                cur.execute("""
+                    INSERT INTO raw_data.batches (
+                        batch_id,
+                        dag_run_id,
+                        source_group,
+                        raw_payload,
+                        content_type,
+                        payload_sha256,
+                        record_count,
+                        ingestion_status
+                    )
+                    VALUES (
+                        %s, %s, 8, %s,
+                        'application/json',
+                        %s, %s, 'CLEANED'
+                    )
+                """, (
+                    batch_id,
+                    run_id,
+                    payload,
+                    digest,
+                    len(records)
+                ))
+
+                for item in records:
+
+                    row_hash = hashlib.sha256(
+                        json.dumps(
+                            item,
+                            sort_keys=True
+                        ).encode("utf-8")
+                    ).hexdigest()
+
+                    cur.execute("""
+                        INSERT INTO clean_data.properties (
+                            batch_id,
+                            row_hash,
+                            price,
+                            bed,
+                            bath,
+                            acre_lot,
+                            house_size,
+                            city,
+                            state,
+                            zip_code
+                        )
+                        VALUES (
+                            %s, %s, %s, %s, %s,
+                            %s, %s, %s, %s, %s
+                        )
+                    """, (
+                        batch_id,
+                        row_hash,
+                        item["price"],
+                        item["bed"],
+                        item["bath"],
+                        item["acre_lot"],
+                        item["house_size"],
+                        item["city"],
+                        item["state"],
+                        item["zip_code"]
+                    ))
+
+        update_run(
+            run_id,
+            batch_id=batch_id,
+            records_received=len(records),
+            records_valid=len(records),
+            records_rejected=0,
+            accumulated_records=tasks.accumulated_count()
+        )
+
+
+    def synthetic_records(start, count):
+
+        return [
+            {
+                "bed": 3,
+                "bath": 2,
+                "acre_lot": 0.25,
+                "house_size": 1000 + index,
+                "price": 150000 + index * 100,
+                "city": "Validation City",
+                "state": "Validation State",
+                "zip_code": "00001"
+            }
+            for index in range(start, start + count)
+        ]
+
+
+    class ControlledTaskInstance:
+
+        def __init__(self, results):
+            self.results = results
+
+        def xcom_pull(self, task_ids):
+            return self.results[task_ids]
+
+
+    def validate_skip(champion_version):
+
+        seed_batch(
+            "controlled-history",
+            "controlled-history-batch",
+            synthetic_records(0, 2000)
+        )
+
+        update_run(
+            "controlled-history",
+            final_status="SKIPPED_TRAINING"
+        )
+
+        run_id = "controlled-skip-integration"
+        batch_id = "controlled-skip-batch"
+
+        seed_batch(
+            run_id,
+            batch_id,
+            synthetic_records(2000, 200)
+        )
+
+        inputs = {
+            "store_raw_batch": {
+                "batch_id": batch_id
+            },
+            "preprocess_data": {
+                "valid_ratio": 1.0,
+                "clean_records_for_batch": 200,
+                "duplicate_batch": False
+            },
+            "detect_new_categories": {
+                "reference": {
+                    "version": champion_version,
+                    "accumulated_clean_records_at_training":
+                        2000
+                },
+                "report": {
+                    "new_category_ratio": 0.0
+                }
+            },
+            "detect_data_drift": {
+                "drift": {
+                    "drift_detected": False,
+                    "significant_drift_columns": []
+                },
+                "performance": {
+                    "mae_degradation": 0.02
+                }
+            }
+        }
+
+        context = {
+            "run_id": run_id,
+            "ti": ControlledTaskInstance(inputs)
+        }
+
+        branch = tasks.decide_training_task(**context)
+
+        assert branch == "skip_training"
+
+        tasks.skip_training_task(**context)
+
+        result = tasks.notify_result_task(**context)
+
+        history = get_run_history(run_id)
+
+        assert history["final_status"] == "SKIPPED_TRAINING"
+
+        assert history["training_decision"] == "SKIP_TRAINING"
+
+        assert history["candidate_version"] is None
+
+        assert history["production_version"] == champion_version
+
+        reasons = json.loads(history["training_reason"])
+
+        assert reasons[0]["code"] == "NO_RETRAINING_TRIGGER"
+
+        RESULTS["skip_training"] = {
+            "branch": branch,
+            "result": result,
+            "reasons": reasons,
+            "accumulated_records": 2200,
+            "new_records": 200
+        }
+
+        print("SKIP_TRAINING_INTEGRATION: SUCCESS")
+
+
+    def train_test_models():
+
+        mlflow.set_tracking_uri(
+            "http://validation-mlflow:5000"
+        )
+
+        mlflow.set_experiment(EXPERIMENT_NAME)
+
+        rng = np.random.default_rng(42)
+
+        x_train = rng.uniform(1000, 3000, (300, 1))
+        x_test = rng.uniform(1000, 3000, (100, 1))
+
+        y_train = (
+            50000 + 100 * x_train[:, 0]
+            + rng.normal(0, 1000, 300)
+        )
+
+        y_test = (
+            50000 + 100 * x_test[:, 0]
+            + rng.normal(0, 1000, 100)
+        )
+
+        train_hash = hashlib.sha256(
+            np.column_stack((x_train, y_train))
+            .astype("<f8").tobytes()
+        ).hexdigest()
+
+        test_hash = hashlib.sha256(
+            np.column_stack((x_test, y_test))
+            .astype("<f8").tobytes()
+        ).hexdigest()
+
+        results = {}
+
+        models = {
+            "champion": LinearRegression(),
+            "candidate": DummyRegressor(strategy="mean")
+        }
+
+        for role, model in models.items():
+
+            model.fit(x_train, y_train)
+
+            prediction = model.predict(x_test)
+
+            metrics = {
+                "mae": float(
+                    mean_absolute_error(y_test, prediction)
+                ),
+                "rmse": float(
+                    np.sqrt(
+                        mean_squared_error(y_test, prediction)
+                    )
+                )
+            }
+
+            with mlflow.start_run(
+                run_name="controlled-" + role
+            ) as run:
+
+                mlflow.set_tags({
+                    "source_group": "8",
+                    "data_origin": "CONTROLLED_SYNTHETIC",
+                    "dataset_hash": train_hash,
+                    "test_dataset_hash": test_hash,
+                    "policy_version": "1.0",
+                    "git_commit": EXPECTED_GIT_SHA
+                })
+
+                mlflow.log_metrics(metrics)
+
+                mlflow.log_params({
+                    "algorithm": type(model).__name__,
+                    "train_records": 300,
+                    "test_records": 100
+                })
+
+                info = mlflow.sklearn.log_model(
+                    sk_model=model,
+                    name=role
+                )
+
+                run_id = run.info.run_id
+
+            registered = register_candidate(
+                model_uri=info.model_uri,
+                run_id=run_id,
+                dataset_hash=train_hash
+            )
+
+            results[role] = {
+                "registered": registered,
+                "metrics": metrics,
+                "test_dataset_hash": test_hash
+            }
+
+            if role == "champion":
+
+                client = get_client()
+
+                client.set_registered_model_alias(
+                    MODEL_NAME,
+                    "champion",
+                    registered["model_version"]
+                )
+
+        RESULTS["trained_models"] = results
+
+        print("CONTROLLED_MODELS_REGISTERED: SUCCESS")
+
+        return results
+
+
+    def validate_rejection(models):
+
+        champion = models["champion"]
+        candidate = models["candidate"]
+
+        champion_version = champion[
+            "registered"
+        ]["model_version"]
+
+        candidate_version = candidate[
+            "registered"
+        ]["model_version"]
+
+        assert champion_version != candidate_version
+
+        assert (
+            champion["test_dataset_hash"]
+            == candidate["test_dataset_hash"]
+        )
+
+        comparison = evaluate_promotion(
+            candidate["metrics"],
+            champion["metrics"],
+            tasks.policy()
+        )
+
+        comparison.update({
+            "production_version": champion_version,
+            "candidate_run_id":
+                candidate["registered"]["run_id"],
+            "production_run_id":
+                champion["registered"]["run_id"],
+            "candidate_metrics": candidate["metrics"],
+            "production_metrics": champion["metrics"],
+            "evaluation_dataset_hash":
+                candidate["test_dataset_hash"],
+            "evaluation_records": 100
+        })
+
+        assert comparison["approved"] is False
+
+        assert comparison["decision"] == "REJECT"
+
+        run_id = "controlled-reject-integration"
+        batch_id = "controlled-reject-batch"
+
+        seed_batch(
+            run_id,
+            batch_id,
+            synthetic_records(2200, 200)
+        )
+
+        update_run(
+            run_id,
+            training_decision="TRAIN",
+            candidate_version=candidate_version,
+            production_version=champion_version,
+            candidate_metrics=candidate["metrics"],
+            production_metrics=champion["metrics"],
+            performance_change=comparison,
+            mlflow_run_id=candidate["registered"]["run_id"]
+        )
+
+        inputs = {
+            "compare_with_production": comparison,
+            "register_candidate_in_mlflow":
+                candidate["registered"]
+        }
+
+        context = {
+            "run_id": run_id,
+            "ti": ControlledTaskInstance(inputs)
+        }
+
+        client = get_client()
+
+        before = get_production_version(client)
+
+        branch = tasks.decide_promotion_task(**context)
+
+        assert branch == "reject_model"
+
+        result = tasks.reject_model_task(**context)
+
+        final = tasks.notify_result_task(**context)
+
+        after = get_production_version(client)
+
+        rejected = client.get_model_version(
+            MODEL_NAME,
+            candidate_version
+        )
+
+        history = get_run_history(run_id)
+
+        assert history["final_status"] == "REJECTED"
+
+        assert history["promotion_decision"] == "REJECT"
+
+        assert rejected.tags["promotion_decision"] == "REJECT"
+
+        assert str(before.version) == champion_version
+
+        assert str(after.version) == champion_version
+
+        assert before.run_id == after.run_id
+
+        RESULTS["rejection"] = {
+            "branch": branch,
+            "comparison": comparison,
+            "result": result,
+            "final": final,
+            "champion_before": str(before.version),
+            "champion_after": str(after.version),
+            "champion_run_id_unchanged": True,
+            "candidate_version": candidate_version,
+            "candidate_tag":
+                rejected.tags["promotion_decision"],
+            "champion_preserved": True
+        }
+
+        print("REJECTION_INTEGRATION: SUCCESS")
+
+
+    def main():
+
+        check_environment()
+
+        with get_connection() as conn:
+            with conn.cursor() as cur:
+                for table in (
+                    "raw_data.batches",
+                    "clean_data.properties",
+                    "audit.training_history"
+                ):
+                    cur.execute(
+                        "SELECT COUNT(*) FROM " + table
+                    )
+                    assert cur.fetchone()[0] == 0, (
+                        "Validation database is not empty: "
+                        + table
+                    )
+
+        client = get_client()
+
+        assert not client.search_model_versions(
+            filter_string=f"name = '{MODEL_NAME}'"
+        ), "Validation model versions already exist"
+
+        print("EMPTY_VALIDATION_ENVIRONMENT: SUCCESS")
+
+        models = train_test_models()
+
+        champion_version = models[
+            "champion"
+        ]["registered"]["model_version"]
+
+        client = get_client()
+
+        before_skip = get_production_version(client)
+
+        validate_skip(champion_version)
+
+        after_skip = get_production_version(client)
+
+        assert before_skip.version == after_skip.version
+        assert before_skip.run_id == after_skip.run_id
+
+        RESULTS["skip_training"]["champion_preserved"] = True
+
+        validate_rejection(models)
+
+        RESULTS["integration_confirmed"] = True
+
+        print("===== INTEGRATION RESULTS =====")
+
+        print(json.dumps(
+            RESULTS,
+            indent=2,
+            default=str,
+            allow_nan=False
+        ))
+
+        print("DECISION_BRANCH_INTEGRATION: SUCCESS")
+
+
+    if __name__ == "__main__":
+        main()
+kind: ConfigMap
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"
+  name: validation-integration-script-7cd2bf79fk
+  namespace: mlops-validation
+---
+apiVersion: v1
+data:
+  check_isolation.py: |
+    import socket
+    import json
+    import time
+
+    import requests
+    from src.database import get_connection
+
+
+    def reachable(host, port, timeout=3):
+        try:
+            with socket.create_connection(
+                (host, port), timeout=timeout
+            ):
+                return True
+        except OSError:
+            return False
+
+
+    checks = {}
+
+    for attempt in range(60):
+        try:
+            with get_connection() as conn:
+                with conn.cursor() as cur:
+                    cur.execute("""
+                        SELECT current_database(),
+                               current_user
+                    """)
+                    database, user = cur.fetchone()
+
+            response = requests.get(
+                "http://validation-mlflow:5000/health",
+                timeout=5
+            )
+
+            response.raise_for_status()
+            break
+
+        except Exception:
+            time.sleep(5)
+
+    else:
+        raise RuntimeError(
+            "Validation services unavailable"
+        )
+
+    checks["validation_database"] = (
+        database == "proyecto3_validation"
+    )
+
+    checks["validation_user"] = (
+        user == "proyecto3_training"
+    )
+
+    checks["validation_mlflow"] = (
+        response.status_code == 200
+    )
+
+    targets = {
+        "production_postgres": (
+            "postgres.mlops.svc.cluster.local", 5432
+        ),
+        "production_mlflow": (
+            "mlflow.mlops.svc.cluster.local", 5000
+        ),
+        "production_data_api": (
+            "data-api.mlops.svc.cluster.local", 80
+        ),
+        "production_fastapi": (
+            "inference-api.mlops.svc.cluster.local", 8000
+        ),
+        "production_minio": (
+            "minio.mlops.svc.cluster.local", 9000
+        )
+    }
+
+    for name, (host, port) in targets.items():
+
+        addresses = socket.getaddrinfo(
+            host, port,
+            type=socket.SOCK_STREAM
+        )
+
+        checks[name + "_dns_resolved"] = bool(addresses)
+
+        checks[name + "_blocked"] = (
+            not reachable(host, port)
+        )
+
+        for address in addresses:
+            ip = address[4][0]
+
+            checks[name + "_ip_" + ip + "_blocked"] = (
+                not reachable(ip, port)
+            )
+
+    report = {
+        "checks": checks,
+        "isolation_confirmed": all(checks.values())
+    }
+
+    print(json.dumps(report, indent=2))
+
+    assert report["isolation_confirmed"], (
+        "Network isolation failed"
+    )
+
+    print("VALIDATION_ISOLATION: SUCCESS")
+kind: ConfigMap
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"
+  name: validation-isolation-script-8bd9kt42cm
+  namespace: mlops-validation
+---
+apiVersion: v1
+data:
+  01-roles.sh: |
+    #!/bin/bash
+    set -euo pipefail
+
+    psql -v ON_ERROR_STOP=1 \
+        --username "$POSTGRES_USER" \
+        --dbname "$POSTGRES_DB" \
+        -v training_password="$VALIDATION_TRAINING_PASSWORD" <<'SQL'
+
+    CREATE ROLE proyecto3_owner NOLOGIN;
+
+    CREATE ROLE proyecto3_training
+    LOGIN PASSWORD :'training_password';
+
+    CREATE ROLE proyecto3_inference NOLOGIN;
+
+    CREATE ROLE proyecto3_reader NOLOGIN;
+
+    GRANT CREATE, CONNECT
+    ON DATABASE proyecto3_validation
+    TO proyecto3_owner;
+
+    GRANT CONNECT
+    ON DATABASE proyecto3_validation
+    TO proyecto3_training;
+
+    SQL
+  02-schema.sql: |
+    \set ON_ERROR_STOP on
+
+    BEGIN;
+
+    SET ROLE proyecto3_owner;
+
+    -- =====================================================
+    -- 1. ESQUEMAS
+    -- =====================================================
+
+    CREATE SCHEMA IF NOT EXISTS raw_data;
+    CREATE SCHEMA IF NOT EXISTS clean_data;
+    CREATE SCHEMA IF NOT EXISTS audit;
+
+    -- =====================================================
+    -- 2. RAW DATA: LOTES ORIGINALES
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS raw_data.batches (
+
+        batch_id TEXT PRIMARY KEY,
+
+        dag_run_id TEXT NOT NULL UNIQUE,
+
+        source_group INTEGER NOT NULL DEFAULT 1,
+
+        received_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        source_batch_date TIMESTAMPTZ,
+
+        raw_payload BYTEA NOT NULL,
+
+        content_type TEXT,
+
+        payload_sha256 VARCHAR(64) NOT NULL UNIQUE,
+
+        record_count INTEGER
+            CHECK (record_count >= 0),
+
+        schema_received JSONB,
+
+        ingestion_status VARCHAR(30)
+            NOT NULL DEFAULT 'RECEIVED',
+
+        processed_at TIMESTAMPTZ
+
+    );
+
+    -- =====================================================
+    -- 3. RAW DATA: INFERENCIAS
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS raw_data.inference_events (
+
+        inference_id UUID PRIMARY KEY
+            DEFAULT gen_random_uuid(),
+
+        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        input_data JSONB NOT NULL,
+
+        prediction DOUBLE PRECISION,
+
+        model_name TEXT,
+
+        model_version TEXT,
+
+        mlflow_run_id TEXT,
+
+        status VARCHAR(30) NOT NULL,
+
+        latency_ms DOUBLE PRECISION,
+
+        error_message TEXT
+
+    );
+
+    -- =====================================================
+    -- 4. CLEAN DATA
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS clean_data.properties (
+
+        property_id BIGINT GENERATED ALWAYS AS IDENTITY
+            PRIMARY KEY,
+
+        batch_id TEXT NOT NULL
+            REFERENCES raw_data.batches(batch_id),
+
+        row_hash VARCHAR(64) NOT NULL UNIQUE,
+
+        brokered_by TEXT,
+
+        status TEXT,
+
+        price DOUBLE PRECISION NOT NULL
+            CHECK (price > 0 AND price < 'Infinity'::float8),
+
+        bed DOUBLE PRECISION,
+
+        bath DOUBLE PRECISION,
+
+        acre_lot DOUBLE PRECISION,
+
+        street TEXT,
+
+        city TEXT,
+
+        state TEXT,
+
+        zip_code TEXT,
+
+        house_size DOUBLE PRECISION,
+
+        prev_sold_date DATE,
+
+        transformation_version TEXT NOT NULL DEFAULT 'v1',
+
+        processed_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+
+    );
+
+    -- =====================================================
+    -- 5. AUDITORIA: HISTORIAL DE ENTRENAMIENTO
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS audit.training_history (
+
+        dag_run_id TEXT PRIMARY KEY,
+
+        batch_id TEXT
+            REFERENCES raw_data.batches(batch_id),
+
+        execution_date TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        records_received INTEGER,
+
+        records_valid INTEGER,
+
+        records_rejected INTEGER,
+
+        accumulated_records INTEGER,
+
+        schema_validation JSONB,
+
+        quality_report JSONB,
+
+        new_categories JSONB,
+
+        drift_report JSONB,
+
+        training_decision VARCHAR(30),
+
+        training_reason TEXT,
+
+        candidate_version TEXT,
+
+        production_version TEXT,
+
+        promotion_decision VARCHAR(30),
+
+        promotion_reason TEXT,
+
+        candidate_metrics JSONB,
+
+        production_metrics JSONB,
+
+        performance_change JSONB,
+
+        mlflow_run_id TEXT,
+
+        git_commit TEXT,
+
+        final_status VARCHAR(30),
+
+        error_message TEXT,
+
+        finished_at TIMESTAMPTZ
+
+    );
+
+    -- =====================================================
+    -- 6. AUDITORIA: REPORTES DE VALIDACION
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS audit.validation_reports (
+
+        report_id BIGINT GENERATED ALWAYS AS IDENTITY
+            PRIMARY KEY,
+
+        dag_run_id TEXT NOT NULL
+            REFERENCES audit.training_history(dag_run_id),
+
+        batch_id TEXT NOT NULL
+            REFERENCES raw_data.batches(batch_id),
+
+        validation_type TEXT NOT NULL,
+
+        validation_status TEXT NOT NULL,
+
+        details JSONB NOT NULL,
+
+        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        UNIQUE (dag_run_id, batch_id, validation_type)
+
+    );
+
+    -- =====================================================
+    -- 7. AUDITORIA: DATASETS UTILIZADOS POR CADA MODELO
+    -- =====================================================
+
+    CREATE TABLE IF NOT EXISTS audit.model_datasets (
+
+        mlflow_run_id TEXT NOT NULL,
+
+        batch_id TEXT NOT NULL
+            REFERENCES raw_data.batches(batch_id),
+
+        dataset_hash VARCHAR(64) NOT NULL,
+
+        dataset_role VARCHAR(20) NOT NULL,
+
+        created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+
+        PRIMARY KEY (
+            mlflow_run_id,
+            batch_id,
+            dataset_role
+        ),
+
+        CHECK (
+            dataset_role IN (
+                'TRAIN',
+                'VALIDATION',
+                'TEST'
+            )
+        )
+
+    );
+
+    -- =====================================================
+    -- 8. INDICES
+    -- =====================================================
+
+    CREATE INDEX IF NOT EXISTS idx_clean_properties_batch
+    ON clean_data.properties(batch_id);
+
+    CREATE INDEX IF NOT EXISTS idx_clean_properties_location
+    ON clean_data.properties(state, city);
+
+    CREATE INDEX IF NOT EXISTS idx_training_execution
+    ON audit.training_history(execution_date DESC);
+
+    CREATE INDEX IF NOT EXISTS idx_inference_created
+    ON raw_data.inference_events(created_at DESC);
+
+    CREATE INDEX IF NOT EXISTS idx_inference_model_version
+    ON raw_data.inference_events(model_version);
+
+    CREATE INDEX IF NOT EXISTS idx_validation_run
+    ON audit.validation_reports(dag_run_id);
+
+    -- =====================================================
+    -- 9. PERMISOS
+    -- =====================================================
+
+    GRANT USAGE ON SCHEMA raw_data, clean_data, audit
+    TO proyecto3_training;
+
+    GRANT SELECT, INSERT
+    ON raw_data.batches
+    TO proyecto3_training;
+
+    -- Solo permite actualizar metadatos de procesamiento.
+    -- El payload original no puede ser modificado.
+
+    GRANT UPDATE (
+        ingestion_status,
+        processed_at,
+        record_count,
+        schema_received,
+        source_batch_date
+    )
+    ON raw_data.batches
+    TO proyecto3_training;
+
+    GRANT SELECT, INSERT
+    ON clean_data.properties
+    TO proyecto3_training;
+
+    GRANT SELECT, INSERT, UPDATE
+    ON ALL TABLES IN SCHEMA audit
+    TO proyecto3_training;
+
+    GRANT USAGE, SELECT
+    ON ALL SEQUENCES IN SCHEMA clean_data, audit
+    TO proyecto3_training;
+
+    -- FastAPI registra inferencias.
+
+    GRANT USAGE ON SCHEMA raw_data
+    TO proyecto3_inference;
+
+    GRANT INSERT
+    ON raw_data.inference_events
+    TO proyecto3_inference;
+
+    -- Streamlit consulta historiales.
+
+    GRANT USAGE ON SCHEMA raw_data, audit
+    TO proyecto3_reader;
+
+    GRANT SELECT
+    ON raw_data.inference_events
+    TO proyecto3_reader;
+
+    GRANT SELECT
+    ON ALL TABLES IN SCHEMA audit
+    TO proyecto3_reader;
+
+    RESET ROLE;
+
+    COMMIT;
+  03-group-8.sql: |
+    \set ON_ERROR_STOP on
+
+    BEGIN;
+
+    SET ROLE proyecto3_owner;
+
+    ALTER TABLE raw_data.batches
+    ALTER COLUMN source_group SET DEFAULT 8;
+
+    RESET ROLE;
+
+    COMMIT;
+
+    SELECT column_name, column_default
+    FROM information_schema.columns
+    WHERE table_schema = 'raw_data'
+      AND table_name = 'batches'
+      AND column_name = 'source_group';
+kind: ConfigMap
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-1"
+  name: validation-postgres-init-5h6f82dkb4
+  namespace: mlops-validation
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: validation-mlflow
+  namespace: mlops-validation
+spec:
+  ports:
+  - port: 5000
+    targetPort: 5000
+  selector:
+    app: validation-mlflow
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: validation-postgres
+  namespace: mlops-validation
+spec:
+  ports:
+  - port: 5432
+    targetPort: 5432
+  selector:
+    app: validation-postgres
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: validation-mlflow
+  namespace: mlops-validation
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: validation-mlflow
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      labels:
+        app: validation-mlflow
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - --host
+        - 0.0.0.0
+        - --port
+        - "5000"
+        - --workers
+        - "1"
+        - --backend-store-uri
+        - sqlite:////validation-data/mlflow.db
+        - --serve-artifacts
+        - --artifacts-destination
+        - /validation-data/artifacts
+        - --allowed-hosts
+        - validation-mlflow,validation-mlflow:5000,localhost,localhost:5000,127.0.0.1,127.0.0.1:5000
+        command:
+        - mlflow
+        - server
+        image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+        livenessProbe:
+          httpGet:
+            httpHeaders:
+            - name: Host
+              value: localhost
+            path: /health
+            port: 5000
+          periodSeconds: 15
+        name: mlflow
+        ports:
+        - containerPort: 5000
+        readinessProbe:
+          httpGet:
+            httpHeaders:
+            - name: Host
+              value: localhost
+            path: /health
+            port: 5000
+          periodSeconds: 5
+        resources:
+          limits:
+            cpu: 500m
+            memory: 1Gi
+          requests:
+            cpu: 100m
+            memory: 256Mi
+        startupProbe:
+          failureThreshold: 36
+          httpGet:
+            httpHeaders:
+            - name: Host
+              value: localhost
+            path: /health
+            port: 5000
+          periodSeconds: 5
+        volumeMounts:
+        - mountPath: /validation-data
+          name: data
+      securityContext:
+        fsGroup: 0
+        runAsNonRoot: true
+        runAsUser: 50000
+      volumes:
+      - emptyDir:
+          sizeLimit: 1Gi
+        name: data
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: validation-postgres
+  namespace: mlops-validation
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: validation-postgres
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      labels:
+        app: validation-postgres
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - env:
+        - name: POSTGRES_DB
+          value: proyecto3_validation
+        - name: POSTGRES_USER
+          value: validation_admin
+        - name: POSTGRES_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: ADMIN_PASSWORD
+              name: validation-db-secret
+        - name: VALIDATION_TRAINING_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: TRAINING_PASSWORD
+              name: validation-db-secret
+        image: postgres:16
+        livenessProbe:
+          exec:
+            command:
+            - pg_isready
+            - -h
+            - 127.0.0.1
+            - -U
+            - validation_admin
+            - -d
+            - proyecto3_validation
+          periodSeconds: 10
+        name: postgres
+        ports:
+        - containerPort: 5432
+        readinessProbe:
+          exec:
+            command:
+            - pg_isready
+            - -h
+            - 127.0.0.1
+            - -U
+            - validation_admin
+            - -d
+            - proyecto3_validation
+          periodSeconds: 5
+        resources:
+          limits:
+            cpu: 500m
+            memory: 512Mi
+          requests:
+            cpu: 100m
+            memory: 256Mi
+        startupProbe:
+          exec:
+            command:
+            - pg_isready
+            - -h
+            - 127.0.0.1
+            - -U
+            - validation_admin
+            - -d
+            - proyecto3_validation
+          failureThreshold: 30
+          periodSeconds: 5
+        volumeMounts:
+        - mountPath: /var/lib/postgresql/data
+          name: data
+        - mountPath: /docker-entrypoint-initdb.d
+          name: initialization
+          readOnly: true
+      volumes:
+      - emptyDir:
+          sizeLimit: 1Gi
+        name: data
+      - configMap:
+          name: validation-postgres-init-5h6f82dkb4
+        name: initialization
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "2"
+  labels:
+    environment: validation
+    group: "8"
+    project: proyecto3
+  name: proyecto3-decision-integration-v1
+  namespace: mlops-validation
+spec:
+  activeDeadlineSeconds: 900
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: decision-integration
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - |
+          echo "===== NETWORK ISOLATION ====="
+          python -u /isolation/check_isolation.py
+
+          echo "===== UNIT TESTS ====="
+          python -m unittest discover \
+            -s /opt/airflow/proyecto3-tests \
+            -p 'test_*.py' -v
+
+          echo "===== BRANCH INTEGRATION ====="
+          python -u /integration/validate_branches.py
+        command:
+        - bash
+        - -ec
+        env:
+        - name: DATA_API_GROUP
+          value: "8"
+        - name: DATA_API_URL
+          value: http://127.0.0.1:1
+        - name: PROYECTO3_DB_HOST
+          value: validation-postgres
+        - name: PROYECTO3_DB_PORT
+          value: "5432"
+        - name: PROYECTO3_DB_NAME
+          value: proyecto3_validation
+        - name: PROYECTO3_DB_USER
+          value: proyecto3_training
+        - name: PROYECTO3_DB_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: TRAINING_PASSWORD
+              name: validation-db-secret
+        - name: MLFLOW_TRACKING_URI
+          value: http://validation-mlflow:5000
+        - name: MLFLOW_EXPERIMENT_NAME
+          value: controlled-branch-validation
+        - name: REGISTERED_MODEL_NAME
+          value: proyecto3-validation-price
+        - name: MODEL_ALIAS
+          value: champion
+        - name: OMP_NUM_THREADS
+          value: "1"
+        - name: OPENBLAS_NUM_THREADS
+          value: "1"
+        - name: MKL_NUM_THREADS
+          value: "1"
+        - name: PYTHONUNBUFFERED
+          value: "1"
+        image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+        imagePullPolicy: IfNotPresent
+        name: integration
+        resources:
+          limits:
+            cpu: "1"
+            ephemeral-storage: 2Gi
+            memory: 1536Mi
+          requests:
+            cpu: 200m
+            ephemeral-storage: 256Mi
+            memory: 512Mi
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
+        volumeMounts:
+        - mountPath: /isolation
+          name: isolation-script
+          readOnly: true
+        - mountPath: /integration
+          name: integration-script
+          readOnly: true
+      restartPolicy: Never
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 50000
+        seccompProfile:
+          type: RuntimeDefault
+      volumes:
+      - configMap:
+          name: validation-isolation-script-8bd9kt42cm
+        name: isolation-script
+      - configMap:
+          name: validation-integration-script-7cd2bf79fk
+        name: integration-script
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
+  name: proyecto3-validation-isolation-v1
+  namespace: mlops-validation
+spec:
+  activeDeadlineSeconds: 600
+  backoffLimit: 0
+  template:
+    metadata:
+      labels:
+        app: validation-isolation
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - command:
+        - python
+        - -u
+        - /validation/check_isolation.py
+        env:
+        - name: DATA_API_GROUP
+          value: "8"
+        - name: DATA_API_URL
+          value: http://127.0.0.1:1
+        - name: PROYECTO3_DB_HOST
+          value: validation-postgres
+        - name: PROYECTO3_DB_PORT
+          value: "5432"
+        - name: PROYECTO3_DB_NAME
+          value: proyecto3_validation
+        - name: PROYECTO3_DB_USER
+          value: proyecto3_training
+        - name: PROYECTO3_DB_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              key: TRAINING_PASSWORD
+              name: validation-db-secret
+        - name: MLFLOW_TRACKING_URI
+          value: http://validation-mlflow:5000
+        - name: REGISTERED_MODEL_NAME
+          value: proyecto3-validation-price
+        - name: MODEL_ALIAS
+          value: champion
+        - name: OMP_NUM_THREADS
+          value: "1"
+        - name: OPENBLAS_NUM_THREADS
+          value: "1"
+        image: bastter/mlops-airflow@sha256:4d11408ff88f1d88825401c91c7d31cdc8e7d98a2572840f0524f87f30fd3898
+        name: validation
+        resources:
+          limits:
+            cpu: "1"
+            memory: 1Gi
+          requests:
+            cpu: 200m
+            memory: 512Mi
+        volumeMounts:
+        - mountPath: /validation
+          name: script
+          readOnly: true
+      restartPolicy: Never
+      volumes:
+      - configMap:
+          name: validation-isolation-script-8bd9kt42cm
+        name: script
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "-2"
+  name: validation-isolation
+  namespace: mlops-validation
+spec:
+  egress:
+  - to:
+    - podSelector: {}
+  - ports:
+    - port: 53
+      protocol: UDP
+    - port: 53
+      protocol: TCP
+    to:
+    - namespaceSelector:
+        matchLabels:
+          kubernetes.io/metadata.name: kube-system
+      podSelector:
+        matchLabels:
+          k8s-app: kube-dns
+  ingress:
+  - from:
+    - podSelector: {}
+  podSelector: {}
+  policyTypes:
+  - Ingress
+  - Egress

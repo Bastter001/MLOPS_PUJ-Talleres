@@ -1,0 +1,21 @@
+{
+  "mlflow_version": "3.5.1",
+  "original_artifacts_destination": "s3://mlflow-artifacts",
+  "desired_artifacts_destination": "s3://mlflow-artifacts",
+  "original_serve_artifacts": true,
+  "desired_serve_artifacts": true,
+  "default_artifact_root_explicit": false,
+  "s3_endpoint": "http://minio:9000",
+  "workers": 1,
+  "host": "0.0.0.0",
+  "port": 5000,
+  "experiments": 6,
+  "runs": 26,
+  "run_artifact_scheme": "mlflow-artifacts",
+  "registered_real_estate_versions": 4,
+  "champion_version": "4",
+  "champion_run_id": "dd2c997827df46e8b8b2e2fea9012727",
+  "champion_model_id": "m-fdc17971385e42f39007ca0011ab6afd",
+  "database_schema_revision": "bf29a5ff90ea",
+  "storage_compatibility_confirmed": true
+}

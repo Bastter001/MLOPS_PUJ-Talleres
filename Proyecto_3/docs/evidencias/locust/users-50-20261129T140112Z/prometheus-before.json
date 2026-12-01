@@ -1,0 +1,119 @@
+{
+  "captured_at": "2026-11-29T14:01:17.485774+00:00",
+  "metrics": {
+    "requests_total": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.497,
+          "792"
+        ]
+      }
+    ],
+    "successful_requests": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.509,
+          "788"
+        ]
+      }
+    ],
+    "validation_errors": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.519,
+          "4"
+        ]
+      }
+    ],
+    "server_errors": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.524,
+          "0"
+        ]
+      }
+    ],
+    "audit_errors": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.529,
+          "0"
+        ]
+      }
+    ],
+    "model_ready": [
+      {
+        "metric": {
+          "__name__": "model_ready",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "project": "proyecto3",
+          "source_group": "8"
+        },
+        "value": [
+          1795960877.535,
+          "1"
+        ]
+      }
+    ],
+    "model_version": [
+      {
+        "metric": {
+          "__name__": "loaded_model_info",
+          "instance": "inference-api.mlops.svc.cluster.local:8000",
+          "job": "fastapi",
+          "model_name": "proyecto3-real-estate-price",
+          "model_version": "2",
+          "project": "proyecto3",
+          "run_id": "d97353de7b0345b9a3c1a5dc43344afa",
+          "source_group": "8"
+        },
+        "value": [
+          1795960877.54,
+          "1"
+        ]
+      }
+    ],
+    "fastapi_cpu_millicores": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.548,
+          "3.6157777777778692"
+        ]
+      }
+    ],
+    "fastapi_memory_bytes": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.552,
+          "320200704"
+        ]
+      }
+    ],
+    "locust_cpu_millicores": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.562,
+          "4.3829111111111585"
+        ]
+      }
+    ],
+    "locust_memory_bytes": [
+      {
+        "metric": {},
+        "value": [
+          1795960877.579,
+          "65814528"
+        ]
+      }
+    ]
+  }
+}

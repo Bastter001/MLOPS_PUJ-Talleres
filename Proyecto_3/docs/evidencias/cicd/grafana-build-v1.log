@@ -1,0 +1,1031 @@
+build-grafana	Set up job	﻿2026-11-29T03:08:03.5558092Z Current runner version: '2.338.2'
+build-grafana	Set up job	2026-11-29T03:08:03.5584788Z ##[group]Runner Image Provisioner
+build-grafana	Set up job	2026-11-29T03:08:03.5585704Z Hosted Compute Agent
+build-grafana	Set up job	2026-11-29T03:08:03.5586385Z Version: 20261111.635
+build-grafana	Set up job	2026-11-29T03:08:03.5587031Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build-grafana	Set up job	2026-11-29T03:08:03.5587841Z Build Date: 2026-11-11T01:49:01Z
+build-grafana	Set up job	2026-11-29T03:08:03.5588537Z Worker ID: {f20a0949-dd28-47e5-a6d4-7392127844e1}
+build-grafana	Set up job	2026-11-29T03:08:03.5589312Z Region: us-east-1
+build-grafana	Set up job	2026-11-29T03:08:03.5589893Z Cloud: AWS
+build-grafana	Set up job	2026-11-29T03:08:03.5590472Z ##[endgroup]
+build-grafana	Set up job	2026-11-29T03:08:03.5591914Z ##[group]Operating System
+build-grafana	Set up job	2026-11-29T03:08:03.5592605Z Ubuntu
+build-grafana	Set up job	2026-11-29T03:08:03.5593525Z 26.04.1
+build-grafana	Set up job	2026-11-29T03:08:03.5594099Z LTS
+build-grafana	Set up job	2026-11-29T03:08:03.5594644Z ##[endgroup]
+build-grafana	Set up job	2026-11-29T03:08:03.5595187Z ##[group]Runner Image
+build-grafana	Set up job	2026-11-29T03:08:03.5595844Z Image: ubuntu-26.04
+build-grafana	Set up job	2026-11-29T03:08:03.5596564Z Version: 20261122.9.1
+build-grafana	Set up job	2026-11-29T03:08:03.5597722Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+build-grafana	Set up job	2026-11-29T03:08:03.5599466Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+build-grafana	Set up job	2026-11-29T03:08:03.5600388Z ##[endgroup]
+build-grafana	Set up job	2026-11-29T03:08:03.5601633Z ##[group]GITHUB_TOKEN Permissions
+build-grafana	Set up job	2026-11-29T03:08:03.5604132Z Contents: read
+build-grafana	Set up job	2026-11-29T03:08:03.5604729Z Metadata: read
+build-grafana	Set up job	2026-11-29T03:08:03.5605376Z ##[endgroup]
+build-grafana	Set up job	2026-11-29T03:08:03.5607791Z Secret source: Actions
+build-grafana	Set up job	2026-11-29T03:08:03.5608886Z Cache mode: write
+build-grafana	Set up job	2026-11-29T03:08:03.5609758Z Prepare workflow directory
+build-grafana	Set up job	2026-11-29T03:08:03.5937353Z Prepare all required actions
+build-grafana	Set up job	2026-11-29T03:08:03.5974730Z Getting action download info
+build-grafana	Set up job	2026-11-29T03:08:03.7574966Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build-grafana	Set up job	2026-11-29T03:08:05.0799818Z Download action repository 'docker/setup-buildx-action@v3' (SHA:8d2750c68a42422c14e847fe6c8ac0403b4cbd6f)
+build-grafana	Set up job	2026-11-29T03:08:05.2110818Z Download action repository 'docker/login-action@v3' (SHA:c94ce9fb468520275223c153574b00df6fe4bcc9)
+build-grafana	Set up job	2026-11-29T03:08:05.3485306Z Download action repository 'docker/build-push-action@v6' (SHA:10e90e3645eae34f1e60eeb005ba3a3d33f178e8)
+build-grafana	Set up job	2026-11-29T03:08:05.6123610Z Complete job name: build-grafana
+build-grafana	Checkout repository	﻿2026-11-29T03:08:05.6864726Z ##[group]Run actions/checkout@v4
+build-grafana	Checkout repository	2026-11-29T03:08:05.6865968Z with:
+build-grafana	Checkout repository	2026-11-29T03:08:05.6866836Z   repository: Bastter001/MLOPS_PUJ-Talleres
+build-grafana	Checkout repository	2026-11-29T03:08:05.6873340Z   token: ***
+build-grafana	Checkout repository	2026-11-29T03:08:05.6874180Z   ssh-strict: true
+build-grafana	Checkout repository	2026-11-29T03:08:05.6875001Z   ssh-user: git
+build-grafana	Checkout repository	2026-11-29T03:08:05.6875845Z   persist-credentials: true
+build-grafana	Checkout repository	2026-11-29T03:08:05.6876814Z   clean: true
+build-grafana	Checkout repository	2026-11-29T03:08:05.6877631Z   sparse-checkout-cone-mode: true
+build-grafana	Checkout repository	2026-11-29T03:08:05.6878609Z   fetch-depth: 1
+build-grafana	Checkout repository	2026-11-29T03:08:05.6879413Z   fetch-tags: false
+build-grafana	Checkout repository	2026-11-29T03:08:05.6880252Z   show-progress: true
+build-grafana	Checkout repository	2026-11-29T03:08:05.6881071Z   lfs: false
+build-grafana	Checkout repository	2026-11-29T03:08:05.6881818Z   submodules: false
+build-grafana	Checkout repository	2026-11-29T03:08:05.6882683Z   set-safe-directory: true
+build-grafana	Checkout repository	2026-11-29T03:08:05.6883785Z   allow-unsafe-pr-checkout: false
+build-grafana	Checkout repository	2026-11-29T03:08:05.6884980Z ##[endgroup]
+build-grafana	Checkout repository	2026-11-29T03:08:07.1014896Z Syncing repository: Bastter001/MLOPS_PUJ-Talleres
+build-grafana	Checkout repository	2026-11-29T03:08:07.1016547Z ##[group]Getting Git version info
+build-grafana	Checkout repository	2026-11-29T03:08:07.1017057Z Working directory is '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-grafana	Checkout repository	2026-11-29T03:08:07.1017804Z [command]/usr/bin/git version
+build-grafana	Checkout repository	2026-11-29T03:08:07.1018136Z git version 2.56.1
+build-grafana	Checkout repository	2026-11-29T03:08:07.1029682Z ##[endgroup]
+build-grafana	Checkout repository	2026-11-29T03:08:07.1039039Z Temporarily overriding HOME='/home/runner/work/_temp/318766e0-8eb8-4e7d-92b2-77b61bca3f73' before making global git config changes
+build-grafana	Checkout repository	2026-11-29T03:08:07.1039921Z Adding repository directory to the temporary git global config as a safe directory
+build-grafana	Checkout repository	2026-11-29T03:08:07.1042417Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-grafana	Checkout repository	2026-11-29T03:08:07.1129357Z Deleting the contents of '/home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres'
+build-grafana	Checkout repository	2026-11-29T03:08:07.1132027Z ##[group]Initializing the repository
+build-grafana	Checkout repository	2026-11-29T03:08:07.1135604Z [command]/usr/bin/git init /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-grafana	Checkout repository	2026-11-29T03:08:07.1618443Z hint: Using 'master' as the name for the initial branch. This default branch name
+build-grafana	Checkout repository	2026-11-29T03:08:07.1619416Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build-grafana	Checkout repository	2026-11-29T03:08:07.1620027Z hint: to use in all of your new repositories, which will suppress this warning,
+build-grafana	Checkout repository	2026-11-29T03:08:07.1620506Z hint: call:
+build-grafana	Checkout repository	2026-11-29T03:08:07.1620762Z hint:
+build-grafana	Checkout repository	2026-11-29T03:08:07.1621179Z hint: 	git config --global init.defaultBranch <name>
+build-grafana	Checkout repository	2026-11-29T03:08:07.1621611Z hint:
+build-grafana	Checkout repository	2026-11-29T03:08:07.1622019Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build-grafana	Checkout repository	2026-11-29T03:08:07.1622588Z hint: 'development'. The just-created branch can be renamed via this command:
+build-grafana	Checkout repository	2026-11-29T03:08:07.1623233Z hint:
+build-grafana	Checkout repository	2026-11-29T03:08:07.1623527Z hint: 	git branch -m <name>
+build-grafana	Checkout repository	2026-11-29T03:08:07.1623854Z hint:
+build-grafana	Checkout repository	2026-11-29T03:08:07.1624263Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build-grafana	Checkout repository	2026-11-29T03:08:07.1644783Z Initialized empty Git repository in /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres/.git/
+build-grafana	Checkout repository	2026-11-29T03:08:07.1653823Z [command]/usr/bin/git remote add origin https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-grafana	Checkout repository	2026-11-29T03:08:07.1720185Z ##[endgroup]
+build-grafana	Checkout repository	2026-11-29T03:08:07.1720802Z ##[group]Disabling automatic garbage collection
+build-grafana	Checkout repository	2026-11-29T03:08:07.1723582Z [command]/usr/bin/git config --local gc.auto 0
+build-grafana	Checkout repository	2026-11-29T03:08:07.1746898Z ##[endgroup]
+build-grafana	Checkout repository	2026-11-29T03:08:07.1747564Z ##[group]Setting up auth
+build-grafana	Checkout repository	2026-11-29T03:08:07.1752385Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-grafana	Checkout repository	2026-11-29T03:08:07.1797723Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-grafana	Checkout repository	2026-11-29T03:08:07.5425603Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-grafana	Checkout repository	2026-11-29T03:08:07.5449166Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-grafana	Checkout repository	2026-11-29T03:08:07.5637319Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-grafana	Checkout repository	2026-11-29T03:08:07.5656336Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-grafana	Checkout repository	2026-11-29T03:08:07.5839062Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build-grafana	Checkout repository	2026-11-29T03:08:07.5865313Z ##[endgroup]
+build-grafana	Checkout repository	2026-11-29T03:08:07.5865708Z ##[group]Fetching the repository
+build-grafana	Checkout repository	2026-11-29T03:08:07.5870935Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cea57a634f7e625f3a6651c84091ad66a14a7976:refs/remotes/origin/main
+build-grafana	Checkout repository	2026-11-29T03:08:12.2370275Z From https://github.com/Bastter001/MLOPS_PUJ-Talleres
+build-grafana	Checkout repository	2026-11-29T03:08:12.2371124Z  * [new ref]         cea57a634f7e625f3a6651c84091ad66a14a7976 -> origin/main
+build-grafana	Checkout repository	2026-11-29T03:08:12.2374523Z ##[endgroup]
+build-grafana	Checkout repository	2026-11-29T03:08:12.2375037Z ##[group]Determining the checkout info
+build-grafana	Checkout repository	2026-11-29T03:08:12.2376669Z ##[endgroup]
+build-grafana	Checkout repository	2026-11-29T03:08:12.2382011Z [command]/usr/bin/git sparse-checkout disable
+build-grafana	Checkout repository	2026-11-29T03:08:12.2435393Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build-grafana	Checkout repository	2026-11-29T03:08:12.2456855Z ##[group]Checking out the ref
+build-grafana	Checkout repository	2026-11-29T03:08:12.2460617Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build-grafana	Checkout repository	2026-11-29T03:08:13.3491600Z Updating files:  31% (322/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:13.5129006Z Updating files:  32% (332/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:13.6432672Z Updating files:  33% (342/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:13.7618352Z Updating files:  34% (352/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:13.8956596Z Updating files:  35% (363/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.0006997Z Updating files:  36% (373/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.1425673Z Updating files:  37% (383/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.2598517Z Updating files:  38% (394/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.2694069Z Updating files:  38% (403/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.3716150Z Updating files:  39% (404/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.4909414Z Updating files:  40% (414/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.5912008Z Updating files:  41% (425/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.6837276Z Updating files:  42% (435/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.8005712Z Updating files:  43% (446/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:14.9029630Z Updating files:  44% (456/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.0280820Z Updating files:  45% (466/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.1786009Z Updating files:  46% (477/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.2558303Z Updating files:  47% (487/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.2732385Z Updating files:  47% (495/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.3584775Z Updating files:  48% (497/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.4174934Z Updating files:  49% (508/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.5324214Z Updating files:  50% (518/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.6772535Z Updating files:  51% (528/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.7943659Z Updating files:  52% (539/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:15.9111470Z Updating files:  53% (549/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.0090199Z Updating files:  54% (559/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.1479774Z Updating files:  55% (570/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.2595428Z Updating files:  56% (580/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.2876129Z Updating files:  56% (588/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.4139068Z Updating files:  57% (590/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.5350549Z Updating files:  58% (601/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.6205331Z Updating files:  59% (611/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.7289337Z Updating files:  60% (621/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.8133078Z Updating files:  61% (632/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.8889106Z Updating files:  62% (642/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.9393505Z Updating files:  63% (653/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:16.9963813Z Updating files:  64% (663/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0495335Z Updating files:  65% (673/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0495926Z Updating files:  66% (684/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0498695Z Updating files:  67% (694/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0501302Z Updating files:  68% (704/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0504954Z Updating files:  69% (715/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0507410Z Updating files:  70% (725/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0509929Z Updating files:  71% (735/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0511877Z Updating files:  72% (746/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0514389Z Updating files:  73% (756/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0516455Z Updating files:  74% (766/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0518705Z Updating files:  75% (777/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0521015Z Updating files:  76% (787/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0523959Z Updating files:  77% (797/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0525777Z Updating files:  78% (808/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0527825Z Updating files:  79% (818/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0535400Z Updating files:  80% (828/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0537777Z Updating files:  81% (839/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0545536Z Updating files:  82% (849/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0547677Z Updating files:  83% (860/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0571206Z Updating files:  84% (870/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0575855Z Updating files:  85% (880/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.0578859Z Updating files:  86% (891/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.1796804Z Updating files:  87% (901/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.2685804Z Updating files:  88% (911/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.3267055Z Updating files:  88% (918/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.4640042Z Updating files:  89% (922/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.5685569Z Updating files:  90% (932/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.6893378Z Updating files:  91% (942/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.7989818Z Updating files:  92% (953/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:17.9288864Z Updating files:  93% (963/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:18.0600495Z Updating files:  94% (973/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:18.1441114Z Updating files:  95% (984/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:18.2460421Z Updating files:  96% (994/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:18.2480007Z Updating files:  97% (1004/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:18.2491277Z Updating files:  98% (1015/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:18.2493265Z Updating files:  99% (1025/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:18.2493881Z Updating files: 100% (1035/1035)
+build-grafana	Checkout repository	2026-11-29T03:08:18.2494172Z Updating files: 100% (1035/1035), done.
+build-grafana	Checkout repository	2026-11-29T03:08:18.2527192Z Switched to a new branch 'main'
+build-grafana	Checkout repository	2026-11-29T03:08:18.2528226Z branch 'main' set up to track 'origin/main'.
+build-grafana	Checkout repository	2026-11-29T03:08:18.2584082Z ##[endgroup]
+build-grafana	Checkout repository	2026-11-29T03:08:18.2623285Z [command]/usr/bin/git log -1 --format=%H
+build-grafana	Checkout repository	2026-11-29T03:08:18.2643356Z cea57a634f7e625f3a6651c84091ad66a14a7976
+build-grafana	Validate dashboards	﻿2026-11-29T03:08:18.2812232Z ##[group]Run python3 Proyecto_3/monitoring/grafana/scripts/generate_dashboards.py
+build-grafana	Validate dashboards	2026-11-29T03:08:18.2812734Z ^[[36;1mpython3 Proyecto_3/monitoring/grafana/scripts/generate_dashboards.py^[[0m
+build-grafana	Validate dashboards	2026-11-29T03:08:18.2813309Z ^[[36;1m^[[0m
+build-grafana	Validate dashboards	2026-11-29T03:08:18.2813559Z ^[[36;1mpython3 Proyecto_3/monitoring/grafana/scripts/validate_dashboards.py^[[0m
+build-grafana	Validate dashboards	2026-11-29T03:08:18.2813880Z ^[[36;1m^[[0m
+build-grafana	Validate dashboards	2026-11-29T03:08:18.2814131Z ^[[36;1mgit diff --exit-code -- Proyecto_3/gitops/manifests/grafana/dashboards/^[[0m
+build-grafana	Validate dashboards	2026-11-29T03:08:18.6898537Z shell: /usr/bin/bash -e {0}
+build-grafana	Validate dashboards	2026-11-29T03:08:18.6898877Z ##[endgroup]
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7144309Z DASHBOARD_CREATED: 01-fastapi-inference.json PANELS: 13
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7144786Z DASHBOARD_CREATED: 02-kubernetes-resources.json PANELS: 7
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7145148Z DASHBOARD_CREATED: 03-load-testing.json PANELS: 10
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7145483Z GRAFANA_DASHBOARDS_GENERATED: SUCCESS
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7330739Z DASHBOARD_VALIDATED: 01-fastapi-inference.json 13
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7331213Z DASHBOARD_VALIDATED: 02-kubernetes-resources.json 7
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7331677Z DASHBOARD_VALIDATED: 03-load-testing.json 10
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7331953Z TOTAL_PANELS: 30
+build-grafana	Validate dashboards	2026-11-29T03:08:18.7332175Z GRAFANA_DASHBOARD_VALIDATION: SUCCESS
+build-grafana	Set up Docker Buildx	﻿2026-11-29T03:08:18.7563580Z ##[group]Run docker/setup-buildx-action@v3
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.7563832Z with:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.7564015Z   driver: docker-container
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.7564198Z   use: true
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.7564356Z   keep-state: false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.7564522Z   cache-binary: true
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.7564700Z   cleanup: true
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.7564865Z   install: false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.7565024Z ##[endgroup]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.9496386Z (node:2374) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.9497219Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.9557085Z ##[group]Docker info
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:18.9561692Z [command]/usr/bin/docker version
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2676074Z Client: Docker Engine - Community
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2676507Z  Version:           29.4.2
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2676823Z  API version:       1.54
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2677325Z  Go version:        go1.26.2
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2677796Z  Git commit:        055a478
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2678195Z  Built:             Fri May  1 10:24:04 2026
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2678525Z  OS/Arch:           linux/amd64
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2678827Z  Context:           default
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2679049Z 
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2679191Z Server: Docker Engine - Community
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2679536Z  Engine:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2679812Z   Version:          29.4.2
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2680112Z   API version:      1.54 (minimum version 1.40)
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2680424Z   Go version:       go1.26.2
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2680713Z   Git commit:       d329809
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2680981Z   Built:            Fri May  1 10:24:04 2026
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2681274Z   OS/Arch:          linux/amd64
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2681519Z   Experimental:     false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2681835Z  containerd:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2682046Z   Version:          v2.4.2
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2682363Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2682747Z  runc:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2683169Z   Version:          1.5.3
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2683478Z   GitCommit:        v1.5.3-0-g46365c62
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2683739Z  docker-init:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2683974Z   Version:          0.19.0
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2684248Z   GitCommit:        de40ad0
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:20.2705913Z [command]/usr/bin/docker info
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3653424Z Client: Docker Engine - Community
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3654110Z  Version:    29.4.2
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3654417Z  Context:    default
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3654774Z  Debug Mode: false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3655108Z  Plugins:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3655429Z   buildx: Docker Buildx (Docker Inc.)
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3655717Z     Version:  v0.39.1
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3656038Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3656430Z   compose: Docker Compose (Docker Inc.)
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3656751Z     Version:  v5.1.3
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3657095Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3657384Z 
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3657509Z Server:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3657753Z  Containers: 0
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3658072Z   Running: 0
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3658296Z   Paused: 0
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3658571Z   Stopped: 0
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3658818Z  Images: 6
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3659147Z  Server Version: 29.4.2
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3659433Z  Storage Driver: overlayfs
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3659783Z   driver-type: io.containerd.snapshotter.v1
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3660141Z  Logging Driver: json-file
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3660452Z  Cgroup Driver: systemd
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3660793Z  Cgroup Version: 2
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3661046Z  Plugins:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3661262Z   Volume: local
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3661591Z   Network: bridge host ipvlan macvlan null overlay
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3662058Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3662529Z  CDI spec directories:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3663110Z   /etc/cdi
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3663360Z   /var/run/cdi
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3664115Z  Swarm: inactive
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3664616Z  Runtimes: io.containerd.runc.v2 runc
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3664937Z  Default Runtime: runc
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3665211Z  Init Binary: docker-init
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3665490Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3665878Z  runc version: v1.5.3-0-g46365c62
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3666189Z  init version: de40ad0
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3666434Z  Security Options:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3666655Z   apparmor
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3666892Z   seccomp
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3667111Z    Profile: builtin
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3667377Z   cgroupns
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3667615Z  Kernel Version: 7.0.0-1018-aws
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3667875Z  Operating System: Ubuntu 26.04.1 LTS
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3668154Z  OSType: linux
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3668406Z  Architecture: x86_64
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3668687Z  CPUs: 4
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3668946Z  Total Memory: 15.33GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3669206Z  Name: ip-10-0-129-113
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3669557Z  ID: 98790a1f-73c6-4e75-b2fc-5dd6b7353f12
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3669851Z  Docker Root Dir: /var/lib/docker
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3670165Z  Debug Mode: false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3670401Z  Username: githubactions
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3670673Z  Experimental: false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3670901Z  Insecure Registries:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3674944Z   ::1/128
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3675221Z   127.0.0.0/8
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3675528Z  Live Restore Enabled: false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3675808Z  Firewall Backend: iptables
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3675960Z 
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.3676464Z ##[endgroup]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4258557Z ##[group]Buildx version
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4275471Z [command]/usr/bin/docker buildx version
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4710715Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4733622Z ##[endgroup]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4859854Z ##[group]Inspecting default docker context
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4977973Z [
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4978549Z   {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4978891Z     "Name": "default",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4979258Z     "Metadata": {},
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4979532Z     "Endpoints": {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4979886Z       "docker": {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4980186Z         "Host": "unix:///var/run/docker.sock",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4980629Z         "SkipTLSVerify": false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4981345Z       }
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4981629Z     },
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4981947Z     "TLSMaterial": {},
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4982294Z     "Storage": {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4982622Z       "MetadataPath": "<IN MEMORY>",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4983242Z       "TLSPath": "<IN MEMORY>"
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4983591Z     }
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4983993Z   }
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4984264Z ]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4984801Z ##[endgroup]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.4985223Z ##[group]Creating a new builder instance
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.6066182Z [command]/usr/bin/docker buildx create --name builder-d6a61c2b-71ac-44c9-af21-413080b243c3 --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.6645002Z builder-d6a61c2b-71ac-44c9-af21-413080b243c3
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.6671685Z ##[endgroup]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.6672559Z ##[group]Booting builder
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.6695445Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-d6a61c2b-71ac-44c9-af21-413080b243c3
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.7131651Z #1 [internal] booting buildkit
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:23.8639938Z #1 pulling image moby/buildkit:buildx-stable-1
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:25.7844409Z #1 pulling image moby/buildkit:buildx-stable-1 2.1s done
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:26.3255757Z #1 creating container buildx_buildkit_builder-d6a61c2b-71ac-44c9-af21-413080b243c30
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0148365Z #1 creating container buildx_buildkit_builder-d6a61c2b-71ac-44c9-af21-413080b243c30 5.7s done
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0459463Z #1 DONE 8.3s
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0757153Z Name:          builder-d6a61c2b-71ac-44c9-af21-413080b243c3
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0757989Z Driver:        docker-container
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0771804Z Last Activity: 2026-11-29 03:08:23 +0000 UTC
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0773045Z 
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0773866Z Nodes:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0774563Z Name:                  builder-d6a61c2b-71ac-44c9-af21-413080b243c30
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0775137Z Endpoint:              unix:///var/run/docker.sock
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0775728Z Status:                running
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0776461Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0777242Z BuildKit version:      v0.35.1
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0777868Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/amd64/v4, linux/386
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0778511Z Labels:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0778985Z  org.mobyproject.buildkit.worker.executor:         oci
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0779647Z  org.mobyproject.buildkit.worker.hostname:         2cfb9c82bda0
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0780318Z  org.mobyproject.buildkit.worker.network:          host
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0780989Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0781645Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0782294Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0783018Z GC Policy rule#0:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0783483Z  All:            false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0783966Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0784521Z  Keep Duration:  48h0m0s
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0784823Z  Max Used Space: 488.3MiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0785101Z GC Policy rule#1:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0785401Z  All:            false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0785716Z  Keep Duration:  1440h0m0s
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0786044Z  Reserved Space: 9.313GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0786282Z  Max Used Space: 93.13GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0786504Z  Min Free Space: 27.01GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0786779Z GC Policy rule#2:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0787011Z  All:            false
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0787256Z  Reserved Space: 9.313GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0787487Z  Max Used Space: 93.13GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0787752Z  Min Free Space: 27.01GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0787983Z GC Policy rule#3:
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0788198Z  All:            true
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0788446Z  Reserved Space: 9.313GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0788677Z  Max Used Space: 93.13GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0789140Z  Min Free Space: 27.01GiB
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.0794350Z ##[endgroup]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.1610049Z ##[group]Inspect builder
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2814851Z {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2815250Z   "nodes": [
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2815742Z     {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2816107Z       "name": "builder-d6a61c2b-71ac-44c9-af21-413080b243c30",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2816483Z       "endpoint": "unix:///var/run/docker.sock",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2816804Z       "status": "running",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2817300Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2817792Z       "buildkit": "v0.35.1",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2818156Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2818557Z       "features": {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2818872Z         "Automatically load images to the Docker Engine image store": true,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2819211Z         "Cache export": true,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2819510Z         "Direct push": true,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2819776Z         "Docker exporter": true,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2820037Z         "Multi-platform build": true,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2820312Z         "OCI exporter": true
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2820567Z       },
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2820803Z       "labels": {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2821093Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2821472Z         "org.mobyproject.buildkit.worker.hostname": "2cfb9c82bda0",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2821876Z         "org.mobyproject.buildkit.worker.network": "host",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2822234Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2822678Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2823743Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2824180Z       },
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2824431Z       "gcPolicy": [
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2824649Z         {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2824915Z           "all": false,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2825150Z           "filter": [
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2825501Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2825843Z           ],
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2826060Z           "keepDuration": "48h0m0s",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2826364Z           "maxUsedSpace": "488.3MiB"
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2826687Z         },
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2826910Z         {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2827120Z           "all": false,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2827355Z           "keepDuration": "1440h0m0s",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2827690Z           "reservedSpace": "9.313GiB",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2827953Z           "maxUsedSpace": "93.13GiB",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2828234Z           "minFreeSpace": "27.01GiB"
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2828475Z         },
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2828665Z         {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2828955Z           "all": false,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2829190Z           "reservedSpace": "9.313GiB",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2829559Z           "maxUsedSpace": "93.13GiB",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2829827Z           "minFreeSpace": "27.01GiB"
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2830136Z         },
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2830352Z         {
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2830551Z           "all": true,
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2830802Z           "reservedSpace": "9.313GiB",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2831085Z           "maxUsedSpace": "93.13GiB",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2831356Z           "minFreeSpace": "27.01GiB"
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2831602Z         }
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2831804Z       ]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2832024Z     }
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2832376Z   ],
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2832678Z   "name": "builder-d6a61c2b-71ac-44c9-af21-413080b243c3",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2833191Z   "driver": "docker-container",
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2833469Z   "lastActivity": "2026-11-29T03:08:23.000Z"
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2833770Z }
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2834269Z ##[endgroup]
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2834689Z ##[group]BuildKit version
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2834973Z builder-d6a61c2b-71ac-44c9-af21-413080b243c30: v0.35.1
+build-grafana	Set up Docker Buildx	2026-11-29T03:08:32.2835553Z ##[endgroup]
+build-grafana	Login to DockerHub	﻿2026-11-29T03:08:32.2944304Z ##[group]Run docker/login-action@v3
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.2944633Z with:
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.2945152Z   username: ***
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.2945461Z   password: ***
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.2945683Z   logout: true
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.2945891Z ##[endgroup]
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.5200499Z Logging into docker.io...
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.5215726Z (node:2856) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.5216760Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-grafana	Login to DockerHub	2026-11-29T03:08:32.6333784Z Login Succeeded!
+build-grafana	Build and publish Grafana	﻿2026-11-29T03:08:32.6487068Z ##[group]Run docker/build-push-action@v6
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6487374Z with:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6487652Z   context: ./Proyecto_3/monitoring/grafana
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6487948Z   platforms: linux/amd64
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6488188Z   push: true
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6488603Z   tags: ***/mlops-grafana:cea57a634f7e625f3a6651c84091ad66a14a7976
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6488988Z   build-args: GIT_SHA=cea57a634f7e625f3a6651c84091ad66a14a7976
+build-grafana	Build and publish Grafana	
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6489334Z   cache-from: type=gha
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6489594Z   cache-to: type=gha,mode=max
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6489884Z   load: false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6490099Z   no-cache: false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6490311Z   pull: false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6492075Z   github-token: ***
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.6492319Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8288703Z (node:2878) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8289454Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8301983Z ##[group]GitHub Actions runtime token ACs
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8307281Z refs/heads/main: read/write
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8307912Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8308317Z ##[group]Docker info
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8344113Z [command]/usr/bin/docker version
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8556383Z Client: Docker Engine - Community
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8585132Z  Version:           29.4.2
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8585667Z  API version:       1.54
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8586229Z  Go version:        go1.26.2
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8586706Z  Git commit:        055a478
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8587166Z  Built:             Fri May  1 10:24:04 2026
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8587599Z  OS/Arch:           linux/amd64
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8588044Z  Context:           default
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8588304Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8588498Z Server: Docker Engine - Community
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8588877Z  Engine:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8589243Z   Version:          29.4.2
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8589659Z   API version:      1.54 (minimum version 1.40)
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8590232Z   Go version:       go1.26.2
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8590658Z   Git commit:       d329809
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8591042Z   Built:            Fri May  1 10:24:04 2026
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8591507Z   OS/Arch:          linux/amd64
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8591875Z   Experimental:     false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8592226Z  containerd:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8592693Z   Version:          v2.4.2
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8593266Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8593753Z  runc:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8594029Z   Version:          1.5.3
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8594378Z   GitCommit:        v1.5.3-0-g46365c62
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8594743Z  docker-init:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8595025Z   Version:          0.19.0
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8595380Z   GitCommit:        de40ad0
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.8605145Z [command]/usr/bin/docker info
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9116766Z Client: Docker Engine - Community
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9123286Z  Version:    29.4.2
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9123805Z  Context:    default
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9124222Z  Debug Mode: false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9124502Z  Plugins:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9124797Z   buildx: Docker Buildx (Docker Inc.)
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9125136Z     Version:  v0.39.1
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9125566Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9125988Z   compose: Docker Compose (Docker Inc.)
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9126677Z     Version:  v5.1.3
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9127040Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9127312Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9127410Z Server:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9127731Z  Containers: 1
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9127998Z   Running: 1
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9128264Z   Paused: 0
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9128522Z   Stopped: 0
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9128793Z  Images: 7
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9129087Z  Server Version: 29.4.2
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9129392Z  Storage Driver: overlayfs
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9129715Z   driver-type: io.containerd.snapshotter.v1
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9130110Z  Logging Driver: json-file
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9130622Z  Cgroup Driver: systemd
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9130942Z  Cgroup Version: 2
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9131199Z  Plugins:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9131449Z   Volume: local
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9131826Z   Network: bridge host ipvlan macvlan null overlay
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9132346Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9133089Z  CDI spec directories:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9133395Z   /etc/cdi
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9133727Z   /var/run/cdi
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9134013Z  Swarm: inactive
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9134358Z  Runtimes: io.containerd.runc.v2 runc
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9134771Z  Default Runtime: runc
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9135095Z  Init Binary: docker-init
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9135552Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9136060Z  runc version: v1.5.3-0-g46365c62
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9136393Z  init version: de40ad0
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9136729Z  Security Options:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9137055Z   apparmor
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9137368Z   seccomp
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9137675Z    Profile: builtin
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9137952Z   cgroupns
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9138275Z  Kernel Version: 7.0.0-1018-aws
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9138670Z  Operating System: Ubuntu 26.04.1 LTS
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9139051Z  OSType: linux
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9139376Z  Architecture: x86_64
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9139702Z  CPUs: 4
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9140065Z  Total Memory: 15.33GiB
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9140391Z  Name: ip-10-0-129-113
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9140754Z  ID: 98790a1f-73c6-4e75-b2fc-5dd6b7353f12
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9141186Z  Docker Root Dir: /var/lib/docker
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9141537Z  Debug Mode: false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9142039Z  Username: ***
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9142340Z  Experimental: false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9142679Z  Insecure Registries:
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9143429Z   ::1/128
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9143758Z   127.0.0.0/8
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9144051Z  Live Restore Enabled: false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9144394Z  Firewall Backend: iptables
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9145144Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9145933Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9148570Z ##[group]Proxy configuration
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9149395Z No proxy configuration found
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9150663Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9670034Z ##[group]Buildx version
+build-grafana	Build and publish Grafana	2026-11-29T03:08:32.9685336Z [command]/usr/bin/docker buildx version
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0107379Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0129081Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0129686Z ##[group]Builder info
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0879978Z {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0880703Z   "nodes": [
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0881389Z     {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0881873Z       "name": "builder-d6a61c2b-71ac-44c9-af21-413080b243c30",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0882544Z       "endpoint": "unix:///var/run/docker.sock",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0883300Z       "status": "running",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0883991Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0884826Z       "buildkit": "v0.35.1",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0885442Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0885972Z       "features": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0886378Z         "Automatically load images to the Docker Engine image store": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0887030Z         "Cache export": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0887298Z         "Direct push": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0887579Z         "Docker exporter": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0887874Z         "Multi-platform build": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0888141Z         "OCI exporter": true
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0888375Z       },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0888612Z       "labels": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0888893Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0889300Z         "org.mobyproject.buildkit.worker.hostname": "2cfb9c82bda0",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0889678Z         "org.mobyproject.buildkit.worker.network": "host",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0890054Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0890631Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0891011Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0891348Z       },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0891557Z       "gcPolicy": [
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0891786Z         {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0892055Z           "all": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0892271Z           "filter": [
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0892602Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0893143Z           ],
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0893439Z           "keepDuration": "48h0m0s",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0893717Z           "maxUsedSpace": "488.3MiB"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0893970Z         },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0894191Z         {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0894421Z           "all": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0894717Z           "keepDuration": "1440h0m0s",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0894975Z           "reservedSpace": "9.313GiB",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0895321Z           "maxUsedSpace": "93.13GiB",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0895643Z           "minFreeSpace": "27.01GiB"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0895890Z         },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0896125Z         {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0896328Z           "all": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0896547Z           "reservedSpace": "9.313GiB",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0896858Z           "maxUsedSpace": "93.13GiB",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0897118Z           "minFreeSpace": "27.01GiB"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0897386Z         },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0897583Z         {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0897822Z           "all": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0898069Z           "reservedSpace": "9.313GiB",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0898352Z           "maxUsedSpace": "93.13GiB",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0898616Z           "minFreeSpace": "27.01GiB"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0898854Z         }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0899086Z       ]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0899295Z     }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0899507Z   ],
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0899768Z   "name": "builder-d6a61c2b-71ac-44c9-af21-413080b243c3",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0900106Z   "driver": "docker-container",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0900370Z   "lastActivity": "2026-11-29T03:08:23.000Z"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0900638Z }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.0901198Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.2272910Z [command]/usr/bin/docker buildx build --build-arg GIT_SHA=cea57a634f7e625f3a6651c84091ad66a14a7976 --cache-from type=gha --cache-to type=gha,mode=max --iidfile /home/runner/work/_temp/docker-actions-toolkit-hmIqwg/build-iidfile-e2651771ba.txt --platform linux/amd64 --attest type=provenance,mode=max,builder-id=https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46218956033/attempts/1 --tag ***/mlops-grafana:cea57a634f7e625f3a6651c84091ad66a14a7976 --metadata-file /home/runner/work/_temp/docker-actions-toolkit-hmIqwg/build-metadata-cd326476a4.json --push ./Proyecto_3/monitoring/grafana
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5075250Z #0 building with "builder-d6a61c2b-71ac-44c9-af21-413080b243c3" instance using docker-container driver
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5075679Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5076039Z #1 [internal] load build definition from Dockerfile
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5076404Z #1 transferring dockerfile: 259B done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5076732Z #1 DONE 0.0s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5076945Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5077089Z #2 [auth] grafana/grafana:pull token for registry-1.docker.io
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5077389Z #2 DONE 0.0s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5077844Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.5078053Z #3 [internal] load metadata for docker.io/grafana/grafana:13.3.2-ubuntu
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.6685913Z #3 DONE 0.3s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7716220Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7716731Z #4 [internal] load .dockerignore
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7717333Z #4 transferring context: 2B done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7717631Z #4 DONE 0.0s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7717814Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7717956Z #5 importing cache manifest from gha:10604732220661388061
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7718276Z #5 DONE 0.1s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7718439Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7718763Z #6 [1/1] FROM docker.io/grafana/grafana:13.3.2-ubuntu@sha256:968928c8bc1fa005af703eb608676b5942241a7139848d981086ea83ed96e3c1
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7719600Z #6 resolve docker.io/grafana/grafana:13.3.2-ubuntu@sha256:968928c8bc1fa005af703eb608676b5942241a7139848d981086ea83ed96e3c1 done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7720052Z #6 DONE 0.0s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7720217Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7720310Z #7 exporting to image
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7720622Z #7 exporting layers done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7721016Z #7 exporting manifest sha256:251ee9be80b543ec3663261b76808f60c6cb1201c870ab73cfd7adb2baa87d97 done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7721571Z #7 exporting config sha256:526442232d1875810d7d34a67882822fc9fa28ad9bcee558bbabace6b3ec36ca done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.7722152Z #7 exporting attestation manifest sha256:afd922ef2d2d418e415cabdf68ae6c267582dfefcfbbc15c945a7c95b498cc54
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9495294Z #7 ...
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9495739Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9497100Z #8 [auth] ***/mlops-grafana:pull,push token for registry-1.docker.io
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9497825Z #8 DONE 0.0s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9497993Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9498247Z #9 [auth] ***/mlops-grafana:pull,push grafana/grafana:pull token for registry-1.docker.io
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9498741Z #9 DONE 0.0s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9498900Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9499046Z #10 exporting to GitHub Actions Cache
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9499331Z #10 preparing build cache for export done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9499694Z #10 sending cache export 0.2s done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9500005Z #10 DONE 0.2s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9500111Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9500235Z #7 exporting to image
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9500704Z #7 exporting attestation manifest sha256:afd922ef2d2d418e415cabdf68ae6c267582dfefcfbbc15c945a7c95b498cc54 done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9501318Z #7 exporting manifest list sha256:67dc97055e7a8fc60b616354a445782047400fdef6881a3014f94202f41218da done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:33.9501752Z #7 pushing layers
+build-grafana	Build and publish Grafana	2026-11-29T03:08:34.6934222Z #7 pushing layers 0.9s done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:34.6935574Z #7 pushing manifest for docker.io/***/mlops-grafana:cea57a634f7e625f3a6651c84091ad66a14a7976@sha256:67dc97055e7a8fc60b616354a445782047400fdef6881a3014f94202f41218da
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.7951617Z #7 pushing manifest for docker.io/***/mlops-grafana:cea57a634f7e625f3a6651c84091ad66a14a7976@sha256:67dc97055e7a8fc60b616354a445782047400fdef6881a3014f94202f41218da 2.1s done
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.7952625Z #7 DONE 3.0s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8096017Z 
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8096553Z #11 resolving provenance for metadata file
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8097074Z #11 DONE 0.0s
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8172555Z ##[group]ImageID
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8173224Z sha256:67dc97055e7a8fc60b616354a445782047400fdef6881a3014f94202f41218da
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8173762Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8174279Z ##[group]Digest
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8174722Z sha256:67dc97055e7a8fc60b616354a445782047400fdef6881a3014f94202f41218da
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8175330Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8175785Z ##[group]Metadata
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8176001Z {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8176247Z   "buildx.build.provenance": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8176519Z     "builder": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8176933Z       "id": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46218956033/attempts/1"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8177464Z     },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8177798Z     "buildType": "https://mobyproject.org/buildkit@v1",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8178219Z     "materials": [
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8178508Z       {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8178863Z         "uri": "pkg:docker/grafana/grafana@13.3.2-ubuntu?platform=linux%2Famd64",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8179459Z         "digest": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8179780Z           "sha256": "968928c8bc1fa005af703eb608676b5942241a7139848d981086ea83ed96e3c1"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8180145Z         }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8180388Z       }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8180582Z     ],
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8180858Z     "invocation": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8181150Z       "configSource": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8181435Z         "entryPoint": "Dockerfile"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8181785Z       },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8182020Z       "parameters": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8182291Z         "frontend": "dockerfile.v0",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8182649Z         "args": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8183171Z           "build-arg:GIT_SHA": "cea57a634f7e625f3a6651c84091ad66a14a7976"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8183485Z         },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8183680Z         "locals": [
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8183922Z           {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8184158Z             "name": "context"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8184448Z           },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8184660Z           {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8184866Z             "name": "dockerfile"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8185127Z           }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8185373Z         ],
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8185588Z         "root": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8185812Z           "configSource": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8186047Z             "path": "Dockerfile"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8186342Z           },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8186584Z           "request": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8186827Z             "args": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8187120Z               "build-arg:GIT_SHA": "cea57a634f7e625f3a6651c84091ad66a14a7976",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8187480Z               "vcs:localdir:context": "Proyecto_3/monitoring/grafana",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8187909Z               "vcs:localdir:dockerfile": "Proyecto_3/monitoring/grafana",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8188267Z               "vcs:revision": "cea57a634f7e625f3a6651c84091ad66a14a7976",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8188650Z               "vcs:source": "https://github.com/Bastter001/MLOPS_PUJ-Talleres"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8188971Z             }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8189203Z           }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8189440Z         },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8189719Z         "compatibilityVersion": 30
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8189981Z       },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8190212Z       "environment": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8190449Z         "dockerfileVersion": "1.29.0",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8190747Z         "github_actor": "Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8191014Z         "github_actor_id": "163361931",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8191294Z         "github_event_name": "push",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8191584Z         "github_event_payload": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8191969Z           "after": "cea57a634f7e625f3a6651c84091ad66a14a7976",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8192301Z           "base_ref": null,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8192582Z           "before": "c8d191bc9d322e770d7ad40428268caeb70897db",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8193092Z           "commits": [
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8193369Z             {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8193655Z               "author": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8193937Z                 "email": "daniel.arguellor@outlook.com",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8194675Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8195045Z                 "username": "Bastter001"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8195305Z               },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8195543Z               "committer": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8195847Z                 "email": "daniel.arguellor@outlook.com",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8196202Z                 "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8196542Z                 "username": "Bastter001"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8196788Z               },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8197073Z               "distinct": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8197350Z               "id": "cea57a634f7e625f3a6651c84091ad66a14a7976",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8197676Z               "message": "Imagen Grafana y dashboards MLOps grupo 8",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8198030Z               "timestamp": "2026-11-28T22:09:15-05:00",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8198480Z               "tree_id": "4fb530ec9e471fa8f97145e9c22049f59c1fab61",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8198987Z               "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/cea57a634f7e625f3a6651c84091ad66a14a7976"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8199402Z             }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8199600Z           ],
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8199975Z           "compare": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/compare/c8d191bc9d32...cea57a634f7e",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8200477Z           "created": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8200734Z           "deleted": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8200972Z           "forced": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8201192Z           "head_commit": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8201550Z             "author": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8201813Z               "email": "daniel.arguellor@outlook.com",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8202334Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8202700Z               "username": "Bastter001"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8203349Z             },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8203650Z             "committer": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8203962Z               "email": "daniel.arguellor@outlook.com",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8204425Z               "name": "Daniel Alejandro Argüello Rivillas - Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8204839Z               "username": "Bastter001"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8205129Z             },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8205432Z             "distinct": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8205782Z             "id": "cea57a634f7e625f3a6651c84091ad66a14a7976",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8206241Z             "message": "Imagen Grafana y dashboards MLOps grupo 8",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8206639Z             "timestamp": "2026-11-28T22:09:15-05:00",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8207046Z             "tree_id": "4fb530ec9e471fa8f97145e9c22049f59c1fab61",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8207610Z             "url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres/commit/cea57a634f7e625f3a6651c84091ad66a14a7976"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8208128Z           },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8208398Z           "pusher": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8208695Z             "email": "163361931+Bastter001@users.noreply.github.com",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8209017Z             "name": "Bastter001"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8209286Z           },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8209532Z           "ref": "refs/heads/main",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8210014Z           "repository": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8210270Z             "allow_forking": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8210684Z             "archive_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/{archive_format}{/ref}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8211152Z             "archived": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8211524Z             "assignees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/assignees{/user}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8212062Z             "blobs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/blobs{/sha}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8212561Z             "branches_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/branches{/branch}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8213424Z             "clone_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8213974Z             "collaborators_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/collaborators{/collaborator}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8214606Z             "comments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/comments{/number}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8215313Z             "commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/commits{/sha}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8215893Z             "compare_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/compare/{base}...{head}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8216445Z             "contents_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contents/{+path}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8216975Z             "contributors_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/contributors",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8217421Z             "created_at": 1787151375,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8217773Z             "default_branch": "main",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8218319Z             "deployments_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/deployments",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8219145Z             "description": "Repositorio creado para  el desarrollo y ejecución de las soluciones de talleres de la asignatura MLOPS",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8219763Z             "disabled": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8220280Z             "downloads_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/downloads",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8221064Z             "events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/events",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8221562Z             "fork": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8222023Z             "forks": 0,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8222422Z             "forks_count": 0,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8223132Z             "forks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/forks",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8223744Z             "full_name": "Bastter001/MLOPS_PUJ-Talleres",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8224366Z             "git_commits_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/commits{/sha}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8225118Z             "git_refs_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/refs{/sha}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8225949Z             "git_tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/tags{/sha}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8226602Z             "git_url": "git://github.com/Bastter001/MLOPS_PUJ-Talleres.git",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8227129Z             "has_discussions": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8227503Z             "has_downloads": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8227854Z             "has_issues": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8228225Z             "has_pages": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8228595Z             "has_projects": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8228958Z             "has_pull_requests": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8229298Z             "has_wiki": true,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8229596Z             "homepage": null,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8230120Z             "hooks_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/hooks",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8230723Z             "html_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8231197Z             "id": 1339706369,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8231520Z             "is_template": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8232608Z             "issue_comment_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/comments{/number}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8233571Z             "issue_events_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues/events{/number}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8234282Z             "issues_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/issues{/number}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8235145Z             "keys_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/keys{/key_id}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8235845Z             "labels_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/labels{/name}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8236423Z             "language": "Python",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8236938Z             "languages_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/languages",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8237492Z             "license": null,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8237856Z             "master_branch": "main",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8238373Z             "merges_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/merges",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8239138Z             "milestones_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/milestones{/number}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8239717Z             "mirror_url": null,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8240069Z             "name": "MLOPS_PUJ-Talleres",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8240478Z             "node_id": "R_kgDOT9pMAQ",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8241174Z             "notifications_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/notifications{?since,all,participating}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8241886Z             "open_issues": 0,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8242197Z             "open_issues_count": 0,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8242762Z             "owner": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8243382Z               "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8243820Z               "email": "163361931+Bastter001@users.noreply.github.com",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8244265Z               "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8244691Z               "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8245136Z               "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8245706Z               "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8246036Z               "gravatar_id": "",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8246338Z               "html_url": "https://github.com/Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8246659Z               "id": 163361931,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8246953Z               "login": "Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8247250Z               "name": "Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8247504Z               "node_id": "U_kgDOCby0iw",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8247871Z               "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8248340Z               "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8248779Z               "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8249143Z               "site_admin": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8249487Z               "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8249994Z               "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8250368Z               "type": "User",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8250668Z               "url": "https://api.github.com/users/Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8250991Z               "user_view_type": "public"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8251341Z             },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8251675Z             "private": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8251950Z             "pull_request_creation_policy": "all",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8252499Z             "pulls_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/pulls{/number}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8253194Z             "pushed_at": 1795921679,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8253603Z             "releases_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/releases{/id}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8253994Z             "size": 199905,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8254301Z             "ssh_url": "git@github.com:Bastter001/MLOPS_PUJ-Talleres.git",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8254679Z             "stargazers": 0,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8254937Z             "stargazers_count": 0,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8255321Z             "stargazers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/stargazers",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8255813Z             "statuses_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/statuses/{sha}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8256370Z             "subscribers_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscribers",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8256891Z             "subscription_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/subscription",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8257335Z             "svn_url": "https://github.com/Bastter001/MLOPS_PUJ-Talleres",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8257770Z             "tags_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/tags",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8258221Z             "teams_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/teams",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8258615Z             "topics": [],
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8258965Z             "trees_url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres/git/trees{/sha}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8259392Z             "updated_at": "2026-11-11T01:27:39Z",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8259735Z             "url": "https://api.github.com/repos/Bastter001/MLOPS_PUJ-Talleres",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8260245Z             "visibility": "public",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8260545Z             "watchers": 0,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8260837Z             "watchers_count": 0,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8261109Z             "web_commit_signoff_required": false
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8261377Z           },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8261577Z           "sender": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8261930Z             "avatar_url": "https://avatars.githubusercontent.com/u/163361931?v=4",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8262379Z             "events_url": "https://api.github.com/users/Bastter001/events{/privacy}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8262942Z             "followers_url": "https://api.github.com/users/Bastter001/followers",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8263510Z             "following_url": "https://api.github.com/users/Bastter001/following{/other_user}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8263998Z             "gists_url": "https://api.github.com/users/Bastter001/gists{/gist_id}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8264349Z             "gravatar_id": "",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8264632Z             "html_url": "https://github.com/Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8264922Z             "id": 163361931,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8265202Z             "login": "Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8265481Z             "node_id": "U_kgDOCby0iw",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8265821Z             "organizations_url": "https://api.github.com/users/Bastter001/orgs",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8266247Z             "received_events_url": "https://api.github.com/users/Bastter001/received_events",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8266702Z             "repos_url": "https://api.github.com/users/Bastter001/repos",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8267036Z             "site_admin": false,
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8267378Z             "starred_url": "https://api.github.com/users/Bastter001/starred{/owner}{/repo}",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8267837Z             "subscriptions_url": "https://api.github.com/users/Bastter001/subscriptions",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8268208Z             "type": "User",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8268503Z             "url": "https://api.github.com/users/Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8268821Z             "user_view_type": "public"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8269069Z           }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8269285Z         },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8269533Z         "github_job": "build-grafana",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8269827Z         "github_ref": "refs/heads/main",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8270110Z         "github_ref_name": "main",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8270367Z         "github_ref_protected": "false",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8270670Z         "github_ref_type": "branch",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8270953Z         "github_repository": "Bastter001/MLOPS_PUJ-Talleres",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8271282Z         "github_repository_id": "1339706369",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8271611Z         "github_repository_owner": "Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8271946Z         "github_repository_owner_id": "163361931",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8272223Z         "github_run_attempt": "1",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8272468Z         "github_run_id": "46218956033",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8272749Z         "github_run_number": "1",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8273215Z         "github_runner_arch": "X64",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8273522Z         "github_runner_environment": "github-hosted",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8273869Z         "github_runner_image_os": "ubuntu26",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8274155Z         "github_runner_image_version": "20261122.9.1",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8274640Z         "github_runner_name": "GitHub Actions 1000000013",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8274938Z         "github_runner_os": "Linux",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8275291Z         "github_runner_tracking_id": "github_cdc2654b-d0af-4fb4-9d37-7bf23ea8995f",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8275659Z         "github_server_url": "https://github.com",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8275991Z         "github_triggering_actor": "Bastter001",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8276324Z         "github_workflow": "Proyecto 3 - Build Grafana",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8276788Z         "github_workflow_ref": "Bastter001/MLOPS_PUJ-Talleres/.github/workflows/proyecto3-grafana.yml@refs/heads/main",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8277323Z         "github_workflow_sha": "cea57a634f7e625f3a6651c84091ad66a14a7976",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8277757Z         "platform": "linux/amd64"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8277999Z       }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8278226Z     }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8278426Z   },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8278913Z   "buildx.build.ref": "builder-d6a61c2b-71ac-44c9-af21-413080b243c3/builder-d6a61c2b-71ac-44c9-af21-413080b243c30/bevfp7dy232vrphokna5e3iyl",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8279468Z   "containerimage.descriptor": {
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8279778Z     "mediaType": "application/vnd.oci.image.index.v1+json",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8280205Z     "digest": "sha256:67dc97055e7a8fc60b616354a445782047400fdef6881a3014f94202f41218da",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8280614Z     "size": 856
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8280863Z   },
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8281214Z   "containerimage.digest": "sha256:67dc97055e7a8fc60b616354a445782047400fdef6881a3014f94202f41218da",
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8281891Z   "image.name": "***/mlops-grafana:cea57a634f7e625f3a6651c84091ad66a14a7976"
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8282261Z }
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8282921Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8283362Z ##[group]Reference
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8283873Z builder-d6a61c2b-71ac-44c9-af21-413080b243c3/builder-d6a61c2b-71ac-44c9-af21-413080b243c30/bevfp7dy232vrphokna5e3iyl
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8284453Z ##[endgroup]
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8284839Z ##[group]Check build summary support
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8285257Z Build summary supported!
+build-grafana	Build and publish Grafana	2026-11-29T03:08:36.8285656Z ##[endgroup]
+build-grafana	Post Build and publish Grafana	﻿2026-11-29T03:08:36.8372650Z Post job cleanup.
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.0099799Z ##[group]Generating build summary
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.0100494Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-y9yhSe/export
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.0113127Z (node:3170) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.0113824Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.1783167Z [command]/usr/bin/docker buildx history export --builder builder-d6a61c2b-71ac-44c9-af21-413080b243c3 --output /home/runner/work/_temp/docker-actions-toolkit-y9yhSe/export/Bastter001~MLOPS_PUJ-Talleres~BEVFP7.dockerbuild bevfp7dy232vrphokna5e3iyl --finalize
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.2943528Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-y9yhSe/export/Bastter001~MLOPS_PUJ-Talleres~BEVFP7.dockerbuild (33.17 KB)
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.2959152Z Uploading Bastter001~MLOPS_PUJ-Talleres~BEVFP7.dockerbuild to blob storage
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.5001289Z Beginning upload of artifact content to blob storage
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.5091458Z (node:3170) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.5100239Z Uploaded bytes 33970
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.5608866Z Finished uploading artifact content to blob storage!
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.5612179Z SHA256 hash of uploaded artifact is 483566af28ffe38a9372baf475b2399154bf22c1c43649f0914773366ec9d588
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.5613433Z Finalizing artifact upload
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8901985Z Artifact successfully finalized (15292069340)
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8903139Z Artifact download URL: https://github.com/Bastter001/MLOPS_PUJ-Talleres/actions/runs/46218956033/artifacts/15292069340
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8923602Z Writing summary
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8933540Z ##[endgroup]
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8934358Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-hmIqwg
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8935882Z ##[endgroup]
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8936642Z ##[group]Post cache
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8937191Z State not set
+build-grafana	Post Build and publish Grafana	2026-11-29T03:08:37.8937669Z ##[endgroup]
+build-grafana	Post Login to DockerHub	﻿2026-11-29T03:08:37.9060885Z Post job cleanup.
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1300127Z ##[group]Logout from docker.io
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1315505Z (node:3311) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1316115Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1343935Z [command]/usr/bin/docker logout docker.io
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1452127Z Removing login credentials for docker.io
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1488698Z ##[endgroup]
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1489239Z ##[group]Post cache
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1489544Z State not set
+build-grafana	Post Login to DockerHub	2026-11-29T03:08:38.1489973Z ##[endgroup]
+build-grafana	Post Set up Docker Buildx	﻿2026-11-29T03:08:38.1606557Z Post job cleanup.
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.3501527Z ##[group]Removing builder
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.3505087Z (node:3332) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.3505674Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.4432213Z [command]/usr/bin/docker buildx rm builder-d6a61c2b-71ac-44c9-af21-413080b243c3
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.5522754Z builder-d6a61c2b-71ac-44c9-af21-413080b243c3 removed
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.5548396Z ##[endgroup]
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.5549084Z ##[group]Cleaning up certificates
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.5549722Z ##[endgroup]
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.5550235Z ##[group]Post cache
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.5551459Z State not set
+build-grafana	Post Set up Docker Buildx	2026-11-29T03:08:38.5551939Z ##[endgroup]
+build-grafana	Post Checkout repository	﻿2026-11-29T03:08:38.5681847Z Post job cleanup.
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6373824Z [command]/usr/bin/git version
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6398022Z git version 2.56.1
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6435374Z Temporarily overriding HOME='/home/runner/work/_temp/a0db68b2-8ed4-4502-89c4-bea4d307b0c7' before making global git config changes
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6436817Z Adding repository directory to the temporary git global config as a safe directory
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6440120Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/MLOPS_PUJ-Talleres/MLOPS_PUJ-Talleres
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6485191Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6523095Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6815771Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6845903Z http.https://github.com/.extraheader
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6864155Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.6894886Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.7133822Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build-grafana	Post Checkout repository	2026-11-29T03:08:38.7157895Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build-grafana	Complete job	﻿2026-11-29T03:08:38.7466970Z Cleaning up orphan processes
+build-grafana	Complete job	2026-11-29T03:08:38.7750444Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, docker/build-push-action@v6, docker/login-action@v3, docker/setup-buildx-action@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,17 @@
+{
+  "source_group": 8,
+  "model_name": "proyecto3-real-estate-price",
+  "model_alias": "champion",
+  "expected_model_version": "4",
+  "expected_mlflow_run_id": "dd2c997827df46e8b8b2e2fea9012727",
+  "expected_fastapi_git_commit": "8fb2a287bb3862cd39d68fc615e73ef8ae890ef9",
+  "evidence_root": "docs/evidencias/locust-champion-v4",
+  "acceptance": {
+    "minimum_success_rate": 0.99,
+    "maximum_p95_ms": 2000,
+    "maximum_p99_ms": 5000,
+    "maximum_additional_restarts": 0,
+    "maximum_transport_errors": 0,
+    "maximum_audit_errors": 0
+  }
+}

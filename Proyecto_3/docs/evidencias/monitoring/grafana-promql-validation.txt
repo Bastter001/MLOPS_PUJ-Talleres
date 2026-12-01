@@ -1,0 +1,23 @@
+PROMQL_OK: 100 * ( sum( rate(inference_requests_total{ job="fastapi", status=~"5.." }[1m]) ) or vector(0) ) / clamp_min( sum( rate(inference_requests_total{ job="fastapi" }[1m]) ), 0.000001 ) SERIES: 1
+PROMQL_OK: 1000 * histogram_quantile( 0.5, sum by (le) ( rate( inference_latency_seconds_bucket{ job="fastapi" }[1m] ) ) ) SERIES: 1
+PROMQL_OK: 1000 * histogram_quantile( 0.95, sum by (le) ( rate( inference_latency_seconds_bucket{ job="fastapi" }[1m] ) ) ) SERIES: 1
+PROMQL_OK: 1000 * histogram_quantile( 0.99, sum by (le) ( rate( inference_latency_seconds_bucket{ job="fastapi" }[1m] ) ) ) SERIES: 1
+PROMQL_OK: 1000 * sum by (pod)( rate( container_cpu_usage_seconds_total{ job="kubernetes-cadvisor", namespace="mlops", cpu="total", container!="" }[1m] ) ) SERIES: 10
+PROMQL_OK: 1000 * sum( rate( container_cpu_usage_seconds_total{ job="kubernetes-cadvisor", namespace="mlops", cpu="total", container="fastapi" }[1m] ) ) SERIES: 1
+PROMQL_OK: 1000 * sum( rate( container_cpu_usage_seconds_total{ job="kubernetes-cadvisor", namespace="mlops", cpu="total", container="scheduler" }[1m] ) ) SERIES: 1
+PROMQL_OK: 1000 * sum( rate(inference_latency_seconds_sum{job="fastapi"}[1m]) ) / sum( rate(inference_latency_seconds_count{job="fastapi"}[1m]) ) SERIES: 1
+PROMQL_OK: loaded_model_info{job="fastapi"} SERIES: 1
+PROMQL_OK: model_ready{job="fastapi"} SERIES: 1
+PROMQL_OK: model_reload_total{job="fastapi",status="success"} SERIES: 1
+PROMQL_OK: sum by (pod)( container_memory_working_set_bytes{ job="kubernetes-cadvisor", namespace="mlops", container!="" } ) SERIES: 10
+PROMQL_OK: sum by (status) ( rate(inference_requests_total{job="fastapi"}[1m]) ) SERIES: 2
+PROMQL_OK: sum( container_memory_working_set_bytes{ job="kubernetes-cadvisor", namespace="mlops", container="fastapi" } ) SERIES: 1
+PROMQL_OK: sum( container_memory_working_set_bytes{ job="kubernetes-cadvisor", namespace="mlops", container="scheduler" } ) SERIES: 1
+PROMQL_OK: sum(inference_audit_errors_total{job="fastapi"}) SERIES: 1
+PROMQL_OK: sum(inference_requests_total{job="fastapi",status="422"}) or vector(0) SERIES: 1
+PROMQL_OK: sum(inference_requests_total{job="fastapi"}) SERIES: 1
+PROMQL_OK: sum(rate(inference_requests_total{job="fastapi"}[1m])) SERIES: 1
+PROMQL_OK: up SERIES: 3
+PROMQL_OK: up{job="fastapi"} SERIES: 1
+QUERIES_VALIDATED: 21
+GRAFANA_PROMQL_VALIDATION: SUCCESS

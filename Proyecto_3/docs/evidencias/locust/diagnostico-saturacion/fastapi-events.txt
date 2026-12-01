@@ -1,0 +1,10 @@
+LAST SEEN   TYPE      REASON      OBJECT                              MESSAGE
+14m         Warning   Unhealthy   pod/inference-api-75c8595dd-tt9bz   Readiness probe failed: Get "http://10.42.0.172:8000/ready": dial tcp 10.42.0.172:8000: connect: connection refused
+14m         Warning   Unhealthy   pod/inference-api-75c8595dd-tt9bz   Startup probe failed: Get "http://10.42.0.172:8000/health": dial tcp 10.42.0.172:8000: connect: connection refused
+13m         Warning   Unhealthy   pod/inference-api-75c8595dd-tt9bz   Readiness probe failed: HTTP probe failed with statuscode: 503
+12m         Warning   Unhealthy   pod/inference-api-75c8595dd-tt9bz   Readiness probe failed: Get "http://10.42.0.172:8000/ready": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+12m         Warning   Unhealthy   pod/inference-api-75c8595dd-tt9bz   Liveness probe failed: Get "http://10.42.0.172:8000/health": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+12m         Normal    Killing     pod/inference-api-75c8595dd-tt9bz   Container fastapi failed liveness probe, will be restarted
+12m         Normal    Pulled      pod/inference-api-75c8595dd-tt9bz   Container image "bastter/mlops-fastapi@sha256:c0d7cd0a91de57f6a4f40a94b40f0bcf3f425ea3473feb26a363cc16225d2c97" already present on machine and can be accessed by the pod
+12m         Normal    Created     pod/inference-api-75c8595dd-tt9bz   Container created
+12m         Normal    Started     pod/inference-api-75c8595dd-tt9bz   Container started

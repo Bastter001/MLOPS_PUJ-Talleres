@@ -1,0 +1,213 @@
+{
+  "scenario": "champion-4-users-10-20261201T162306Z",
+  "statistics_source": "locust_final_runtime_stats",
+  "csv_requests": 731,
+  "requests": 735,
+  "failures": 0,
+  "successful_requests": 735,
+  "success_rate_percent": 100.0,
+  "requests_per_second": 4.118007990738728,
+  "average_latency_ms": 399.669359566099,
+  "p50_ms": 330.0,
+  "p95_ms": 910.0,
+  "p99_ms": 1100.0,
+  "maximum_latency_ms": 1404.4095082208514,
+  "failure_categories": {
+    "overload": 0,
+    "server_errors": 0,
+    "transport_errors": 0,
+    "invalid_response": 0,
+    "other_errors": 0
+  },
+  "prometheus_requests_delta": 735.0,
+  "prometheus_success_delta": 735.0,
+  "audit_errors_delta": 0.0,
+  "overload_delta": 0.0,
+  "database_requests_delta": 735,
+  "database_success_delta": 735,
+  "database_overload_delta": 0,
+  "fastapi_unchanged": true,
+  "process_unchanged": true,
+  "locust_exit_code": 0,
+  "issues": [],
+  "performance_checks": {
+    "success_rate": true,
+    "p95": true,
+    "p99": true
+  },
+  "stability_checks": {
+    "requests_generated": true,
+    "process_unchanged": true,
+    "audit_errors": true,
+    "scrape_up_at_boundaries": true,
+    "no_uncontrolled_failures": true,
+    "failures_classified": true,
+    "requests_reconciled": true,
+    "successful_requests_reconciled": true,
+    "overload_reconciled": true,
+    "locust_exit_consistent": true,
+    "evidence_readable": true,
+    "range_coverage_complete": true,
+    "scrape_up_during_test": true,
+    "model_ready_during_test": true,
+    "process_stable_during_test": true,
+    "concurrency_within_limit": true,
+    "range_capture_without_errors": true,
+    "capture_without_errors": true,
+    "expected_model_before": true,
+    "expected_model_after": true,
+    "expected_version_reconciled": true,
+    "no_unexpected_model_successes": true,
+    "final_runtime_statistics": true
+  },
+  "range_coverage": {
+    "benchmark_up": 1.0,
+    "benchmark_ready": 1.0,
+    "benchmark_process_start": 1.0,
+    "active_inferences": 1.0
+  },
+  "range_statistics": {
+    "fastapi_cpu_millicores": {
+      "samples": 37,
+      "minimum": 3.24011111110849,
+      "maximum": 644.4568444444434,
+      "average": 366.99733273273256
+    },
+    "fastapi_memory_mib": {
+      "samples": 37,
+      "minimum": 342.53515625,
+      "maximum": 342.96484375,
+      "average": 342.82400760135135
+    },
+    "locust_cpu_millicores": {
+      "samples": 37,
+      "minimum": 3.123688888888883,
+      "maximum": 81.00804444444444,
+      "average": 30.499987987987982
+    },
+    "locust_memory_mib": {
+      "samples": 37,
+      "minimum": 46.640625,
+      "maximum": 89.38671875,
+      "average": 84.64326435810811
+    },
+    "postgres_cpu_millicores": {
+      "samples": 37,
+      "minimum": 26.211333333372345,
+      "maximum": 41.84582222207811,
+      "average": 33.1217543543638
+    },
+    "postgres_memory_mib": {
+      "samples": 37,
+      "minimum": 193.2109375,
+      "maximum": 193.25390625,
+      "average": 193.23120777027026
+    },
+    "requests_per_second": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 4.345454545454546,
+      "average": 3.3031947354630824
+    },
+    "latency_p95_ms": {
+      "samples": 35,
+      "minimum": 485.41666666666674,
+      "maximum": 980.0,
+      "average": 936.081495854921
+    },
+    "model_ready": {
+      "samples": 37,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "average": 1.0
+    },
+    "fastapi_up": {
+      "samples": 37,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "average": 1.0
+    },
+    "active_inferences": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 4.0,
+      "average": 1.4864864864864864
+    },
+    "overload_rate": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "average": 0.0
+    },
+    "audit_error_rate": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "average": 0.0
+    },
+    "admission_wait_p95_ms": {
+      "samples": 35,
+      "minimum": 4.75,
+      "maximum": 257.49999999999926,
+      "average": 186.7186949954806
+    },
+    "http_429_rate": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "average": 0.0
+    },
+    "http_200_rate": {
+      "samples": 37,
+      "minimum": 0.0,
+      "maximum": 4.345454545454546,
+      "average": 3.3031947354630824
+    },
+    "http_5xx_rate": {
+      "samples": 0,
+      "minimum": null,
+      "maximum": null,
+      "average": null
+    },
+    "benchmark_up": {
+      "samples": 37,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "average": 1.0
+    },
+    "benchmark_ready": {
+      "samples": 37,
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "average": 1.0
+    },
+    "benchmark_process_start": {
+      "samples": 37,
+      "minimum": 1795966693.57,
+      "maximum": 1795966693.57,
+      "average": 1795966693.57
+    }
+  },
+  "expected_model_version": "4",
+  "expected_mlflow_run_id": "dd2c997827df46e8b8b2e2fea9012727",
+  "acceptance_thresholds": {
+    "minimum_success_rate": 0.99,
+    "maximum_p95_ms": 2000,
+    "maximum_p99_ms": 5000,
+    "maximum_additional_restarts": 0,
+    "maximum_transport_errors": 0,
+    "maximum_audit_errors": 0
+  },
+  "database_version_deltas": [
+    {
+      "model_version": "4",
+      "status": "SUCCESS",
+      "requests": 735
+    }
+  ],
+  "expected_version_successes": 735,
+  "unexpected_version_successes": 0,
+  "performance_accepted": true,
+  "stability_accepted": true,
+  "accepted": true
+}
