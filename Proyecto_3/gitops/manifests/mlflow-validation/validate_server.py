@@ -146,6 +146,12 @@ def validate_server():
 
             checks["http_health"] = True
 
+            mlflow.set_tracking_uri(uri)
+
+            mlflow.set_registry_uri(uri)
+
+            assert mlflow.get_tracking_uri() == uri
+
             client = MlflowClient(
                 tracking_uri=uri,
                 registry_uri=uri
